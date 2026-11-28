@@ -2089,113 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-11-28T17:04:42.145952+00:00",
+  "last_gdelt_attempt": "2026-11-28T21:57:16.795239+00:00",
   "article_store": {
-    "afe88abc650fb78f": {
-      "source": "BBC News",
-      "title": "British man swims through Strait of Hormuz to highlight environmental impact of war",
-      "published": "2026-11-21T16:12:31+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "2d04213683871589": {
-      "source": "Al Jazeera",
-      "title": "Russian strike kills two, wounds 60, in Zelenskyy\u2019s hometown",
-      "published": "2026-11-21T17:20:03+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "50d36603b70b38ee": {
-      "source": "Al Jazeera",
-      "title": "Chelsea beaten 4-1 by Leeds to suffer third loss in four in Premier League",
-      "published": "2026-11-21T17:21:37+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "1db86784e6da3623": {
-      "source": "Al Jazeera",
-      "title": "Liverpool vs Manchester United: Premier League \u2013 teams, prediction, lineups",
-      "published": "2026-11-21T17:28:51+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "98d53eeacb1b1f09": {
-      "source": "Al Jazeera",
-      "title": "Israeli strike hits food aid vehicle in Gaza, killing three",
-      "published": "2026-11-21T17:54:19+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "92cd666f9f567f85": {
-      "source": "Al Jazeera",
-      "title": "UK police drag man from protest over \u2018Pallet Sign Acton\u2019 shirt",
-      "published": "2026-11-21T17:57:27+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "4369b94f32d9bf93": {
-      "source": "Al Jazeera",
-      "title": "Trump says he wants \u2018permanent\u2019 deal to stop Iran getting nuclear weapons",
-      "published": "2026-11-21T18:05:51+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "8e4997960c82db73": {
-      "source": "Al Jazeera",
-      "title": "Could Brexit be reversed?",
-      "published": "2026-11-21T18:18:11+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "6e576cb868e6df87": {
-      "source": "Al Jazeera",
-      "title": "FBI national crime database suffers suspected breach: Reports",
-      "published": "2026-11-21T18:19:10+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "b88fc17e001e85b6": {
-      "source": "Al Jazeera",
-      "title": "Deadly attack in Kyiv as Russia launches barrage against Ukraine",
-      "published": "2026-11-21T18:42:38+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "0afef7db4686ed93": {
-      "source": "BBC News",
-      "title": "Russia-bound ship attacked in Gulf of Finland",
-      "published": "2026-11-21T19:20:22+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "b2aa50f6fe477d4b": {
-      "source": "BBC News",
-      "title": "UK should only rejoin EU if it innovates on technology, Blair warns",
-      "published": "2026-11-21T19:33:49+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "7c78892695780f1d": {
-      "source": "BBC News",
-      "title": "Spitting Image co-creator Peter Fluck dies aged 85",
-      "published": "2026-11-21T19:43:19+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "26596350bfdc958d": {
-      "source": "BBC News",
-      "title": "Village votes to 'leave UK' over migrant plan",
-      "published": "2026-11-21T19:51:08+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
-    "b42e12c546cd3bf5": {
-      "source": "Al Jazeera",
-      "title": "Noni Madueke salvages draw for Arsenal at Newcastle United as Raya injured",
-      "published": "2026-11-21T19:53:00+00:00",
-      "first_seen": "2026-11-22T06:11:44.391142+10:00",
-      "category": "breaking"
-    },
     "2f84e53fe84f8f08": {
       "source": "Al Jazeera",
       "title": "Why is the US Army detonating lead-rich explosives in Iowa?",
@@ -19479,6 +19374,83 @@
       "published": "2026-11-28T17:50:19+00:00",
       "first_seen": "2026-11-29T03:56:41.638104+10:00",
       "category": "football"
+    },
+    "8c6c206da28d3e8e": {
+      "source": "Al Jazeera",
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "published": "2026-11-28T18:06:10+00:00",
+      "first_seen": "2026-11-29T07:57:37.145810+10:00",
+      "category": "breaking"
+    },
+    "7da2bef5ce71c0c2": {
+      "source": "Al Jazeera",
+      "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+      "published": "2026-11-28T18:27:22+00:00",
+      "first_seen": "2026-11-29T07:57:37.145810+10:00",
+      "category": "breaking"
+    },
+    "8187a8791f549b9c": {
+      "source": "BBC News",
+      "title": "Jury directions on rape myths should always be given, new guidance for England and Wales says",
+      "published": "2026-11-28T18:44:05+00:00",
+      "first_seen": "2026-11-29T07:57:37.145810+10:00",
+      "category": "breaking"
+    },
+    "c6ae9c3324e6e480": {
+      "source": "Al Jazeera",
+      "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+      "published": "2026-11-28T18:48:52+00:00",
+      "first_seen": "2026-11-29T07:57:37.145810+10:00",
+      "category": "breaking"
+    },
+    "8a18bfec6ab6e98d": {
+      "source": "Al Jazeera",
+      "title": "Former minister arrested in Paraguay\u2019s latest Ueno Bank failure fallout",
+      "published": "2026-11-28T19:17:10+00:00",
+      "first_seen": "2026-11-29T07:57:37.145810+10:00",
+      "category": "breaking"
+    },
+    "3765cc83191d2b6b": {
+      "source": "BBC News",
+      "title": "More than 50 Labour MPs and peers call for new assisted dying legislation",
+      "published": "2026-11-28T19:33:02+00:00",
+      "first_seen": "2026-11-29T07:57:37.145810+10:00",
+      "category": "breaking"
+    },
+    "ff4c5612ba861a86": {
+      "source": "BBC News",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "published": "2026-11-28T19:54:16+00:00",
+      "first_seen": "2026-11-29T07:57:37.145810+10:00",
+      "category": "breaking"
+    },
+    "f5981e0c5306e737": {
+      "source": "Al Jazeera",
+      "title": "Afghan school rocked by deadly blast",
+      "published": "2026-11-28T20:41:24+00:00",
+      "first_seen": "2026-11-29T07:57:37.145810+10:00",
+      "category": "breaking"
+    },
+    "4ce16b73e57cba00": {
+      "source": "Al Jazeera",
+      "title": "Will Spain vote in the right wing for the first time in 50 years?",
+      "published": "2026-11-28T20:47:34+00:00",
+      "first_seen": "2026-11-29T07:57:37.145810+10:00",
+      "category": "breaking"
+    },
+    "74a837f09c349125": {
+      "source": "BBC News",
+      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "published": "2026-11-28T21:06:28+00:00",
+      "first_seen": "2026-11-29T07:57:37.145810+10:00",
+      "category": "breaking"
+    },
+    "fa0244c980e74ab6": {
+      "source": "BBC News",
+      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "published": "2026-11-28T21:22:56+00:00",
+      "first_seen": "2026-11-29T07:57:37.145810+10:00",
+      "category": "breaking"
     }
   }
 }

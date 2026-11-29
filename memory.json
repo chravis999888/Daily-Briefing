@@ -2089,71 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-11-29T05:42:01.320523+00:00",
+  "last_gdelt_attempt": "2026-11-29T07:48:55.865782+00:00",
   "article_store": {
-    "0c2fdcaea77fd437": {
-      "source": "Al Jazeera",
-      "title": "Fossil fuel impasse pushes COP31 climate talks into second day of overtime",
-      "published": "2026-11-22T04:51:35+00:00",
-      "first_seen": "2026-11-22T17:39:12.248473+10:00",
-      "category": "breaking"
-    },
-    "fb5a4412e3742bb4": {
-      "source": "Al Jazeera",
-      "title": "ICE agents detain two people at Seattle airport",
-      "published": "2026-11-22T05:06:32+00:00",
-      "first_seen": "2026-11-22T17:39:12.248473+10:00",
-      "category": "breaking"
-    },
-    "325b051636b2a132": {
-      "source": "Al Jazeera",
-      "title": "Displaced Darfur families face volatile winter as Sudan aid cuts bite",
-      "published": "2026-11-22T05:21:46+00:00",
-      "first_seen": "2026-11-22T17:39:12.248473+10:00",
-      "category": "breaking"
-    },
-    "522507d3fe92fa1e": {
-      "source": "Al Jazeera",
-      "title": "Kenya\u2019s internet metering bill raises privacy and affordability concerns",
-      "published": "2026-11-22T05:38:52+00:00",
-      "first_seen": "2026-11-22T17:39:12.248473+10:00",
-      "category": "breaking"
-    },
-    "a7780dd85f9897f1": {
-      "source": "BBC News",
-      "title": "Theresa May 'aghast' at Burnham's EU plans and says 'Brexit is done'",
-      "published": "2026-11-22T06:01:14+00:00",
-      "first_seen": "2026-11-22T17:39:12.248473+10:00",
-      "category": "breaking"
-    },
-    "67e201b9477f003d": {
-      "source": "Al Jazeera",
-      "title": "What Sandpapergate reveals about Australian cricket",
-      "published": "2026-11-22T06:32:43+00:00",
-      "first_seen": "2026-11-22T17:39:12.248473+10:00",
-      "category": "breaking"
-    },
-    "6813680ed7fd293d": {
-      "source": "Al Jazeera",
-      "title": "Kansas City Current defeat Washington Spirit 2-1 to lift first NWSL title",
-      "published": "2026-11-22T06:40:18+00:00",
-      "first_seen": "2026-11-22T17:39:12.248473+10:00",
-      "category": "breaking"
-    },
-    "d4e7c25335a13e6d": {
-      "source": "Al Jazeera",
-      "title": "Why Somalia\u2019s president turned against his former ally, the UAE",
-      "published": "2026-11-22T06:59:59+00:00",
-      "first_seen": "2026-11-22T17:39:12.248473+10:00",
-      "category": "breaking"
-    },
-    "892cf7365de0e71d": {
-      "source": "Al Jazeera",
-      "title": "The European revolt may be coming to the UK",
-      "published": "2026-11-22T06:59:59+00:00",
-      "first_seen": "2026-11-22T17:39:12.248473+10:00",
-      "category": "breaking"
-    },
     "04a1afaea4f6e1fc": {
       "source": "BBC News",
       "title": "Baby thriving after 3D-printed model used to save her heart",
@@ -19370,6 +19307,48 @@
       "published": "2026-11-29T05:00:00+00:00",
       "first_seen": "2026-11-29T15:42:32.947875+10:00",
       "category": "football"
+    },
+    "9a2c930e0d51b26d": {
+      "source": "Al Jazeera",
+      "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+      "published": "2026-11-29T05:44:12+00:00",
+      "first_seen": "2026-11-29T17:49:18.895174+10:00",
+      "category": "breaking"
+    },
+    "a7a528ebd0d83e5c": {
+      "source": "Al Jazeera",
+      "title": "Journalism is quietly stifled across Latin America",
+      "published": "2026-11-29T06:41:06+00:00",
+      "first_seen": "2026-11-29T17:49:18.895174+10:00",
+      "category": "breaking"
+    },
+    "0c6353675b4dbbaf": {
+      "source": "BBC News",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "published": "2026-11-29T06:55:43+00:00",
+      "first_seen": "2026-11-29T17:49:18.895174+10:00",
+      "category": "breaking"
+    },
+    "89805a58c5e6c4cc": {
+      "source": "Al Jazeera",
+      "title": "Is there still hope for democracy in the Middle East?",
+      "published": "2026-11-29T07:11:21+00:00",
+      "first_seen": "2026-11-29T17:49:18.895174+10:00",
+      "category": "breaking"
+    },
+    "6edaead775a1dd80": {
+      "source": "Al Jazeera",
+      "title": "Real Madrid defeated by Alaves 2\u20131 as Jude Bellingham is sent off in La Liga",
+      "published": "2026-11-29T07:13:27+00:00",
+      "first_seen": "2026-11-29T17:49:18.895174+10:00",
+      "category": "breaking"
+    },
+    "ce51f9b088dbdc5c": {
+      "source": "Al Jazeera",
+      "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+      "published": "2026-11-29T07:13:32+00:00",
+      "first_seen": "2026-11-29T17:49:18.895174+10:00",
+      "category": "breaking"
     }
   }
 }

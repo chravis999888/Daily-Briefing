@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-05T19:25:51.568452+00:00",
+  "last_gdelt_attempt": "2026-12-05T21:42:54.709215+00:00",
   "article_store": {
     "8c6c206da28d3e8e": {
       "source": "Al Jazeera",
@@ -15418,6 +15418,713 @@
       "published": "2026-12-05T19:24:11+00:00",
       "first_seen": "2026-12-06T05:26:16.341096+10:00",
       "category": "breaking"
+    },
+    "c53a2bbb0de52867": {
+      "source": "Al Jazeera",
+      "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+      "published": "2026-12-05T19:24:53+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "1f2dd8815c0c7123": {
+      "source": "Al Jazeera",
+      "title": "Doha Forum 2026: Can global trust be rebuilt?",
+      "published": "2026-12-05T19:34:10+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "002edc6b9958390b": {
+      "source": "Al Jazeera",
+      "title": "Luigi Mangione says he\u2019s \u2018not a hero\u2019 as he requests 25 year jail sentence",
+      "published": "2026-12-05T19:35:28+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "293cea09dec69f91": {
+      "source": "Al Jazeera",
+      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "published": "2026-12-05T19:40:40+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking",
+      "duplicate_of": "017d4992d7fbeb59"
+    },
+    "f98575b45fdc9aef": {
+      "source": "Al Jazeera",
+      "title": "December 6 deadline looms for Israel\u2019s government: Where do things stand?",
+      "published": "2026-12-05T19:42:57+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "bfb2e0bca9784895": {
+      "source": "Al Jazeera",
+      "title": "Serbia\u2019s next gov\u2019t to stop arms exports to Israel, says student movement",
+      "published": "2026-12-05T19:56:43+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "5cbd37b989b8f93f": {
+      "source": "Al Jazeera",
+      "title": "Is Iran\u2019s influence weakening in Iraq?",
+      "published": "2026-12-05T20:06:41+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "2b733d7eeb396612": {
+      "source": "BBC News",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "published": "2026-12-05T20:16:36+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "d50e1e7d82bbbbff": {
+      "source": "Al Jazeera",
+      "title": "Hezbollah supporters block roads in protest over disarmament",
+      "published": "2026-12-05T20:31:14+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "8bbf30dbdc772f49": {
+      "source": "Al Jazeera",
+      "title": "Protesters carry \u2018coffins\u2019 in march against UK immigration reforms",
+      "published": "2026-12-05T20:34:22+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "e4eae648cc960470": {
+      "source": "Al Jazeera",
+      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "published": "2026-12-05T20:34:40+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking",
+      "duplicate_of": "c53a2bbb0de52867"
+    },
+    "3d3dd9c8825d7079": {
+      "source": "BBC News",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "published": "2026-12-05T20:46:13+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "00a4d4b970ca78d8": {
+      "source": "Al Jazeera",
+      "title": "Man United fans block team bus, delaying Coventry match",
+      "published": "2026-12-05T20:52:02+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "0791e047f01f0398": {
+      "source": "BBC News",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "published": "2026-12-05T20:56:26+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "a93278e14386f996": {
+      "source": "Al Jazeera",
+      "title": "Iran\u2019s national identity in the face of the US-Israeli War",
+      "published": "2026-12-05T21:11:39+00:00",
+      "first_seen": "2026-12-06T07:43:15.414736+10:00",
+      "category": "breaking"
+    },
+    "48e26e7bf8edadb4": {
+      "source": "SMH",
+      "title": "\u2018If you\u2019re with him, you need to run\u2019: The whisper that unmasked a serial liar",
+      "published": "2026-12-05T18:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "efb03ea44b343872": {
+      "source": "SMH",
+      "title": "We\u2019ve done two stints living abroad with young kids. This is what I have learnt",
+      "published": "2026-12-05T18:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "3763ff91e7c9bf9c": {
+      "source": "SMH",
+      "title": "Sagittarius: Immerse yourself in company that will raise your frequency",
+      "published": "2026-12-05T18:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "5412548daa3ae00a": {
+      "source": "SMH",
+      "title": "Take it from 102-year-old Brian Barry, these three habits will make you feel younger",
+      "published": "2026-12-05T18:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "693c9b4c252592bf": {
+      "source": "The Age",
+      "title": "\u2018If you\u2019re with him, you need to run\u2019: The whisper that unmasked a serial liar",
+      "published": "2026-12-05T18:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "48e26e7bf8edadb4"
+    },
+    "c6212b49cb0aec06": {
+      "source": "The Age",
+      "title": "We\u2019ve done two stints living abroad with young kids. This is what I have learnt",
+      "published": "2026-12-05T18:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "efb03ea44b343872"
+    },
+    "6e62f1537f67719d": {
+      "source": "The Age",
+      "title": "Sagittarius: Immerse yourself in company that will raise your frequency",
+      "published": "2026-12-05T18:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "3763ff91e7c9bf9c"
+    },
+    "09cf845377a7cd27": {
+      "source": "The Age",
+      "title": "Take it from 102-year-old Brian Barry, these three habits will make you feel younger",
+      "published": "2026-12-05T18:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "5412548daa3ae00a"
+    },
+    "bd0c9fe628a2a486": {
+      "source": "SMH",
+      "title": "I\u2019ll have too much money by the time I\u2019m 85. How can I spend it quicker?",
+      "published": "2026-12-05T18:01:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "9f836d6dffaadb9d": {
+      "source": "SMH",
+      "title": "If you learn one money lesson from Warren Buffett, make it this",
+      "published": "2026-12-05T18:01:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "b9eee62be5c5068b": {
+      "source": "The Age",
+      "title": "I\u2019ll have too much money by the time I\u2019m 85. How can I spend it quicker?",
+      "published": "2026-12-05T18:01:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "bd0c9fe628a2a486"
+    },
+    "36ce3a5a32bbd57b": {
+      "source": "The Age",
+      "title": "If you learn one money lesson from Warren Buffett, make it this",
+      "published": "2026-12-05T18:01:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "9f836d6dffaadb9d"
+    },
+    "c943f1ef28d8c86b": {
+      "source": "ABC News",
+      "title": "Weather quiz: Rank Australia's hottest, wettest and c-c-coldest places",
+      "published": "2026-12-05T18:30:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "30938383694e3c7c": {
+      "source": "ABC News",
+      "title": "Delicacy most Aussies have never eaten could net millions for island",
+      "published": "2026-12-05T18:30:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "311b64d3f7d44a2c": {
+      "source": "ABC News",
+      "title": "Can Australia's summer music festivals weather the rising cost of climate risk?",
+      "published": "2026-12-05T18:30:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "b09cab81d1df1932": {
+      "source": "SMH",
+      "title": "\u2018It wasn\u2019t my choice\u2019: The strange disappearance of Britain\u2019s greatest living explorer",
+      "published": "2026-12-05T18:30:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "f0175acadb785d79": {
+      "source": "SMH",
+      "title": "Rethinking what it is to be human in the age of AI",
+      "published": "2026-12-05T18:30:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "d00630930d976ad6": {
+      "source": "SMH",
+      "title": "Why this PNG Chiefs recruit wants to live outside the compound",
+      "published": "2026-12-05T18:30:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "5e776d221f6a48fe": {
+      "source": "The Age",
+      "title": "\u2018It wasn\u2019t my choice\u2019: The strange disappearance of Britain\u2019s greatest living explorer",
+      "published": "2026-12-05T18:30:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "b09cab81d1df1932"
+    },
+    "c10a1b7ae89a4b20": {
+      "source": "The Age",
+      "title": "Rethinking what it is to be human in the age of AI",
+      "published": "2026-12-05T18:30:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "f0175acadb785d79"
+    },
+    "ef5786852f32fea7": {
+      "source": "The Age",
+      "title": "Why this PNG Chiefs recruit wants to live outside the compound",
+      "published": "2026-12-05T18:30:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "d00630930d976ad6"
+    },
+    "7492bf9a03095454": {
+      "source": "SMH",
+      "title": "\u2018Why Mackay?\u2019 How a regional town scored an international Disney exhibition",
+      "published": "2026-12-05T19:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "ff548dfd55e64a90": {
+      "source": "SMH",
+      "title": "One island, four cultures and three ways to do Mauritius",
+      "published": "2026-12-05T19:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "007fb7e8574cf07c": {
+      "source": "SMH",
+      "title": "Greens eye outer suburbs and ministers\u2019 seats after barnstorming Victoria",
+      "published": "2026-12-05T19:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "aba466b311513f6c": {
+      "source": "SMH",
+      "title": "A fever, vomiting and nearly three world records: Inside Lani Pallister\u2019s extraordinary week",
+      "published": "2026-12-05T19:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "8ab67ff2a82c11d1": {
+      "source": "The Age",
+      "title": "\u2018Why Mackay?\u2019 How a regional town scored an international Disney exhibition",
+      "published": "2026-12-05T19:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "7492bf9a03095454"
+    },
+    "6fd3b23be2d3dd6a": {
+      "source": "The Age",
+      "title": "One island, four cultures and three ways to do Mauritius",
+      "published": "2026-12-05T19:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "ff548dfd55e64a90"
+    },
+    "86f811e545c9670b": {
+      "source": "The Age",
+      "title": "Greens eye outer suburbs and ministers\u2019 seats after barnstorming Victoria",
+      "published": "2026-12-05T19:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "007fb7e8574cf07c"
+    },
+    "3d8f2438baf3b0f2": {
+      "source": "The Age",
+      "title": "A fever, vomiting and nearly three world records: Inside Lani Pallister\u2019s extraordinary week",
+      "published": "2026-12-05T19:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "aba466b311513f6c"
+    },
+    "1d8d42b34c3a8e43": {
+      "source": "ABC News",
+      "title": "Woman avoids 18-month wait for ADHD specialist by seeing GP",
+      "published": "2026-12-05T19:02:33+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "677b1621ed84f8a0": {
+      "source": "ABC News",
+      "title": "Victoria's Treaty costs $1.1 billion, but could generate twice that",
+      "published": "2026-12-05T19:05:35+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "be6b5ff063aa966b": {
+      "source": "ABC News",
+      "title": "Australian among eight hostages killed in siege at Pakistan mine",
+      "published": "2026-12-05T19:16:26+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "25f5961cab234e47": {
+      "source": "ABC News",
+      "title": "Top takeaways from the historic Victorian election",
+      "published": "2026-12-05T19:33:22+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "1e2dce9929c742f4": {
+      "source": "ABC News",
+      "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
+      "published": "2026-12-05T19:38:53+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "bfe9c94547cf18a7": {
+      "source": "ABC News",
+      "title": "Why did militants in Pakistan take Australians hostage?",
+      "published": "2026-12-05T19:56:49+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "c9e4559ef32c7deb": {
+      "source": "ABC News",
+      "title": "Man charged over Melbourne crash that killed woman and unborn child",
+      "published": "2026-12-05T20:02:55+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "faea1cbcd4df045d": {
+      "source": "ABC News",
+      "title": "Pothole pain has SA drivers fearing 'becoming like Victoria'",
+      "published": "2026-12-05T20:08:04+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "eefdffe3c867bb21": {
+      "source": "ABC News",
+      "title": "Aussie duo strike world gold for Dolphins in Beijing",
+      "published": "2026-12-05T20:14:20+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "23166aa539f61ec9": {
+      "source": "ABC News",
+      "title": "'Hair dryer' heat to exceed 40C across parts of Australia",
+      "published": "2026-12-05T20:24:15+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "e244833ced3770b4": {
+      "source": "ABC News",
+      "title": "Diamonds dethroned in world rankings after 13 years on top",
+      "published": "2026-12-05T20:27:08+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "96e0ea2071398c98": {
+      "source": "ABC News",
+      "title": "As bee numbers collapse, pollination is a full-time job",
+      "published": "2026-12-05T20:30:48+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "2127bff53ca81fe1": {
+      "source": "SMH",
+      "title": "Firing squad executes Fort Hood gunman after string of failed appeals",
+      "published": "2026-12-05T20:41:32+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "6cd3d4ac5830c83f": {
+      "source": "The Age",
+      "title": "Firing squad executes Fort Hood gunman after string of failed appeals",
+      "published": "2026-12-05T20:41:32+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "2127bff53ca81fe1"
+    },
+    "d4ec65b6c3e7d397": {
+      "source": "SMH",
+      "title": "Australian hostage killed in Pakistan mine attack",
+      "published": "2026-12-05T20:53:33+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "5d021f7ecc39ba59": {
+      "source": "The Age",
+      "title": "Australian hostage killed in Pakistan mine attack",
+      "published": "2026-12-05T20:53:33+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "d4ec65b6c3e7d397"
+    },
+    "0765353b7248935e": {
+      "source": "ABC News",
+      "title": "What to know as Tasmania heads into bushfire season",
+      "published": "2026-12-05T21:03:25+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "b70a3d722f7841dc": {
+      "source": "SMH",
+      "title": "Driver charged over fatal Melbourne crash",
+      "published": "2026-12-05T21:14:39+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "2477bbb2ab7ab991": {
+      "source": "The Age",
+      "title": "Driver charged over fatal Melbourne crash",
+      "published": "2026-12-05T21:14:39+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "b70a3d722f7841dc"
+    },
+    "6be0acda216402c3": {
+      "source": "ABC News",
+      "title": "They look like toys, but guns printed in bedrooms pose deadly risk",
+      "published": "2026-12-05T21:17:34+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "a6d4f418e46abb50": {
+      "source": "ABC News",
+      "title": "'We come unseen\u2019: The obscure history of this stretch of the Brisbane River",
+      "published": "2026-12-05T21:17:34+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "a8b822539069e9df": {
+      "source": "ABC News",
+      "title": "Protesting fans block Manchester United bus, delay EPL game",
+      "published": "2026-12-05T21:19:51+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "ee03882e34214a00": {
+      "source": "SMH",
+      "title": "Gardner steals show before pitch complaints tarnish Sixers WBBL triumph",
+      "published": "2026-12-05T21:29:44+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "0379c5dd0a793c0d": {
+      "source": "The Age",
+      "title": "Gardner steals show before pitch complaints tarnish Sixers WBBL triumph",
+      "published": "2026-12-05T21:29:44+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "ee03882e34214a00"
+    },
+    "820f524e647cb8b8": {
+      "source": "ABC News",
+      "title": "Temperatures set to soar across Queensland",
+      "published": "2026-12-05T21:32:08+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "7dc0ed83fd4ea106": {
+      "source": "SMH",
+      "title": "One Australian killed, others now safe in Pakistan gold mine attack",
+      "published": "2026-12-05T21:33:30+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia"
+    },
+    "d1a2b62f0f849e3d": {
+      "source": "The Age",
+      "title": "One Australian killed, others now safe in Pakistan gold mine attack",
+      "published": "2026-12-05T21:33:30+00:00",
+      "first_seen": "2026-12-06T07:43:16.458909+10:00",
+      "category": "australia",
+      "duplicate_of": "7dc0ed83fd4ea106"
+    },
+    "52250b93bbec613a": {
+      "source": "ScienceDaily",
+      "title": "Scientists say the human family tree may need a radical rewrite",
+      "published": "2026-11-21T13:44:55+00:00",
+      "first_seen": "2026-12-06T07:43:19.021931+10:00",
+      "category": "archaeology"
+    },
+    "b8fd480fd9a94f4e": {
+      "source": "Nature",
+      "title": "OpenAI claims another maths breakthrough as Poincar\u00e9 conjecture falls to AI",
+      "published": "2026-12-05T00:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:19.021931+10:00",
+      "category": "archaeology"
+    },
+    "b4f028696871a5b9": {
+      "source": "Marca",
+      "title": "Gim\u00e9nez: \"Al Cholo le debo la vida, desde los 19 a\u00f1os he estado con \u00e9l\"",
+      "published": "2026-11-07T06:10:52+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "a9c3dba2200f2322": {
+      "source": "Marca",
+      "title": "La paradoja de Hugo Duro ante el Real Madrid",
+      "published": "2026-11-07T06:40:21+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "07faaed6973d803f": {
+      "source": "Marca",
+      "title": "M\u00e1laga - Racing de Santander: horario, d\u00f3nde ver en TV y canal del partido de LaLiga EA Sports",
+      "published": "2026-11-07T07:14:42+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "861055a4beb0a4bb": {
+      "source": "Marca",
+      "title": "\"Un multihomenaje para la eternidad\"",
+      "published": "2026-11-07T07:16:47+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "824618a3b0739f1d": {
+      "source": "Marca",
+      "title": "A qu\u00e9 hora es el Espanyol - Deportivo: horario y d\u00f3nde ver hoy en TV y online el partido de LaLiga EA Sports",
+      "published": "2026-11-07T07:34:55+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football",
+      "duplicate_of": "a913f33258f452b1"
+    },
+    "9e95b0dba35fba33": {
+      "source": "Kicker",
+      "title": "\"Die Arena leuchtet mal eine ganze Woche gr\u00fcn\": Baum ist stolz auf die \"Augsburger Woche\"",
+      "published": "2026-12-05T19:51:11+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "b05ea7d883af9202": {
+      "source": "Kicker",
+      "title": "Monaco - Angers: Tor zum 0:1 durch El Ouazzani in der 6. Minute",
+      "published": "2026-12-05T19:55:40+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "925211eac4215abc": {
+      "source": "Kicker",
+      "title": "Lens - Le Havre: Tor zum 0:1 durch Sasso in der 10. Minute",
+      "published": "2026-12-05T19:58:07+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "3e615ff4e3bb408f": {
+      "source": "Kicker",
+      "title": "Der Gefoulte schie\u00dft selbst und scheitert: McTominay patzt vom Punkt",
+      "published": "2026-12-05T20:00:13+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "7ff061035c494802": {
+      "source": "Kicker",
+      "title": "Neapel - Lecce: Tor zum 0:1 durch Geubbels in der 10. Minute",
+      "published": "2026-12-05T20:00:23+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "c0c31a3f6a5ed2ce": {
+      "source": "Kicker",
+      "title": "Schuster \u00fcber die \"besonderen Charakterz\u00fcge\" seiner Freiburger",
+      "published": "2026-12-05T20:05:36+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "70b4e747b572c5ee": {
+      "source": "Kicker",
+      "title": "Monaco - Angers: Tor in der 25. Minute",
+      "published": "2026-12-05T20:13:51+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "c65a834ea21cb040": {
+      "source": "Kicker",
+      "title": "Pochettino will nach Bus-Blockade der Fans \"Br\u00fccken bauen\"",
+      "published": "2026-12-05T20:30:46+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "30eaca3ffbcab613": {
+      "source": "Kicker",
+      "title": "\"Einen Schritt voraus\": Ilzer m\u00f6chte die L\u00fccke zu Freiburg \"einigerma\u00dfen schlie\u00dfen\"",
+      "published": "2026-12-05T20:35:34+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "6d70ae1dc352f1f6": {
+      "source": "Kicker",
+      "title": "LIVE! Schmeichelhafte F\u00fchrung f\u00fcr ManCity: Haaland verwandelt Elfer eiskalt",
+      "published": "2026-12-05T20:48:58+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "eb74f2af2a2731be": {
+      "source": "Kicker",
+      "title": "Nach Adeyemis schlechtem Kontakt: Gavi schlie\u00dft \u00fcberlegt in die kurze Ecke ab",
+      "published": "2026-12-05T20:51:38+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "ccdb6e0cece3f0ae": {
+      "source": "Kicker",
+      "title": "Stra\u00dfburg - Lorient: Tor zum 0:1 durch Kon\u00e9 in der 49. Minute",
+      "published": "2026-12-05T20:53:11+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "0ff77c46bbf2c3f1": {
+      "source": "Kicker",
+      "title": "102 Ballkontakte unter Klopps Augen: Spielt sich Knauff \"in die Notizb\u00fccher\" der DFB-Verantwortlichen?",
+      "published": "2026-12-05T21:00:00+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "61d55eee7a7f02f4": {
+      "source": "Kicker",
+      "title": "Stra\u00dfburg - Lorient: Tor zum 0:2 durch Kon\u00e9 in der 58. Minute",
+      "published": "2026-12-05T21:02:45+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "abf0e028d0f2c9df": {
+      "source": "Kicker",
+      "title": "Unerm\u00fcdlicher Antreiber: Knauff als \"Sinnbild f\u00fcr die neue Eintracht\"",
+      "published": "2026-12-05T21:04:01+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "6756be7316904b54": {
+      "source": "Kicker",
+      "title": "Monaco - Angers: Tor in der 76. Minute",
+      "published": "2026-12-05T21:24:13+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "28eeded3edafb10c": {
+      "source": "Kicker",
+      "title": "Wilde Schlussphase: Hannover-Keeper Weinkauf trifft zum 3:3 gegen Hertha",
+      "published": "2026-12-05T21:25:09+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "76b47ad81776b4fa": {
+      "source": "Kicker",
+      "title": "In Robben-Manier von der anderen Seite: Gordon trifft satt ins lange Eck",
+      "published": "2026-12-05T21:29:03+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "30d88564f07f7f7f": {
+      "source": "Kicker",
+      "title": "Monaco - Angers: Tor zum 2:1 durch Abline in der 89. Minute",
+      "published": "2026-12-05T21:37:30+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
+    },
+    "0cfb1f919e9eba52": {
+      "source": "Kicker",
+      "title": "Barcelona - CEL: Tor in der 68. Minute",
+      "published": "2026-12-05T21:40:19+00:00",
+      "first_seen": "2026-12-06T07:43:24.412072+10:00",
+      "category": "football"
     }
   }
 }

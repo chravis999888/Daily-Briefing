@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-06T01:04:51.661826+00:00",
+  "last_gdelt_attempt": "2026-12-06T03:22:45.277936+00:00",
   "article_store": {
     "b6d4b3814925f89b": {
       "source": "BBC News",
@@ -16211,6 +16211,13 @@
       "published": "2026-12-05T23:14:13+00:00",
       "first_seen": "2026-12-06T12:58:08.141080+10:00",
       "category": "football"
+    },
+    "939e18f017c5a6c6": {
+      "source": "Al Jazeera",
+      "title": "Hegseth calls Fort Hood execution by firing squad \u2018justice\u2019",
+      "published": "2026-12-06T02:51:02+00:00",
+      "first_seen": "2026-12-06T13:23:14.163510+10:00",
+      "category": "breaking"
     }
   }
 }

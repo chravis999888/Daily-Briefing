@@ -2089,748 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-06T12:53:10.322684+00:00",
+  "last_gdelt_attempt": "2026-12-06T18:03:07.064485+00:00",
   "article_store": {
-    "1ff5b7fa307efa5c": {
-      "source": "BBC News",
-      "title": "Tory plan to sell off London's Victorian jails to raise \u00a31.4bn",
-      "published": "2026-11-24T14:02:03+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "0d48ca4bf99783da": {
-      "source": "BBC News",
-      "title": "We've released our debut album - nearly 40 years after it was recorded",
-      "published": "2026-11-28T09:31:53+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "75dee9edef64f561": {
-      "source": "Al Jazeera",
-      "title": "Did Iran use Musk\u2019s Starlink in attacks against US forces?",
-      "published": "2026-11-29T12:05:31+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "f1a3e3ae5f73b4fa": {
-      "source": "Al Jazeera",
-      "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
-      "published": "2026-11-29T12:15:03+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "e9b64eefb127f730": {
-      "source": "Al Jazeera",
-      "title": "Two killed in Bangladesh violence amid tensions over Hasina\u2019s return plan",
-      "published": "2026-11-29T12:16:59+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "3ff497ca486cdf14": {
-      "source": "BBC News",
-      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-      "published": "2026-11-29T12:45:33+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "126eef168791accd": {
-      "source": "BBC News",
-      "title": "England hold nerve to seal T20 series victory over Australia",
-      "published": "2026-11-29T12:48:26+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "381e183f5b57ff49": {
-      "source": "Al Jazeera",
-      "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
-      "published": "2026-11-29T12:50:44+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "1f12be55053a0a8d": {
-      "source": "Al Jazeera",
-      "title": "Flames rise from burning ship near Strait of Hormuz",
-      "published": "2026-11-29T12:55:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "526be67366523033": {
-      "source": "BBC News",
-      "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
-      "published": "2026-11-29T13:11:09+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "1593a3527f16173d": {
-      "source": "Al Jazeera",
-      "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
-      "published": "2026-11-29T13:12:25+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "349a3f8f5f004547": {
-      "source": "Al Jazeera",
-      "title": "Sudan\u2019s disappeared: Displacement and detentions tear families apart",
-      "published": "2026-11-29T13:14:03+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "9d44c9d32b760506": {
-      "source": "BBC News",
-      "title": "Man charged with 16-year-old girl's murder",
-      "published": "2026-11-29T13:23:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "e11b5b1397f64525": {
-      "source": "Al Jazeera",
-      "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-      "published": "2026-11-29T13:26:13+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "553ced77cf311eaf": {
-      "source": "Al Jazeera",
-      "title": "Arsenal vs Manchester City LIVE: Premier League",
-      "published": "2026-11-29T13:30:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking",
-      "duplicate_of": "42507e7be1504420"
-    },
-    "f98a8703e2783b3a": {
-      "source": "Al Jazeera",
-      "title": "\u2018War can end tomorrow\u2019: Saudi-led coalition urges Houthis to join UN plan",
-      "published": "2026-11-29T13:40:35+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "cbe22f52a3453bb2": {
-      "source": "Al Jazeera",
-      "title": "Iran\u2019s currency hits grim new milestone of 3 million rials to the dollar",
-      "published": "2026-11-29T13:45:06+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "563e95bc2867be5f": {
-      "source": "BBC News",
-      "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
-      "published": "2026-11-29T14:09:46+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "0829761016347db5": {
-      "source": "BBC News",
-      "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-      "published": "2026-11-29T14:30:58+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "641e71d819da1e8c": {
-      "source": "Al Jazeera",
-      "title": "France slips into recession: What next for ailing economy as elections loom",
-      "published": "2026-11-29T14:40:04+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "b514f61c3ab37af8": {
-      "source": "Al Jazeera",
-      "title": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
-      "published": "2026-11-29T14:48:38+00:00",
-      "first_seen": "2026-11-30T01:05:05.447661+10:00",
-      "category": "breaking"
-    },
-    "d16b2e4f8f31fba2": {
-      "source": "ABC News",
-      "title": "New Adelaide pit building to cost $36 million",
-      "published": "2026-11-29T05:57:13+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "4953a9aa56f42a7f": {
-      "source": "ABC News",
-      "title": "Patients of 'invisible' illness call for treatments to be subsidised",
-      "published": "2026-11-29T06:13:59+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "6e7ebc74f867bdbc": {
-      "source": "ABC News",
-      "title": "Police investigate unexplained death in western suburbs",
-      "published": "2026-11-29T06:36:06+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "ab8b1ba0f579f559": {
-      "source": "ABC News",
-      "title": "'Humbled' Labor giants weigh in as Victorian opposition remains unclear",
-      "published": "2026-11-29T07:37:34+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "e48a218a0cef8570": {
-      "source": "ABC News",
-      "title": "Feeney wins first Supercars championship at Adelaide finale",
-      "published": "2026-11-29T07:39:44+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "b232b33554030c99": {
-      "source": "SMH",
-      "title": "Bloodbath in Victoria Labor\u2019s worst ever election result",
-      "published": "2026-11-29T07:46:36+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "83ed9bd45cf5a56c": {
-      "source": "SMH",
-      "title": "Labor suffered a cataclysmic defeat. The red flags were ignored in an expletive-laden rant",
-      "published": "2026-11-29T07:56:56+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "c24eb52b561e45fa": {
-      "source": "The Age",
-      "title": "Labor suffered a cataclysmic defeat. The red flags were ignored in an expletive-laden rant",
-      "published": "2026-11-29T07:56:56+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "83ed9bd45cf5a56c"
-    },
-    "105cc9a5fe5a85f3": {
-      "source": "SMH",
-      "title": "As an ICU doctor, I face life and death every day. Then one Saturday, a phone call derailed me",
-      "published": "2026-11-29T08:00:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "0ece7656d9ffc825": {
-      "source": "SMH",
-      "title": "Lego used to be the scrappy underdog of toys. Now, it\u2019s cross-promotional junk",
-      "published": "2026-11-29T08:00:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "d3d25551ab303365": {
-      "source": "The Age",
-      "title": "As an ICU doctor, I face life and death every day. Then one Saturday, a phone call derailed me",
-      "published": "2026-11-29T08:00:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "105cc9a5fe5a85f3"
-    },
-    "c2f404e32ac6c1c6": {
-      "source": "The Age",
-      "title": "Lego used to be the scrappy underdog of toys. Now, it\u2019s cross-promotional junk",
-      "published": "2026-11-29T08:00:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "0ece7656d9ffc825"
-    },
-    "d46170c270b51ef6": {
-      "source": "SMH",
-      "title": "Beach Boys co-founder Mike Love dies at 85",
-      "published": "2026-11-29T08:14:19+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "7ebdee57cc7885da": {
-      "source": "The Age",
-      "title": "Beach Boys co-founder Mike Love dies at 85",
-      "published": "2026-11-29T08:14:19+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "d46170c270b51ef6"
-    },
-    "5bd1b491cba76303": {
-      "source": "SMH",
-      "title": "Four teens killed in horror Queensland crash",
-      "published": "2026-11-29T08:19:35+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "23bfeb372203fd2d": {
-      "source": "The Age",
-      "title": "Four teens killed in horror Queensland crash",
-      "published": "2026-11-29T08:19:35+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "5bd1b491cba76303"
-    },
-    "555d90939f9efd1f": {
-      "source": "SMH",
-      "title": "How your neighbours voted: Inside Labor\u2019s booth-by-booth destruction",
-      "published": "2026-11-29T08:30:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "654a1e406bf5766c": {
-      "source": "The Age",
-      "title": "How your neighbours voted: Inside Labor\u2019s booth-by-booth destruction",
-      "published": "2026-11-29T08:30:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "555d90939f9efd1f"
-    },
-    "4b354d2f28abe740": {
-      "source": "SMH",
-      "title": "Cricket Australia ends \u2018ongoing speculation\u2019 about Cummins captaincy",
-      "published": "2026-11-29T08:31:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "a73bf0120ead009d": {
-      "source": "The Age",
-      "title": "Cricket Australia ends \u2018ongoing speculation\u2019 about Cummins captaincy",
-      "published": "2026-11-29T08:31:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "4b354d2f28abe740"
-    },
-    "0ac143ad8023bc16": {
-      "source": "SMH",
-      "title": "Bizarre beach discovery triggers major hazard response",
-      "published": "2026-11-29T08:34:05+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "0e6422d92714d016": {
-      "source": "The Age",
-      "title": "Bizarre beach discovery triggers major hazard response",
-      "published": "2026-11-29T08:34:05+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "0ac143ad8023bc16"
-    },
-    "06f695c679130216": {
-      "source": "ABC News",
-      "title": "Unheralded German cruises to Australian PGA Championship",
-      "published": "2026-11-29T08:36:42+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "e777e6001e6336e6": {
-      "source": "SMH",
-      "title": "Sydney murderer provided \u2018critical alibi\u2019 for friend also accused of killing wife",
-      "published": "2026-11-29T08:40:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "e3e53298bda8cd2a": {
-      "source": "The Age",
-      "title": "Sydney murderer provided \u2018critical alibi\u2019 for friend also accused of killing wife",
-      "published": "2026-11-29T08:40:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "e777e6001e6336e6"
-    },
-    "b1dd7c5319072114": {
-      "source": "SMH",
-      "title": "Johnson fires up after early wicket",
-      "published": "2026-11-29T08:44:56+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "c66564cc6e0c227b": {
-      "source": "The Age",
-      "title": "Johnson fires up after early wicket",
-      "published": "2026-11-29T08:44:56+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "b1dd7c5319072114"
-    },
-    "2260ad2c6eeabc35": {
-      "source": "The Age",
-      "title": "Buckle up folks, we are in for interesting times",
-      "published": "2026-11-29T09:00:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "e4e1a5ef905febe3": {
-      "source": "ABC News",
-      "title": "Mike Love, whose voice helped define the sound of summer, dies at 85",
-      "published": "2026-11-29T09:29:48+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "79142cbab542d669": {
-      "source": "SMH",
-      "title": "Ol\u2019 Blue Eyes gets the wobbles",
-      "published": "2026-11-29T10:00:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "7672b041e6f5abab": {
-      "source": "The Age",
-      "title": "Ol\u2019 Blue Eyes gets the wobbles",
-      "published": "2026-11-29T10:00:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "79142cbab542d669"
-    },
-    "093bdb00d2d90948": {
-      "source": "SMH",
-      "title": "Aussie youngster's impressive juggling act",
-      "published": "2026-11-29T10:13:18+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "0584de8e2afaf9e3": {
-      "source": "The Age",
-      "title": "Aussie youngster's impressive juggling act",
-      "published": "2026-11-29T10:13:18+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "093bdb00d2d90948"
-    },
-    "1235cf2d0c84ddda": {
-      "source": "SMH",
-      "title": "Marsh, Overton exchange heated words",
-      "published": "2026-11-29T10:33:48+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "9957ceec027fbb90": {
-      "source": "The Age",
-      "title": "Marsh, Overton exchange heated words",
-      "published": "2026-11-29T10:33:48+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "1235cf2d0c84ddda"
-    },
-    "f287482751f66655": {
-      "source": "SMH",
-      "title": "Daniel Andrews breaks silence to defend Labor\u2019s legacy after crushing defeat",
-      "published": "2026-11-29T10:34:07+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "64c46d3bd36416b5": {
-      "source": "The Age",
-      "title": "Daniel Andrews breaks silence to defend Labor\u2019s legacy after crushing defeat",
-      "published": "2026-11-29T10:34:07+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "f287482751f66655"
-    },
-    "665be6a416ce24d9": {
-      "source": "SMH",
-      "title": "Perth quarantine facility to be turned into prison",
-      "published": "2026-11-29T11:02:22+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "2f826285de4e4365": {
-      "source": "The Age",
-      "title": "Perth quarantine facility to be turned into prison",
-      "published": "2026-11-29T11:02:22+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "665be6a416ce24d9"
-    },
-    "a61428333687bad7": {
-      "source": "SMH",
-      "title": "Best of cartoons, November 30, 2026",
-      "published": "2026-11-29T11:28:30+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "1f7042a57a05afd6": {
-      "source": "The Age",
-      "title": "Best of cartoons, November 30, 2026",
-      "published": "2026-11-29T11:28:30+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "a61428333687bad7"
-    },
-    "d12975ebdb8085f1": {
-      "source": "SMH",
-      "title": "Mike Love, co-founder of Beach Boys and lead singer of \u2018California Girls\u2019, has died at 85",
-      "published": "2026-11-29T12:01:42+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "24fdf32c00879892": {
-      "source": "The Age",
-      "title": "Mike Love, co-founder of Beach Boys and lead singer of \u2018California Girls\u2019, has died at 85",
-      "published": "2026-11-29T12:01:42+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "d12975ebdb8085f1"
-    },
-    "cf2bd6e2c4e9a0b5": {
-      "source": "ABC News",
-      "title": "Saudi Arabia says the Yemen war could end 'tomorrow' if Houthis accept plan",
-      "published": "2026-11-29T12:32:47+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "2e80a124b6f37889": {
-      "source": "SMH",
-      "title": "Superquiz, Monday, November 30",
-      "published": "2026-11-29T12:59:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "8ef178bade2577af": {
-      "source": "The Age",
-      "title": "Superquiz, Monday, November 30",
-      "published": "2026-11-29T12:59:00+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia",
-      "duplicate_of": "2e80a124b6f37889"
-    },
-    "075682b9d4072e35": {
-      "source": "ABC News",
-      "title": "Live: Piastri starts fourth as drivers face mandatory pit stops in Qatar",
-      "published": "2026-11-29T14:25:14+00:00",
-      "first_seen": "2026-11-30T01:05:05.875320+10:00",
-      "category": "australia"
-    },
-    "0d8ae52d968ee722": {
-      "source": "ScienceDaily",
-      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
-      "published": "2026-11-29T13:37:04+00:00",
-      "first_seen": "2026-11-30T01:05:08.136345+10:00",
-      "category": "archaeology"
-    },
-    "6b266ac1fe7e6f2c": {
-      "source": "Kicker",
-      "title": "Regionalliga: 24 witterungsbedingte Absagen an diesem Wochenende",
-      "published": "2026-11-29T12:15:42+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "df117b5497bcb3aa": {
-      "source": "Kicker",
-      "title": "Hoene\u00df \u00fcber Kimmich: \"Jeder darf mal einen Fehler machen\"",
-      "published": "2026-11-29T12:30:31+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "64f2b8433f853b97": {
-      "source": "Kicker",
-      "title": "Playoffs gewinnen und doch weiter zittern? Finnlands kuriose Situation",
-      "published": "2026-11-29T12:48:12+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "58b04250d75f9004": {
-      "source": "Kicker",
-      "title": "Zingler: \"Wenn wir so weiter Fu\u00dfball spielen, werden wir sang- und klanglos absteigen\"",
-      "published": "2026-11-29T13:11:09+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "6739fc459fe81141": {
-      "source": "Kicker",
-      "title": "\"Hoffe, du vergisst das nicht\": Kettemanns bemerkenswerte Botschaft an Muslic",
-      "published": "2026-11-29T13:14:53+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "a9621483718867a5": {
-      "source": "Kicker",
-      "title": "LIVE! Starke Flanke von Scherhant - Freiburg aktuell Erster",
-      "published": "2026-11-29T13:25:56+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "2a088d74416d6a9a": {
-      "source": "Kicker",
-      "title": "Blessur vorm Endspurt: Ter Stegen f\u00e4llt bei Ajax aus",
-      "published": "2026-11-29T13:41:18+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "a63e56a094abdb30": {
-      "source": "Kicker",
-      "title": "Wirtz-Assist und Frimpongs Eigentor: Everton ringt Liverpool Remis ab",
-      "published": "2026-11-29T13:53:33+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "acddcae59f5968d3": {
-      "source": "Kicker",
-      "title": "Auxerre - Marseille: Tor zum 0:1 durch Gouiri in der 5. Minute",
-      "published": "2026-11-29T14:11:14+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "cc1a4bf2deb5230e": {
-      "source": "Kicker",
-      "title": "Der gesuchte Pragmatiker: Thorup soll Lustrinelli bei Union beerben",
-      "published": "2026-11-29T14:20:31+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "ab78079d09906b46": {
-      "source": "Kicker",
-      "title": "4:1 gegen die Fortuna: Spitzenreiter Viktoria auch im K\u00f6lner Derby torhungrig",
-      "published": "2026-11-29T14:22:10+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "1caa153e8d9724ee": {
-      "source": "Kicker",
-      "title": "Valencia - Osasuna: Tor zum 0:1 durch Ruben Garcia in der 63. Minute",
-      "published": "2026-11-29T14:26:18+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "bb45ecbb7c7ade54": {
-      "source": "Kicker",
-      "title": "Valencia - Osasuna: Tor zum 1:1 durch Hugo Duro in der 74. Minute",
-      "published": "2026-11-29T14:36:29+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "0144ad7aedd00afc": {
-      "source": "Kicker",
-      "title": "Heu\u00dfer kontert Jubilar Glatzel: Braunschweig erzwingt Remis gegen Wolfsburg",
-      "published": "2026-11-29T14:38:09+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "df12db984245cb6a": {
-      "source": "Kicker",
-      "title": "LIVE! Aufsteiger Meppen bei SVWW zu Gast",
-      "published": "2026-11-29T14:50:34+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "5ba1f4843ca6e02e": {
-      "source": "Kicker",
-      "title": "VAL - Osasuna: Tor in der 88. Minute",
-      "published": "2026-11-29T14:51:18+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "82a6b7a9232f6997": {
-      "source": "Kicker",
-      "title": "Auxerre - Marseille: Rote Karte f\u00fcr Tuanzebe in der 45.+2 Minute",
-      "published": "2026-11-29T14:53:50+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "682fe903aab020d8": {
-      "source": "Kicker",
-      "title": "Auxerre - MAR: Tor in der 48. Minute",
-      "published": "2026-11-29T14:54:17+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "c76fa0e1cb383d52": {
-      "source": "Kicker",
-      "title": "Auxerre - MAR: Elfmeter in der 48. Minute",
-      "published": "2026-11-29T14:54:24+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "cc7626afbc0b64cf": {
-      "source": "Kicker",
-      "title": "Parallelen zum Hinspiel: Platzverweis kostet Ulm den Sieg gegen die Stuttgarter Kickers",
-      "published": "2026-11-29T14:57:15+00:00",
-      "first_seen": "2026-11-30T01:05:12.307182+10:00",
-      "category": "football"
-    },
-    "4284aa94b06a5e36": {
-      "source": "BBC News",
-      "title": "Download now",
-      "published": "2025-04-30T14:04:28+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "f5604594f638b4c1": {
-      "source": "BBC News",
-      "title": "Lego octopus believed to be from cargo spill 29 years ago found on beach",
-      "published": "2026-11-29T07:23:28+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "71a58385d1d924e1": {
-      "source": "Al Jazeera",
-      "title": "Spanish far-right leader tells people to \u2018vote without fear\u2019",
-      "published": "2026-11-29T14:57:25+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "30e4572ad33a3a5c": {
-      "source": "Al Jazeera",
-      "title": "Ebola deaths surpass 6,000 in DR Congo\u2019s worst outbreak",
-      "published": "2026-11-29T15:13:09+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "ca79af4b6f596df1": {
-      "source": "BBC News",
-      "title": "Insipid Scotland mauled by Argentina in Nations Championship closer",
-      "published": "2026-11-29T15:27:23+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "44b080a48223c3d5": {
-      "source": "Al Jazeera",
-      "title": "Argentina loses bid to stop Falkland oil drilling",
-      "published": "2026-11-29T15:30:13+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "3bf29fd3653b3823": {
-      "source": "Al Jazeera",
-      "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
-      "published": "2026-11-29T15:33:50+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "5bcfed4caed1cc08": {
-      "source": "BBC News",
-      "title": "How fast-moving Crocombe slowed it down to seal series win",
-      "published": "2026-11-29T15:45:13+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "b384064c439b4184": {
-      "source": "Al Jazeera",
-      "title": "Why is India\u2019s main opposition party protesting against Meta?",
-      "published": "2026-11-29T15:45:59+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "52597992918257fa": {
-      "source": "Al Jazeera",
-      "title": "Israeli settlers assault Spanish journalist as troops stand by",
-      "published": "2026-11-29T15:58:52+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "323c320c60391af9": {
-      "source": "Al Jazeera",
-      "title": "Canadian FM: We\u2019re entering this new world in a position of strength",
-      "published": "2026-11-29T16:04:53+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "544c4ad368254b71": {
-      "source": "BBC News",
-      "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
-      "published": "2026-11-29T16:05:05+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "96e8d83f137ffa09": {
-      "source": "Al Jazeera",
-      "title": "Why the families of Mexico\u2019s disappeared search its prisons for answers",
-      "published": "2026-11-29T16:45:48+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
-    "8ee485d6b4b9a61e": {
-      "source": "Al Jazeera",
-      "title": "What voters in Madrid say they want from Spain\u2019s election",
-      "published": "2026-11-29T16:51:23+00:00",
-      "first_seen": "2026-11-30T03:03:59.806896+10:00",
-      "category": "breaking"
-    },
     "dd50030197cb4559": {
       "source": "Al Jazeera",
       "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
@@ -16289,6 +15549,161 @@
       "title": "Two men arrested after girl dies crossing Channel",
       "published": "2026-12-06T13:48:30+00:00",
       "first_seen": "2026-12-06T23:49:33.387070+10:00",
+      "category": "breaking"
+    },
+    "1cece234a276147a": {
+      "source": "Al Jazeera",
+      "title": "Tottenham Hotspur vs Arsenal LIVE \u2013 Premier League",
+      "published": "2026-12-06T13:30:00+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "ed82bb04a3421e5e": {
+      "source": "Al Jazeera",
+      "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+      "published": "2026-12-06T13:40:49+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "d875a97b45c13f87": {
+      "source": "Al Jazeera",
+      "title": "Le Pen to meet Meloni: Can Europe\u2019s far right unite?",
+      "published": "2026-12-06T13:56:54+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "8c10f64a4fcb1312": {
+      "source": "Al Jazeera",
+      "title": "Former envoy to Yemen says US should be more involved",
+      "published": "2026-12-06T14:03:59+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "78ce9e4b5297118c": {
+      "source": "BBC News",
+      "title": "Police probe part of Lucy Letby investigation",
+      "published": "2026-12-06T14:06:13+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "30ca5d22efd0eb75": {
+      "source": "Al Jazeera",
+      "title": "UK protesters demand more AI oversight",
+      "published": "2026-12-06T14:12:52+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "4a206426cffa2206": {
+      "source": "Al Jazeera",
+      "title": "Which teams have qualified for the FIFA Women\u2019s World Cup 2027?",
+      "published": "2026-12-06T14:22:41+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "73ce2a6de3ebd4d1": {
+      "source": "Al Jazeera",
+      "title": "Fighting flares in battle for control of Somalia\u2019s southern city of Baidoa",
+      "published": "2026-12-06T14:35:05+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "ec72ecfa92125d36": {
+      "source": "Al Jazeera",
+      "title": "Mugabe\u2019s Secret Genocide | True Crime Reports",
+      "published": "2026-12-06T14:53:49+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "486e6b6b1e058e5b": {
+      "source": "Al Jazeera",
+      "title": "Australians honour Bondi victims one year since mass shooting",
+      "published": "2026-12-06T15:22:04+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "40238924c752ff2b": {
+      "source": "Al Jazeera",
+      "title": "Zelenskyy attends Ukraine\u2019s Army Day in Kyiv",
+      "published": "2026-12-06T15:39:18+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "463b3c67646235b0": {
+      "source": "Al Jazeera",
+      "title": "Iran\u2019s FM: Blockade and sanctions are cost to pay for our sovereignty",
+      "published": "2026-12-06T15:49:09+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "75b3d0f6b70d174f": {
+      "source": "Al Jazeera",
+      "title": "Jerusalem Daily: Eisenkot poised to announce government",
+      "published": "2026-12-06T16:06:46+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "73c989409770234b": {
+      "source": "Al Jazeera",
+      "title": "One killed, 28 wounded in Somalia clashes",
+      "published": "2026-12-06T16:31:45+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "848b8286cfc694d5": {
+      "source": "Al Jazeera",
+      "title": "Qatar\u2019s PM says partnership with US can\u2019t justify Iranian attacks",
+      "published": "2026-12-06T16:35:09+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "d28c77539845404f": {
+      "source": "Al Jazeera",
+      "title": "Iran\u2019s ski resort where you can hit the slopes before work",
+      "published": "2026-12-06T16:40:45+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "b6943e545f3633f9": {
+      "source": "Al Jazeera",
+      "title": "Commission says Manchester City officials misled inquiry into club finances",
+      "published": "2026-12-06T16:43:23+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "103c635a82ed9553": {
+      "source": "BBC News",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "published": "2026-12-06T16:45:33+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking",
+      "duplicate_of": "002c56cf02297fd1"
+    },
+    "5bc3a151b29bd2b6": {
+      "source": "BBC News",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "published": "2026-12-06T16:45:42+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "8948fbf4d99db653": {
+      "source": "Al Jazeera",
+      "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
+      "published": "2026-12-06T16:49:47+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "be8bcb6d3458ca16": {
+      "source": "BBC News",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "published": "2026-12-06T17:18:08+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
+      "category": "breaking"
+    },
+    "a822bd19a6fa37b9": {
+      "source": "BBC News",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "published": "2026-12-06T17:18:09+00:00",
+      "first_seen": "2026-12-07T04:03:28.686369+10:00",
       "category": "breaking"
     }
   }

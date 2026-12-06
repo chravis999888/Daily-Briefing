@@ -2089,691 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-05T21:42:54.709215+00:00",
+  "last_gdelt_attempt": "2026-12-06T01:04:51.661826+00:00",
   "article_store": {
-    "8c6c206da28d3e8e": {
-      "source": "Al Jazeera",
-      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-      "published": "2026-11-28T18:06:10+00:00",
-      "first_seen": "2026-11-29T07:57:37.145810+10:00",
-      "category": "breaking"
-    },
-    "7da2bef5ce71c0c2": {
-      "source": "Al Jazeera",
-      "title": "US civil rights group challenges ICE subpoenas as attack on speech",
-      "published": "2026-11-28T18:27:22+00:00",
-      "first_seen": "2026-11-29T07:57:37.145810+10:00",
-      "category": "breaking"
-    },
-    "8187a8791f549b9c": {
-      "source": "BBC News",
-      "title": "Jury directions on rape myths should always be given, new guidance for England and Wales says",
-      "published": "2026-11-28T18:44:05+00:00",
-      "first_seen": "2026-11-29T07:57:37.145810+10:00",
-      "category": "breaking"
-    },
-    "c6ae9c3324e6e480": {
-      "source": "Al Jazeera",
-      "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-      "published": "2026-11-28T18:48:52+00:00",
-      "first_seen": "2026-11-29T07:57:37.145810+10:00",
-      "category": "breaking"
-    },
-    "8a18bfec6ab6e98d": {
-      "source": "Al Jazeera",
-      "title": "Former minister arrested in Paraguay\u2019s latest Ueno Bank failure fallout",
-      "published": "2026-11-28T19:17:10+00:00",
-      "first_seen": "2026-11-29T07:57:37.145810+10:00",
-      "category": "breaking"
-    },
-    "3765cc83191d2b6b": {
-      "source": "BBC News",
-      "title": "More than 50 Labour MPs and peers call for new assisted dying legislation",
-      "published": "2026-11-28T19:33:02+00:00",
-      "first_seen": "2026-11-29T07:57:37.145810+10:00",
-      "category": "breaking"
-    },
-    "ff4c5612ba861a86": {
-      "source": "BBC News",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "published": "2026-11-28T19:54:16+00:00",
-      "first_seen": "2026-11-29T07:57:37.145810+10:00",
-      "category": "breaking"
-    },
-    "f5981e0c5306e737": {
-      "source": "Al Jazeera",
-      "title": "Afghan school rocked by deadly blast",
-      "published": "2026-11-28T20:41:24+00:00",
-      "first_seen": "2026-11-29T07:57:37.145810+10:00",
-      "category": "breaking"
-    },
-    "4ce16b73e57cba00": {
-      "source": "Al Jazeera",
-      "title": "Will Spain vote in the right wing for the first time in 50 years?",
-      "published": "2026-11-28T20:47:34+00:00",
-      "first_seen": "2026-11-29T07:57:37.145810+10:00",
-      "category": "breaking"
-    },
-    "74a837f09c349125": {
-      "source": "BBC News",
-      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-      "published": "2026-11-28T21:06:28+00:00",
-      "first_seen": "2026-11-29T07:57:37.145810+10:00",
-      "category": "breaking"
-    },
-    "fa0244c980e74ab6": {
-      "source": "BBC News",
-      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-      "published": "2026-11-28T21:22:56+00:00",
-      "first_seen": "2026-11-29T07:57:37.145810+10:00",
-      "category": "breaking"
-    },
-    "d865cf1b4e748216": {
-      "source": "Al Jazeera",
-      "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-      "published": "2026-11-28T21:34:07+00:00",
-      "first_seen": "2026-11-29T09:26:32.653415+10:00",
-      "category": "breaking"
-    },
-    "035ae0ddaed74018": {
-      "source": "Al Jazeera",
-      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-      "published": "2026-11-28T22:00:22+00:00",
-      "first_seen": "2026-11-29T09:26:32.653415+10:00",
-      "category": "breaking"
-    },
-    "9b3a16d068d5252e": {
-      "source": "Al Jazeera",
-      "title": "\u2018GTA: West Bank Edition\u2019 shows reality of life for Palestinians",
-      "published": "2026-11-28T22:01:23+00:00",
-      "first_seen": "2026-11-29T09:26:32.653415+10:00",
-      "category": "breaking"
-    },
-    "5ac18ca26f4002c2": {
-      "source": "BBC News",
-      "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
-      "published": "2026-11-28T22:03:14+00:00",
-      "first_seen": "2026-11-29T09:26:32.653415+10:00",
-      "category": "breaking"
-    },
-    "16451325085e2de9": {
-      "source": "Al Jazeera",
-      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-      "published": "2026-11-28T22:52:21+00:00",
-      "first_seen": "2026-11-29T09:26:32.653415+10:00",
-      "category": "breaking"
-    },
-    "5048506d62c83363": {
-      "source": "SMH",
-      "title": "My friend did everything right, but leaving didn\u2019t save her",
-      "published": "2026-11-28T18:30:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "1eefe7b251a876da": {
-      "source": "SMH",
-      "title": "Jess Wilson celebrates historic win as Labor\u2019s 12-year reign comes to shuddering end",
-      "published": "2026-11-28T18:30:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "fdfc0e597a771ab9": {
-      "source": "SMH",
-      "title": "Can\u2019t believe it\u2019s new years already",
-      "published": "2026-11-28T18:30:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "145dd2c8af35ec12": {
-      "source": "The Age",
-      "title": "My friend did everything right, but leaving didn\u2019t save her",
-      "published": "2026-11-28T18:30:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "5048506d62c83363"
-    },
-    "6960f35905cdfd27": {
-      "source": "The Age",
-      "title": "Jess Wilson celebrates historic win as Labor\u2019s 12-year reign comes to shuddering end",
-      "published": "2026-11-28T18:30:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "1eefe7b251a876da"
-    },
-    "3f12cd7146d15e2b": {
-      "source": "The Age",
-      "title": "Can\u2019t believe it\u2019s new years already",
-      "published": "2026-11-28T18:30:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "fdfc0e597a771ab9"
-    },
-    "205e7359fbe9678c": {
-      "source": "SMH",
-      "title": "Vanuatu: Just let go",
-      "published": "2026-11-28T19:00:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "bd1125366eb9f6ec": {
-      "source": "SMH",
-      "title": "Why America is falling for Qld cowboy and country singer Wade Forster",
-      "published": "2026-11-28T19:00:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "db0cd316b650a8d3": {
-      "source": "SMH",
-      "title": "Shake-up for Queensland screen industry body eyeing 2027 festival return",
-      "published": "2026-11-28T19:00:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "eefc6cb2589cbed7": {
-      "source": "SMH",
-      "title": "Wallabies need to develop a killer instinct ahead of World Cup next year: Kiss",
-      "published": "2026-11-28T19:00:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "d0f216ec70f46fbc": {
-      "source": "The Age",
-      "title": "Vanuatu: Just let go",
-      "published": "2026-11-28T19:00:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "205e7359fbe9678c"
-    },
-    "0712fcf2512fbaef": {
-      "source": "The Age",
-      "title": "Why America is falling for Qld cowboy and country singer Wade Forster",
-      "published": "2026-11-28T19:00:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "bd1125366eb9f6ec"
-    },
-    "d94f987634784022": {
-      "source": "The Age",
-      "title": "Shake-up for Queensland screen industry body eyeing 2027 festival return",
-      "published": "2026-11-28T19:00:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "db0cd316b650a8d3"
-    },
-    "85df1da3a31615c2": {
-      "source": "The Age",
-      "title": "Wallabies need to develop a killer instinct ahead of World Cup next year: Kiss",
-      "published": "2026-11-28T19:00:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "eefc6cb2589cbed7"
-    },
-    "6ae2c8a9d60ad73d": {
-      "source": "ABC News",
-      "title": "Live: Uncertainty over whether Labor will be able to form opposition in Victoria",
-      "published": "2026-11-28T20:00:03+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "4e529d8b9f52f899": {
-      "source": "ABC News",
-      "title": "Sea change towns lead fall as housing downturn hits regional NSW",
-      "published": "2026-11-28T20:00:32+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "1b0b920fec942683": {
-      "source": "SMH",
-      "title": "Brawl at One Nation Victorian Election HQ",
-      "published": "2026-11-28T20:28:44+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "25bb729ead01a768": {
-      "source": "The Age",
-      "title": "Brawl at One Nation Victorian Election HQ",
-      "published": "2026-11-28T20:28:44+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "1b0b920fec942683"
-    },
-    "9905ab07a37d8123": {
-      "source": "SMH",
-      "title": "South-East Queensland hit by floods",
-      "published": "2026-11-28T20:29:12+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "1021fa4aca710704": {
-      "source": "The Age",
-      "title": "South-East Queensland hit by floods",
-      "published": "2026-11-28T20:29:12+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "9905ab07a37d8123"
-    },
-    "38173046f934c683": {
-      "source": "SMH",
-      "title": "Heroes of Bondi honoured",
-      "published": "2026-11-28T20:29:26+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "30c2d875d046cf51": {
-      "source": "The Age",
-      "title": "Heroes of Bondi honoured",
-      "published": "2026-11-28T20:29:26+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "bb3f36e585a25a0d": {
-      "source": "ABC News",
-      "title": "Divers barred from speaking out about rescue from notorious cave",
-      "published": "2026-11-28T20:30:29+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "9b041b2a80595093": {
-      "source": "ABC News",
-      "title": "Manchester United suffers unwanted records after 4-0 loss to Brentford",
-      "published": "2026-11-28T20:35:04+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "83c5350fd995a2cd": {
-      "source": "ABC News",
-      "title": "Parent killer believed she got away with murder but a jury found her guilty",
-      "published": "2026-11-28T20:48:02+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "33a6d2e64ec42e8c": {
-      "source": "ABC News",
-      "title": "Rescued calf grows into one of Australia's tallest steers",
-      "published": "2026-11-28T20:52:58+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "7ae19a633bce85d6": {
-      "source": "ABC News",
-      "title": "Sydney suburb revolts over 'autocratic' planning laws as developments rise",
-      "published": "2026-11-28T21:06:07+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "dc69ee6c06ebf480": {
-      "source": "ABC News",
-      "title": "ACT government to publish enforcement action against childcare centres",
-      "published": "2026-11-28T21:06:45+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "f97082d0b9fbbd6e": {
-      "source": "SMH",
-      "title": "Man United humiliated by Brentford",
-      "published": "2026-11-28T21:13:22+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "fb848bba67159f67": {
-      "source": "The Age",
-      "title": "Man United humiliated by Brentford",
-      "published": "2026-11-28T21:13:22+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "f97082d0b9fbbd6e"
-    },
-    "3c32d850ec32ce86": {
-      "source": "SMH",
-      "title": "\u2018No seat is safe\u2019: Grim post mortem begins for Labor after election demolition",
-      "published": "2026-11-28T21:18:59+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "bcf17341e1f367e5": {
-      "source": "The Age",
-      "title": "\u2018No seat is safe\u2019: Grim post mortem begins for Labor after election demolition",
-      "published": "2026-11-28T21:18:59+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "3c32d850ec32ce86"
-    },
-    "f4278db2353667b5": {
-      "source": "SMH",
-      "title": "Victorian election 2026 results LIVE: Jess Wilson takes victory lap; Labor faces Greens challenge after electoral wipeout",
-      "published": "2026-11-28T21:30:46+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "529e6fae3aece563": {
-      "source": "The Age",
-      "title": "Victorian election 2026 results LIVE: Jess Wilson takes victory lap; Labor faces Greens challenge after electoral wipeout",
-      "published": "2026-11-28T21:30:46+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "f4278db2353667b5"
-    },
-    "e16f0ca6b3935cde": {
-      "source": "ABC News",
-      "title": "Woman's eviction and death prompts snap election in Spain",
-      "published": "2026-11-28T21:34:54+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "8a47d593c3b499e0": {
-      "source": "ABC News",
-      "title": "Tree changers find 'slice of heaven' on lychee farm",
-      "published": "2026-11-28T21:36:55+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "dd43ceac67bf5032": {
-      "source": "SMH",
-      "title": "Roigard scores spectacular try",
-      "published": "2026-11-28T21:43:24+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "ce1493bf1e835554": {
-      "source": "The Age",
-      "title": "Roigard scores spectacular try",
-      "published": "2026-11-28T21:43:24+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "dd43ceac67bf5032"
-    },
-    "3c4c2fff1a34202d": {
-      "source": "ABC News",
-      "title": "Retiring world champion's bike catches fire in his final race weekend",
-      "published": "2026-11-28T21:45:09+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "b65fc971d78d51ff": {
-      "source": "ABC News",
-      "title": "Advocates push to replace 'demeaning' sex laws for people with disabilities",
-      "published": "2026-11-28T21:56:38+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "1647cd337a32103e": {
-      "source": "SMH",
-      "title": "Fake it \u2019til you make it? Pedro Pascal\u2019s sleight of hand in Behemoth",
-      "published": "2026-11-28T22:00:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "2d26caac12a1af3e": {
-      "source": "The Age",
-      "title": "Fake it \u2019til you make it? Pedro Pascal\u2019s sleight of hand in Behemoth",
-      "published": "2026-11-28T22:00:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "1647cd337a32103e"
-    },
-    "354641c193b59515": {
-      "source": "ABC News",
-      "title": "One in 10 homes sitting empty in some WA towns",
-      "published": "2026-11-28T22:00:05+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "a5b364c4104ec3bd": {
-      "source": "ABC News",
-      "title": "This place was once a Brisbane beachside haven, now it's tarmac",
-      "published": "2026-11-28T22:02:14+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "4f67ea4f8b7e6fc6": {
-      "source": "ABC News",
-      "title": "Israel PM Netanyahu makes unity appeal to rival Eisenkot",
-      "published": "2026-11-28T22:07:02+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "c2263a29c46826c7": {
-      "source": "SMH",
-      "title": "Under-pressure Netanyahu offers rival lead in unity government",
-      "published": "2026-11-28T22:14:07+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "ca7c2f25b0285b7e": {
-      "source": "The Age",
-      "title": "Under-pressure Netanyahu offers rival lead in unity government",
-      "published": "2026-11-28T22:14:07+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "c2263a29c46826c7"
-    },
-    "124db49945a47948": {
-      "source": "ABC News",
-      "title": "Sydney council digs up the kerb in push to cool its streets",
-      "published": "2026-11-28T22:33:15+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "bfdf8ca97ef82be7": {
-      "source": "ABC News",
-      "title": "Tasmanians dealing with too much rain, or not enough",
-      "published": "2026-11-28T22:41:44+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "937860cba0a4f9bb": {
-      "source": "ABC News",
-      "title": "Why Annie would choose her great love Hobbo 'every single time'",
-      "published": "2026-11-28T23:00:00+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "ac063c84d4b44aa5": {
-      "source": "ABC News",
-      "title": "Roosters will travel to England for World Club Challenge",
-      "published": "2026-11-28T23:05:42+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "c03bf9d141ea8fe0": {
-      "source": "ABC News",
-      "title": "The $48m project helping hundreds of farmers fight riverbank erosion",
-      "published": "2026-11-28T23:07:27+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "ea1d7a9709611204": {
-      "source": "SMH",
-      "title": "Russell snatches pole as Piastri fourth",
-      "published": "2026-11-28T23:13:20+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "2f391be131089b5e": {
-      "source": "The Age",
-      "title": "Russell snatches pole as Piastri fourth",
-      "published": "2026-11-28T23:13:20+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "ea1d7a9709611204"
-    },
-    "55734ac384d6ad9b": {
-      "source": "SMH",
-      "title": "What Jess Wilson will bring to Victoria",
-      "published": "2026-11-28T23:16:08+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia"
-    },
-    "9f3fc80d879733f3": {
-      "source": "The Age",
-      "title": "What Jess Wilson will bring to Victoria",
-      "published": "2026-11-28T23:16:08+00:00",
-      "first_seen": "2026-11-29T09:26:33.604002+10:00",
-      "category": "australia",
-      "duplicate_of": "55734ac384d6ad9b"
-    },
-    "008172de301c2ba7": {
-      "source": "ScienceDaily",
-      "title": "This 150-million-year-old bird had dinosaur teeth and a strange secret",
-      "published": "2026-10-24T02:42:19+00:00",
-      "first_seen": "2026-11-29T09:26:36.829737+10:00",
-      "category": "archaeology"
-    },
-    "6421a9c00a5acf3f": {
-      "source": "ScienceDaily",
-      "title": "75,000-year-old Neanderthal may have been killed by a spear aimed at the heart",
-      "published": "2026-10-31T11:05:20+00:00",
-      "first_seen": "2026-11-29T09:26:36.829737+10:00",
-      "category": "archaeology"
-    },
-    "a86cc3cae938d19b": {
-      "source": "Kicker",
-      "title": "Alaves l\u00e4sst Real alt aussehen: Perez entwischt Huijsen und Courtois",
-      "published": "2026-11-28T21:24:08+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "441dfbc8301cc902": {
-      "source": "Kicker",
-      "title": "Real Madrid - Alaves: Tor zum 1:2 durch Mbapp\u00e9 in der 69. Minute",
-      "published": "2026-11-28T21:33:38+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "2030c8626ec55cb0": {
-      "source": "Kicker",
-      "title": "Le Mans - Lille: Tor zum 2:1 durch Rabillard in der 88. Minute",
-      "published": "2026-11-28T21:35:17+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "89d83e9623c10a89": {
-      "source": "Kicker",
-      "title": "Paris SG - Lorient: Gelbe Karte f\u00fcr Ndjantou in der 84. Minute",
-      "published": "2026-11-28T21:38:01+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "4ae6f984cdfb0fab": {
-      "source": "Kicker",
-      "title": "Paris SG - Lorient: Gelbe Karte f\u00fcr Ndjantou in der 84. Minute",
-      "published": "2026-11-28T21:38:27+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football",
-      "duplicate_of": "89d83e9623c10a89"
-    },
-    "1932944d40f89951": {
-      "source": "Kicker",
-      "title": "Union trennt sich von Lustrinelli - Hoffmann wird Sportdirektor, Heldt geht im Sommer",
-      "published": "2026-11-28T21:42:13+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "358da43a01bf31f2": {
-      "source": "Kicker",
-      "title": "Wagner lobt B\u00fclter: \"Hoffe, dass das Knotenl\u00f6ser sind\"",
-      "published": "2026-11-28T21:43:18+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "86814cf3beccd478": {
-      "source": "Kicker",
-      "title": "Das sind die Bundesliga-Trainer der Saison 2026/27",
-      "published": "2026-11-28T21:45:00+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "b87b7af9986583ed": {
-      "source": "Kicker",
-      "title": "Le Havre - Stra\u00dfburg: Tor zum 0:3 durch El Mourabet in der 88. Minute",
-      "published": "2026-11-28T21:45:01+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "181493d4979c966b": {
-      "source": "Kicker",
-      "title": "Le Havre - Stra\u00dfburg: Tor zum 1:3 durch Nakamura in der 90. Minute",
-      "published": "2026-11-28T21:47:40+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "10c549804ab4f01b": {
-      "source": "Kicker",
-      "title": "Real Madrid - Alaves: Gelb-Rote Karte f\u00fcr Bellingham in der 88. Minute",
-      "published": "2026-11-28T21:52:10+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "d3237cee7804527a": {
-      "source": "Kicker",
-      "title": "Nach zehn Siegen in Folge: Real verliert gegen Alaves",
-      "published": "2026-11-28T21:53:15+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "361959c7e9a6d13b": {
-      "source": "Kicker",
-      "title": "Pochettino: \"Niemand will, dass die Situation so bleibt\"",
-      "published": "2026-11-28T21:59:16+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "afe28dd952e71df5": {
-      "source": "Kicker",
-      "title": "Bayern-Bezwinger Lille verliert bei Aufsteiger Le Mans",
-      "published": "2026-11-28T22:14:16+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "042b731eec701a03": {
-      "source": "Kicker",
-      "title": "Nizza siegt dank Wahi: Ex-Frankfurter trifft dreimal gegen Troyes",
-      "published": "2026-11-28T22:14:22+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "d2e447ffcb6fdf61": {
-      "source": "Kicker",
-      "title": "Thuram doppelt zur Stelle: Inter dreht noch vor der Pause auf",
-      "published": "2026-11-28T22:24:53+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "20b3c8652adc8c14": {
-      "source": "Kicker",
-      "title": "Ekstase und Tr\u00e4nen nahe beinander: Palmeiras jubelt ein Jahr nach dem Trauma",
-      "published": "2026-11-28T22:30:00+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "2bb1017838be4bdd": {
-      "source": "Kicker",
-      "title": "Keeper schaut nur hinterher: Mayulus Schlenzer leitet PSG-Sieg ein",
-      "published": "2026-11-28T22:34:45+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "c5bebace4b2cada1": {
-      "source": "Kicker",
-      "title": "Nach dem Spiel noch optimstisch: Lustrinellis letzte Worte als Union-Trainer",
-      "published": "2026-11-28T22:57:28+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "25d7ce4c71969196": {
-      "source": "Kicker",
-      "title": "Wagner wechselt den Sieg ein - und will sich an nichts erinnern",
-      "published": "2026-11-28T23:07:32+00:00",
-      "first_seen": "2026-11-29T09:26:41.892005+10:00",
-      "category": "football"
-    },
-    "6482f365a03166ca": {
-      "source": "Al Jazeera",
-      "title": "Neo-Nazi organisation marches through Sweden\u2019s capital",
-      "published": "2026-11-28T23:37:11+00:00",
-      "first_seen": "2026-11-29T09:51:38.186749+10:00",
-      "category": "breaking"
-    },
     "b6d4b3814925f89b": {
       "source": "BBC News",
       "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
@@ -16125,6 +15442,90 @@
       "published": "2026-12-05T21:40:19+00:00",
       "first_seen": "2026-12-06T07:43:24.412072+10:00",
       "category": "football"
+    },
+    "4f07c36453aec8cd": {
+      "source": "Al Jazeera",
+      "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
+      "published": "2026-12-05T21:37:14+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
+    },
+    "64a1f5bd44b206d8": {
+      "source": "Al Jazeera",
+      "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+      "published": "2026-12-05T21:44:31+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
+    },
+    "f8669495c0214106": {
+      "source": "Al Jazeera",
+      "title": "Who is Mike Waltz, Donald Trump\u2019s new White House press secretary?",
+      "published": "2026-12-05T21:46:35+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
+    },
+    "0cb7b5d615bc10f0": {
+      "source": "BBC News",
+      "title": "King and Queen reveal 2026 Christmas card",
+      "published": "2026-12-05T22:03:43+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
+    },
+    "aca215df2fe8f8c9": {
+      "source": "Al Jazeera",
+      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "published": "2026-12-05T22:16:18+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
+    },
+    "063f77068909021c": {
+      "source": "Al Jazeera",
+      "title": "How Google Maps is failing Palestinians",
+      "published": "2026-12-05T22:38:26+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
+    },
+    "09ef54c5b9d4a06c": {
+      "source": "BBC News",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "published": "2026-12-05T22:59:01+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
+    },
+    "7150e1e0444fcf0e": {
+      "source": "Al Jazeera",
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "published": "2026-12-05T23:34:18+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
+    },
+    "2922935d47113b32": {
+      "source": "Al Jazeera",
+      "title": "Bethlehem Christmas tree lights up during troubled times",
+      "published": "2026-12-05T23:39:45+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
+    },
+    "6713981330bd3c0c": {
+      "source": "Al Jazeera",
+      "title": "Full stop saves Palestine Action protester from \u2018terrorism\u2019 arrest",
+      "published": "2026-12-05T23:47:47+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
+    },
+    "0a377c9a0bfac996": {
+      "source": "Al Jazeera",
+      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+      "published": "2026-12-06T00:00:00+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
+    },
+    "322deb2aaa568b87": {
+      "source": "Al Jazeera",
+      "title": "Cars swept away as floods devastate Portugal\u2019s Azores",
+      "published": "2026-12-06T00:21:19+00:00",
+      "first_seen": "2026-12-06T11:05:14.693673+10:00",
+      "category": "breaking"
     }
   }
 }

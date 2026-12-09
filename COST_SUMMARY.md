@@ -1,5 +1,5 @@
 # API Cost Summary
-_Updated 2026-12-10T07:30:41.371455+10:00 (AEST). USD is exact; AUD = USD x 1.55 (conversion only)._
+_Updated 2026-12-10T07:54:58.241783+10:00 (AEST). USD is exact; AUD = USD x 1.55 (conversion only)._
 
 - **Today (2026-12-10):** $0.0000 USD (A$0.0000) over 0 calls
 - **Month to date (2026-12):** $0.0000 USD (A$0.0000) over 0 calls

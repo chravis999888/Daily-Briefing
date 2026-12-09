@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-09T03:14:50.286211+00:00",
+  "last_gdelt_attempt": "2026-12-09T05:58:10.413202+00:00",
   "article_store": {
     "6ce57f4f19e79768": {
       "source": "BBC News",
@@ -17379,6 +17379,27 @@
       "title": "Burnham to hold cross-party talks on social care ahead of review",
       "published": "2026-12-09T04:38:34+00:00",
       "first_seen": "2026-12-09T14:57:32.058141+10:00",
+      "category": "breaking"
+    },
+    "aa8615c29ee2695c": {
+      "source": "Al Jazeera",
+      "title": "EU set to unveil \u2018kill switch\u2019 in case of trade war with China",
+      "published": "2026-12-09T04:45:03+00:00",
+      "first_seen": "2026-12-09T15:58:32.636145+10:00",
+      "category": "breaking"
+    },
+    "93525d66a3389943": {
+      "source": "Al Jazeera",
+      "title": "Nancy Pelosi bids farewell to the House",
+      "published": "2026-12-09T05:07:49+00:00",
+      "first_seen": "2026-12-09T15:58:32.636145+10:00",
+      "category": "breaking"
+    },
+    "f34a15aec9ae1b13": {
+      "source": "BBC News",
+      "title": "Iran declares public shutdown over flu outbreak and gas shortages",
+      "published": "2026-12-09T05:21:32+00:00",
+      "first_seen": "2026-12-09T15:58:32.636145+10:00",
       "category": "breaking"
     }
   }

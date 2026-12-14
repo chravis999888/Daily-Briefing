@@ -2089,163 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-14T06:03:53.633362+00:00",
+  "last_gdelt_attempt": "2026-12-14T09:16:50.596326+00:00",
   "article_store": {
-    "cd4805465251d259": {
-      "source": "BBC News",
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "published": "2026-12-07T00:28:13+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "acf22693e0768a66": {
-      "source": "Al Jazeera",
-      "title": "US admits F-16 shot down by \u2018friendly fire\u2019",
-      "published": "2026-12-07T03:38:10+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "4f1d4006690b40f5": {
-      "source": "Al Jazeera",
-      "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
-      "published": "2026-12-07T04:02:28+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "6885f6a01ef4d491": {
-      "source": "Al Jazeera",
-      "title": "OpenAI CEO Sam Altman says humanity \u2018on the eve of the singularity\u2019",
-      "published": "2026-12-07T04:47:15+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "3e35f16622ed6bf0": {
-      "source": "BBC News",
-      "title": "Bomb squad called in after suspicious package sent to Oxfordshire barracks",
-      "published": "2026-12-07T04:59:57+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "a33669752ca157f0": {
-      "source": "Al Jazeera",
-      "title": "German court to deliver verdict in \u2018White Tiger\u2019 online child abuse case",
-      "published": "2026-12-07T05:04:59+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "de67c0f01ddbf1a1": {
-      "source": "Al Jazeera",
-      "title": "Malaysia sends more Myanmar nationals home in second repatriation round",
-      "published": "2026-12-07T05:15:53+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "6563f61941fa8f8f": {
-      "source": "Al Jazeera",
-      "title": "Athletic Bilbao vs Real Madrid ends in draw as Atletico lose 6-5 to Betis",
-      "published": "2026-12-07T06:00:01+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "8ae51f039c4f3fdf": {
-      "source": "Al Jazeera",
-      "title": "US admits F-16 shot down by \u2018friendly fire\u2019",
-      "published": "2026-12-07T06:14:58+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking",
-      "duplicate_of": "acf22693e0768a66"
-    },
-    "4faf0692cc11f16a": {
-      "source": "Al Jazeera",
-      "title": "Malaysia sends migrants back to war-torn Myanmar",
-      "published": "2026-12-07T06:18:48+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "7f5da099935b47f5": {
-      "source": "BBC News",
-      "title": "Stonehenge to hold weddings from 2027",
-      "published": "2026-12-07T06:22:08+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "b1836febc2e4111e": {
-      "source": "Al Jazeera",
-      "title": "A force cannot peacekeep in Gaza without a peace to keep",
-      "published": "2026-12-07T06:36:03+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "119757933ae166f1": {
-      "source": "Al Jazeera",
-      "title": "The Democrats have a chance to rebuild US higher education",
-      "published": "2026-12-07T06:38:16+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "6d2fbed33bf02ca6": {
-      "source": "Al Jazeera",
-      "title": "Nipah virus alert issued in southern India amid new infections",
-      "published": "2026-12-07T07:06:04+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "9efc034710f60d32": {
-      "source": "Al Jazeera",
-      "title": "Gambia\u2019s Barrow wins third term despite broken term-limit pledge",
-      "published": "2026-12-07T07:09:40+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "be16d5e6a8663a21": {
-      "source": "Al Jazeera",
-      "title": "Ben-Gvir accuses Eisenkot of joining with \u2018terror supporters\u2019",
-      "published": "2026-12-07T07:26:23+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "543a7e9ecfefd39e": {
-      "source": "BBC News",
-      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
-      "published": "2026-12-07T07:39:15+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "6894a7ac342b32fb": {
-      "source": "BBC News",
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "published": "2026-12-07T07:41:57+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "2c374b0fc8b42834": {
-      "source": "Al Jazeera",
-      "title": "An Eisenkot-led Israeli gov\u2019t offers little hope of change for Palestinians",
-      "published": "2026-12-07T07:47:59+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "95f0e2361ffedb44": {
-      "source": "Al Jazeera",
-      "title": "US military attacks LPG tanker in Gulf of Oman",
-      "published": "2026-12-07T08:07:35+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "d804246e3d155360": {
-      "source": "BBC News",
-      "title": "Sports Personality of the Year shortlist announced",
-      "published": "2026-12-07T08:32:46+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
-    "03fde6fd3bea4ba7": {
-      "source": "Al Jazeera",
-      "title": "\u2018Eisenkot\u2019s new government will be more stable than people think\u2019",
-      "published": "2026-12-07T08:51:35+00:00",
-      "first_seen": "2026-12-07T19:15:40.619627+10:00",
-      "category": "breaking"
-    },
     "1ab33d594709024d": {
       "source": "Al Jazeera",
       "title": "Who is Israel\u2019s Gadi Eisenkot, and who might be in his government?",
@@ -15260,6 +15105,111 @@
       "published": "2026-12-14T05:52:19+00:00",
       "first_seen": "2026-12-14T16:04:24.879780+10:00",
       "category": "football"
+    },
+    "98afa5cbba8a958c": {
+      "source": "BBC News",
+      "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+      "published": "2026-12-13T23:23:53+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "3b8a4affad3f6ce0": {
+      "source": "BBC News",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "published": "2026-12-14T05:33:36+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "d97f51bcf396671c": {
+      "source": "Al Jazeera",
+      "title": "Tributes at Sydney\u2019s Bondi Beach on anniversary of Hanukkah massacre",
+      "published": "2026-12-14T06:04:00+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "0d9536837cd0f2fd": {
+      "source": "BBC News",
+      "title": "Customers pay thousands for garden rooms that were never built",
+      "published": "2026-12-14T06:09:15+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "a2c18502f99c54c8": {
+      "source": "BBC News",
+      "title": "Andy was given HIV from infected blood aged seven \u2013 now he's got weeks to live",
+      "published": "2026-12-14T06:21:45+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "cebc9392999e37a7": {
+      "source": "Al Jazeera",
+      "title": "Search underway for dozens trapped by India mine blast",
+      "published": "2026-12-14T06:48:23+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "ef9de2430f3c141b": {
+      "source": "Al Jazeera",
+      "title": "Nithya Raman sworn in as Los Angeles mayor",
+      "published": "2026-12-14T06:50:00+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "3b74bc7e82a10871": {
+      "source": "Al Jazeera",
+      "title": "\u2018No personal remarks\u2019: India\u2019s cricket board warns after Gambhir outburst",
+      "published": "2026-12-14T06:54:14+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "3299581395d6ab7e": {
+      "source": "Al Jazeera",
+      "title": "Is the Trump administration abandoning Lebanon?",
+      "published": "2026-12-14T07:32:34+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "534dbfd040698b4f": {
+      "source": "Al Jazeera",
+      "title": "Mussolini, Lazio & the legacy of fascism",
+      "published": "2026-12-14T07:33:45+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "447850ef662ee390": {
+      "source": "Al Jazeera",
+      "title": "\u2018Killing\u2019 of students in farm marks another grim year for Indian Muslims",
+      "published": "2026-12-14T07:45:38+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "9d8758a8d9b1ffe3": {
+      "source": "Al Jazeera",
+      "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+      "published": "2026-12-14T07:58:46+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "72cf608ccce66911": {
+      "source": "Al Jazeera",
+      "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
+      "published": "2026-12-14T08:34:18+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "4fa39ca2522a603a": {
+      "source": "BBC News",
+      "title": "Man City appeal against financial breaches verdict set to start",
+      "published": "2026-12-14T08:44:40+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
+    },
+    "b7730e47c98cfed4": {
+      "source": "Al Jazeera",
+      "title": "Can you guess how oil, gold and the dollar moved in 2026?",
+      "published": "2026-12-14T08:44:45+00:00",
+      "first_seen": "2026-12-14T19:17:17.646053+10:00",
+      "category": "breaking"
     }
   }
 }

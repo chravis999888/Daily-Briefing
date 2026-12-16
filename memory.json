@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-16T07:05:48.857559+00:00",
+  "last_gdelt_attempt": "2026-12-16T13:11:21.619933+00:00",
   "article_store": {
     "abca5e599750f231": {
       "source": "BBC News",
@@ -13670,6 +13670,850 @@
       "published": "2026-12-16T06:40:21+00:00",
       "first_seen": "2026-12-16T17:06:14.609836+10:00",
       "category": "breaking"
+    },
+    "8170f71f8cb503fc": {
+      "source": "BBC News",
+      "title": "How does a jealous ex become a murderer at 18?",
+      "published": "2026-12-16T06:06:19+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "258883a7c8032377": {
+      "source": "BBC News",
+      "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
+      "published": "2026-12-16T06:13:18+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "80006a25d9bc99fd": {
+      "source": "BBC News",
+      "title": "The climbing 'nerd' drawn back to the sport by her Paralympic dream",
+      "published": "2026-12-16T06:44:15+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "a6e3ad3205788a06": {
+      "source": "Al Jazeera",
+      "title": "AI is opening a new frontier of exploitation in the Global South",
+      "published": "2026-12-16T07:32:30+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "e726ea486207bead": {
+      "source": "Al Jazeera",
+      "title": "In India\u2019s Assam, state-led demolitions leave Muslims homeless, vulnerable",
+      "published": "2026-12-16T07:52:08+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "a36c5c818e794128": {
+      "source": "Al Jazeera",
+      "title": "How Europe\u2019s Palestine allies have moved to normalise ties with Israel",
+      "published": "2026-12-16T07:52:47+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "1dacc201847e549b": {
+      "source": "Al Jazeera",
+      "title": "Thousands gather in Thailand for Queen Mother Sirikit\u2019s funeral",
+      "published": "2026-12-16T07:54:11+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "ff93e26c24a6ab59": {
+      "source": "Al Jazeera",
+      "title": "Genocide is Israel\u2019s crime, not Netanyahu\u2019s alone",
+      "published": "2026-12-16T08:01:55+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "ba20ccca8140841a": {
+      "source": "Al Jazeera",
+      "title": "Argentina\u2019s Milei rejects AI regulation at G20, backs Trump\u2019s stance",
+      "published": "2026-12-16T08:17:07+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "c5266713749ba880": {
+      "source": "Al Jazeera",
+      "title": "Mapping the growing threats facing mosques across the US",
+      "published": "2026-12-16T08:56:33+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "b185ebeb6a37cb1d": {
+      "source": "BBC News",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "published": "2026-12-16T09:11:30+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "55e592b3aa05443c": {
+      "source": "Al Jazeera",
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+      "published": "2026-12-16T09:11:53+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "847e1c7878fcaa71": {
+      "source": "Al Jazeera",
+      "title": "Palestinians fear for relatives lost behind Israel\u2019s Gaza \u2018Yellow Line\u2019",
+      "published": "2026-12-16T09:26:09+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "ce73da09a509843c": {
+      "source": "Al Jazeera",
+      "title": "Why have sanctions failed to make Iran and Russia back down?",
+      "published": "2026-12-16T09:43:27+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "ebd1748075021d38": {
+      "source": "Al Jazeera",
+      "title": "Japan\u2019s yen continues slide, nearing low that triggered intervention",
+      "published": "2026-12-16T09:44:09+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "dd5e98694d9836ba": {
+      "source": "Al Jazeera",
+      "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+      "published": "2026-12-16T09:48:44+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "14ce425f32cedaaa": {
+      "source": "Al Jazeera",
+      "title": "Igor Dodik becomes PM of Bosnia\u2019s Republika Srpska after father\u2019s ouster",
+      "published": "2026-12-16T10:01:50+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "e9c634410254a6ae": {
+      "source": "Al Jazeera",
+      "title": "Tribal protesters demanding land and jobs storm India state parliament",
+      "published": "2026-12-16T10:02:47+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "c2e128326268da61": {
+      "source": "BBC News",
+      "title": "Katie Razzall: The new \u00a3150 fee for the BBC will be a tough sell",
+      "published": "2026-12-16T10:24:10+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "3f0ff7fd1a413d9f": {
+      "source": "BBC News",
+      "title": "What does the \u00a3150 'household fee' mean for the BBC?",
+      "published": "2026-12-16T10:34:18+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "a3b9ed10dbbbf266": {
+      "source": "Al Jazeera",
+      "title": "Jensen Huang admits to yet more affairs: Are Nvidia\u2019s troubles mounting?",
+      "published": "2026-12-16T10:50:06+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "5bcd81ede8335b71": {
+      "source": "Al Jazeera",
+      "title": "How EU-India trade deal will make chocolate and diamonds cheaper",
+      "published": "2026-12-16T10:55:22+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "a2686fe145f2f7b0": {
+      "source": "BBC News",
+      "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+      "published": "2026-12-16T10:58:13+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "0495537f3075ca05": {
+      "source": "BBC News",
+      "title": "How a welfare check by a benefits officer uncovered a woman's murder",
+      "published": "2026-12-16T11:37:04+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "b633871ab00ebc1d": {
+      "source": "BBC News",
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "published": "2026-12-16T12:01:59+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "4fb8c455d07f8a0f": {
+      "source": "Al Jazeera",
+      "title": "Indigenous protesters storm Indian state parliament",
+      "published": "2026-12-16T12:05:50+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "671a7df93c47cfec": {
+      "source": "Al Jazeera",
+      "title": "Tunisia\u2019s revolution: 16 years on, promises remain unfulfilled",
+      "published": "2026-12-16T12:10:26+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "eb476a71e9ef6957": {
+      "source": "Al Jazeera",
+      "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+      "published": "2026-12-16T12:36:18+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "2c6981163ec99ac7": {
+      "source": "Al Jazeera",
+      "title": "\u2018Door closed forever\u2019 for players who left IPL and joined rival PSL",
+      "published": "2026-12-16T12:40:50+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "1c46bcbcc9512ad9": {
+      "source": "BBC News",
+      "title": "How do other countries fund public service broadcasting?",
+      "published": "2026-12-16T12:48:50+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "b852143bb5513c0e": {
+      "source": "BBC News",
+      "title": "Banksy unveils mysterious new artwork in Wales",
+      "published": "2026-12-16T13:06:56+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "956e673262143fe4": {
+      "source": "BBC News",
+      "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
+      "published": "2026-12-16T13:07:03+00:00",
+      "first_seen": "2026-12-16T23:11:43.207481+10:00",
+      "category": "breaking"
+    },
+    "e625561c40586f38": {
+      "source": "ABC News",
+      "title": "Former coach of alleged carjacker calls for more support for at-risk teens",
+      "published": "2026-12-16T06:33:01+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "22252b9e048a9909": {
+      "source": "ABC News",
+      "title": "Woolworths delays online shopping restart until 2027",
+      "published": "2026-12-16T06:35:13+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "de23cc479fe08a37": {
+      "source": "ABC News",
+      "title": "The photo Ryan Bayldon-Lumsden's defence used in their closing arguments",
+      "published": "2026-12-16T06:41:14+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "d9ae74f0523c3e56": {
+      "source": "ABC News",
+      "title": "Athletes say exclusion from 2032 Olympics could destroy kids' dreams",
+      "published": "2026-12-16T06:55:30+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "d30d44052d314e03": {
+      "source": "ABC News",
+      "title": "Vietnamese national arrested in bed in dramatic raid over grow houses",
+      "published": "2026-12-16T06:59:22+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "157bb3f7d97c85e3": {
+      "source": "ABC News",
+      "title": "Video of alleged assault in Bali goes viral",
+      "published": "2026-12-16T07:05:19+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "4b0404fc2e2f0c5e": {
+      "source": "ABC News",
+      "title": "US does not support \u2018actions of Taiwan\u2019s leadership\u2019, China says after Trump meeting",
+      "published": "2026-12-16T07:13:41+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "aff6351f061c5b5b": {
+      "source": "ABC News",
+      "title": "MP's lawyers to cross-examine administrator as assault case adjourned to 2027",
+      "published": "2026-12-16T07:19:15+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "816829f9306337e0": {
+      "source": "ABC News",
+      "title": "Beneath Fremantle's new $596m bridge, marine life is re-forming",
+      "published": "2026-12-16T07:20:48+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "584e8d55800172c2": {
+      "source": "ABC News",
+      "title": "CFS rescues newborn dachshund puppies from pile of sticks",
+      "published": "2026-12-16T07:38:55+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "f526081234568768": {
+      "source": "ABC News",
+      "title": "Landmark law recognising Aboriginal land rights marks 50 years",
+      "published": "2026-12-16T08:10:31+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "bb3e6e670ed617fa": {
+      "source": "ABC News",
+      "title": "Australian influencer Lily Jay has left a trail of deceit across the world",
+      "published": "2026-12-16T08:32:24+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "2ddb58d6ac6e9794": {
+      "source": "SMH",
+      "title": "Protester triggers traffic mayhem on Melbourne freeway",
+      "published": "2026-12-16T08:38:50+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "d2f2fe9c5d76131c": {
+      "source": "SMH",
+      "title": "Man jailed over attack on police officer",
+      "published": "2026-12-16T08:39:26+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "655e4b0e72e88d0a": {
+      "source": "The Age",
+      "title": "Man jailed over attack on police officer",
+      "published": "2026-12-16T08:39:26+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "d2f2fe9c5d76131c"
+    },
+    "8d816d8ab4b112f7": {
+      "source": "SMH",
+      "title": "Train driver left shaken after near-miss",
+      "published": "2026-12-16T08:39:52+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "eb973fed05c8f0a1": {
+      "source": "The Age",
+      "title": "Train driver left shaken after near-miss",
+      "published": "2026-12-16T08:39:52+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "8d816d8ab4b112f7"
+    },
+    "5093893ddaf8849f": {
+      "source": "SMH",
+      "title": "\u2018Blatantly advertised\u2019: The companies selling e-scooters to young kids",
+      "published": "2026-12-16T08:40:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "168010cbc10126d6": {
+      "source": "The Age",
+      "title": "\u2018Blatantly advertised\u2019: The companies selling e-scooters to young kids",
+      "published": "2026-12-16T08:40:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "5093893ddaf8849f"
+    },
+    "a36bea25d96ae450": {
+      "source": "SMH",
+      "title": "Our five favourite luxury homes if you\u2019re looking to downsize",
+      "published": "2026-12-16T08:45:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "315c603212673841": {
+      "source": "The Age",
+      "title": "Our five favourite luxury homes if you\u2019re looking to downsize",
+      "published": "2026-12-16T08:45:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "a36bea25d96ae450"
+    },
+    "0425d96d5f989239": {
+      "source": "SMH",
+      "title": "Former Labor leader and HECS architect join forces to fix student debt system",
+      "published": "2026-12-16T08:45:47+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "3e7b78e1d7b7184a": {
+      "source": "The Age",
+      "title": "Former Labor leader and HECS architect join forces to fix student debt system",
+      "published": "2026-12-16T08:45:47+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "0425d96d5f989239"
+    },
+    "9e4c6d0c6b11aff3": {
+      "source": "SMH",
+      "title": "The Sydney schools that surged up the HSC league table, and how they did it",
+      "published": "2026-12-16T09:00:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "9000e7a2bead6203": {
+      "source": "The Age",
+      "title": "The Sydney schools that surged up the HSC league table, and how they did it",
+      "published": "2026-12-16T09:00:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "9e4c6d0c6b11aff3"
+    },
+    "ee594205346cebf4": {
+      "source": "The Age",
+      "title": "NDIS needs to be reined in, or it will collapse",
+      "published": "2026-12-16T09:00:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "602cd7b99522d4e7": {
+      "source": "ABC News",
+      "title": "Truck driver texted wife 'I've hit a black' after killing Aboriginal man",
+      "published": "2026-12-16T09:18:59+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "60dd61408e3f3a82": {
+      "source": "ABC News",
+      "title": "Woolworths says it has emergency court order as stolen data allegedly shared online",
+      "published": "2026-12-16T09:20:41+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "24551a3b920ac9c7": {
+      "source": "SMH",
+      "title": "Teen accused of Schoolies bashing surrenders into custody over safety fears",
+      "published": "2026-12-16T09:38:49+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "c276968170bb78a9": {
+      "source": "The Age",
+      "title": "Teen accused of Schoolies bashing surrenders into custody over safety fears",
+      "published": "2026-12-16T09:38:49+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "24551a3b920ac9c7"
+    },
+    "90bdd4b20e38bdb3": {
+      "source": "ABC News",
+      "title": "Australian joins Indian coalmine disaster rescue operation",
+      "published": "2026-12-16T09:46:07+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "6715373f07b4a6f1": {
+      "source": "SMH",
+      "title": "Smokers get ticked off",
+      "published": "2026-12-16T10:00:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "b433e5205c3649a2": {
+      "source": "The Age",
+      "title": "Smokers get ticked off",
+      "published": "2026-12-16T10:00:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "6715373f07b4a6f1"
+    },
+    "4717728429744441": {
+      "source": "SMH",
+      "title": "Cummins ruled out of Adelaide Test",
+      "published": "2026-12-16T10:04:40+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "44ef506cbbb1807b": {
+      "source": "The Age",
+      "title": "Cummins ruled out of Adelaide Test",
+      "published": "2026-12-16T10:04:40+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "4717728429744441"
+    },
+    "a7368adac658cac7": {
+      "source": "SMH",
+      "title": "Footage captures woman at centre of Swans scandal arguing with nightclub bouncers",
+      "published": "2026-12-16T10:11:09+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "b7e84e2a56795a4d": {
+      "source": "The Age",
+      "title": "Footage captures woman at centre of Swans scandal arguing with nightclub bouncers",
+      "published": "2026-12-16T10:11:09+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "a7368adac658cac7"
+    },
+    "12320fd9df6b0daf": {
+      "source": "ABC News",
+      "title": "WA's state-run power provider slammed for wrongful disconnections",
+      "published": "2026-12-16T10:11:59+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "97c807e95e29e9af": {
+      "source": "ABC News",
+      "title": "Mystery drug bag found in Melbourne police station",
+      "published": "2026-12-16T10:15:30+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "b79f9c8974fa4cca": {
+      "source": "SMH",
+      "title": "Cartoons of the week",
+      "published": "2026-12-16T10:17:17+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "c207404c08cda399": {
+      "source": "The Age",
+      "title": "Cartoons of the week",
+      "published": "2026-12-16T10:17:17+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "dfae605bed2b5e7d": {
+      "source": "SMH",
+      "title": "Best of cartoons, December 17, 2026",
+      "published": "2026-12-16T10:17:31+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "43f514acff12a8d1": {
+      "source": "The Age",
+      "title": "Best of cartoons, December 17, 2026",
+      "published": "2026-12-16T10:17:31+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "dfae605bed2b5e7d"
+    },
+    "2e62feab610c1536": {
+      "source": "SMH",
+      "title": "Demons search for home base down to eight sites; Silvagni sets finals as Saints\u2019 2027 pass mark",
+      "published": "2026-12-16T10:19:25+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "a309159f78e1b4ef": {
+      "source": "The Age",
+      "title": "Demons search for home base down to eight sites; Silvagni sets finals as Saints\u2019 2027 pass mark",
+      "published": "2026-12-16T10:19:25+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "2e62feab610c1536"
+    },
+    "a8bb42af00fbbd6c": {
+      "source": "ABC News",
+      "title": "AFP takes down online reporting tool amid cyber crime fears",
+      "published": "2026-12-16T10:24:35+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "4d0d8a0f56c7e924": {
+      "source": "ABC News",
+      "title": "Josh Hazlewood joins Pat Cummins, ruled out of second Test against New Zealand",
+      "published": "2026-12-16T10:28:36+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "e39f7f4471682236": {
+      "source": "SMH",
+      "title": "Wild dolphin calf makes a splash in time for Tangalooma milestone",
+      "published": "2026-12-16T10:30:55+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "cd137992b6d44878": {
+      "source": "The Age",
+      "title": "Wild dolphin calf makes a splash in time for Tangalooma milestone",
+      "published": "2026-12-16T10:30:55+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "e39f7f4471682236"
+    },
+    "ffcd904dba5b1328": {
+      "source": "SMH",
+      "title": "Husband arrested again and charged over WA boat crash",
+      "published": "2026-12-16T10:44:48+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "8819bda4f6f76c63": {
+      "source": "The Age",
+      "title": "Husband arrested again and charged over WA boat crash",
+      "published": "2026-12-16T10:44:48+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "ffcd904dba5b1328"
+    },
+    "58f8c478a407de38": {
+      "source": "SMH",
+      "title": "Jack Bostock set to sign three-year deal with Knights",
+      "published": "2026-12-16T11:37:28+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "d845538f86609ec5": {
+      "source": "The Age",
+      "title": "Jack Bostock set to sign three-year deal with Knights",
+      "published": "2026-12-16T11:37:28+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "58f8c478a407de38"
+    },
+    "76e10143d344e75e": {
+      "source": "ABC News",
+      "title": "NZ residents told to stock three days of essentials amid cyber threats",
+      "published": "2026-12-16T12:08:01+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "b028ec279dac6be1": {
+      "source": "SMH",
+      "title": "How dodgy operators buy NDIS shell companies to continue fraudulent behaviour",
+      "published": "2026-12-16T12:30:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "20f8bed2acd86d39": {
+      "source": "The Age",
+      "title": "How dodgy operators buy NDIS shell companies to continue fraudulent behaviour",
+      "published": "2026-12-16T12:30:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "b028ec279dac6be1"
+    },
+    "d1751c9e7abb2e01": {
+      "source": "SMH",
+      "title": "Brain fade costs Stokes in BBL return",
+      "published": "2026-12-16T12:48:33+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "41add34feab62965": {
+      "source": "The Age",
+      "title": "Brain fade costs Stokes in BBL return",
+      "published": "2026-12-16T12:48:33+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "d1751c9e7abb2e01"
+    },
+    "cf59936133e421d0": {
+      "source": "SMH",
+      "title": "Superquiz, Thursday, December 17",
+      "published": "2026-12-16T12:59:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia"
+    },
+    "24ac76cc8f9d0c00": {
+      "source": "The Age",
+      "title": "Superquiz, Thursday, December 17",
+      "published": "2026-12-16T12:59:00+00:00",
+      "first_seen": "2026-12-16T23:11:44.276159+10:00",
+      "category": "australia",
+      "duplicate_of": "cf59936133e421d0"
+    },
+    "075886c33eca101b": {
+      "source": "Nature",
+      "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of \u03b1-RuCl<sub>3</sub>",
+      "published": "2026-12-16T00:00:00+00:00",
+      "first_seen": "2026-12-16T23:11:47.151516+10:00",
+      "category": "archaeology"
+    },
+    "0eef6ea6e7c25df5": {
+      "source": "Nature",
+      "title": "The UN loses a science-focused leader at a time of peril",
+      "published": "2026-12-16T00:00:00+00:00",
+      "first_seen": "2026-12-16T23:11:47.151516+10:00",
+      "category": "archaeology"
+    },
+    "dc76c4b92284402b": {
+      "source": "Nature",
+      "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+      "published": "2026-12-16T00:00:00+00:00",
+      "first_seen": "2026-12-16T23:11:47.151516+10:00",
+      "category": "archaeology"
+    },
+    "bbde3c872202e9d7": {
+      "source": "Nature",
+      "title": "How the oil crisis is reshaping the electric-vehicle transition",
+      "published": "2026-12-16T00:00:00+00:00",
+      "first_seen": "2026-12-16T23:11:47.151516+10:00",
+      "category": "archaeology"
+    },
+    "1be2b621b46087d6": {
+      "source": "Nature",
+      "title": "The UN is in turmoil \u2014 here\u2019s how that could harm science",
+      "published": "2026-12-16T00:00:00+00:00",
+      "first_seen": "2026-12-16T23:11:47.151516+10:00",
+      "category": "archaeology"
+    },
+    "45d46e34a14e97fa": {
+      "source": "PhysOrg",
+      "title": "Embryos have a genetic cleanup crew, but environmental pH can disrupt its work",
+      "published": "2026-12-16T10:00:10+00:00",
+      "first_seen": "2026-12-16T23:11:47.151516+10:00",
+      "category": "archaeology"
+    },
+    "39931d28742eaf53": {
+      "source": "ScienceDaily",
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "published": "2026-12-16T12:38:32+00:00",
+      "first_seen": "2026-12-16T23:11:47.151516+10:00",
+      "category": "archaeology"
+    },
+    "5fc048758932280f": {
+      "source": "Kicker",
+      "title": "Als 16 Tore zur kicker-Torj\u00e4gerkanone reichten",
+      "published": "2026-12-15T23:01:00+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "f450553838961618": {
+      "source": "Kicker",
+      "title": "Wie die Bayern-Frauen in der Top 4 der Champions League bleiben",
+      "published": "2026-12-16T06:26:39+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "96542ca2c339d369": {
+      "source": "Kicker",
+      "title": "Mittelst\u00e4dt \u00fcber Undav: \"Jeder Einzelne steht hinter ihm\"",
+      "published": "2026-12-16T06:49:11+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "23efe9d38571bef9": {
+      "source": "Kicker",
+      "title": "Popp auf Platz 2: Die Rekordspielerinnen der Champions League",
+      "published": "2026-12-16T08:03:01+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "82ac94730feedc5a": {
+      "source": "Kicker",
+      "title": "Huth erklimmt Platz 4: Die Rekordspielerinnen der Bundesliga",
+      "published": "2026-12-16T08:21:37+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "df9d52ab26146c01": {
+      "source": "Kicker",
+      "title": "Liverpool arbeitet an Wintertransfers - Gravenberchs Fu\u00dfballschuh-Problem",
+      "published": "2026-12-16T08:34:24+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "0646d4ad82594aee": {
+      "source": "Kicker",
+      "title": "\"Sonst funktioniert das nicht\": 96-Abwehrchef Tomiak fordert noch mehr Gier",
+      "published": "2026-12-16T08:58:18+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "fb61e17f02aa8968": {
+      "source": "Kicker",
+      "title": "FCI-Pr\u00e4sident Jackwerth zieht sich vorzeitig aus dem Amt zur\u00fcck",
+      "published": "2026-12-16T09:46:56+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "275273722ada06dd": {
+      "source": "Kicker",
+      "title": "Neuer Wirbel: FIFA beantwortete UEFA-Fragen offenbar unzureichend",
+      "published": "2026-12-16T09:49:59+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "3bfbdf1215d066c8": {
+      "source": "Kicker",
+      "title": "Flicks bissige Gegenfrage bei Gabriel Jesus - Adeyemi nimmt Steinwurf mit Humor",
+      "published": "2026-12-16T09:52:19+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "44759a099c6ff1d0": {
+      "source": "Kicker",
+      "title": "Wehrle zu Spielerverk\u00e4ufen: \"Das ist schlichtweg falsch\"",
+      "published": "2026-12-16T10:19:42+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "aebf78e203929b78": {
+      "source": "Kicker",
+      "title": "Bringt das den Durchbruch bei RWO? Meyer entscheidet sich f\u00fcr Operation",
+      "published": "2026-12-16T10:29:07+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "0ae265578dffe2f8": {
+      "source": "Kicker",
+      "title": "Quarterback Veerman und der Vorteil der kurzen P\u00e4sse",
+      "published": "2026-12-16T10:34:52+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "b2a847b8206c9f32": {
+      "source": "Kicker",
+      "title": "Ungew\u00f6hnlich \u00f6ffentlich: Eintracht und Ilestedt vereinbaren Vertragsklausel",
+      "published": "2026-12-16T10:50:57+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "7af06d6924e79594": {
+      "source": "Kicker",
+      "title": "Brunner verl\u00e4ngert langfristig in Monaco - BVB besitzt Matching Right",
+      "published": "2026-12-16T11:40:00+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "d42a99ba98dd6d81": {
+      "source": "Kicker",
+      "title": "Ein neuer Lebensplan: Lok Leipzig muss k\u00fcnftig ohne Arcalean auskommen",
+      "published": "2026-12-16T11:53:35+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "c39035c4d5d8832a": {
+      "source": "Kicker",
+      "title": "FIFA-Beschluss: Gibt es sogar acht s\u00fcdamerikanische Teams bei der WM 2030?",
+      "published": "2026-12-16T12:42:19+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "873a978a366d35e6": {
+      "source": "Kicker",
+      "title": "An alter Wirkungsst\u00e4tte: G\u00f6tzes Wichtigkeit mit Wort und Tat",
+      "published": "2026-12-16T12:58:48+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
+    },
+    "18ca19c7ec0993b4": {
+      "source": "Kicker",
+      "title": "\"Boah, Barcelona!\": Wie Kett den Champion endlich packen will",
+      "published": "2026-12-16T13:01:03+00:00",
+      "first_seen": "2026-12-16T23:11:52.988171+10:00",
+      "category": "football"
     }
   }
 }

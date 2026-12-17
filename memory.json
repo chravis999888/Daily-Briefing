@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-17T15:55:52.155196+00:00",
+  "last_gdelt_attempt": "2026-12-17T18:49:38.058629+00:00",
   "article_store": {
     "f925ee9578ff108c": {
       "source": "BBC News",
@@ -15274,6 +15274,705 @@
       "published": "2026-12-17T16:38:34+00:00",
       "first_seen": "2026-12-18T02:47:17.877614+10:00",
       "category": "breaking"
+    },
+    "e203074499c06bab": {
+      "source": "Al Jazeera",
+      "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+      "published": "2026-12-17T16:42:17+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "4c6745f57f2c27c3": {
+      "source": "Al Jazeera",
+      "title": "Landslide in Peru\u2019s Andean region kills at least 13",
+      "published": "2026-12-17T16:43:08+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "951b48aea859f165": {
+      "source": "Al Jazeera",
+      "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+      "published": "2026-12-17T16:50:34+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "4369feca2b6fef16": {
+      "source": "Al Jazeera",
+      "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+      "published": "2026-12-17T16:51:48+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "47ba37ace71a2b44": {
+      "source": "BBC News",
+      "title": "Fiona Harvey denies antisemitic harassment of lawyer",
+      "published": "2026-12-17T17:21:41+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "2641f594a1475ebe": {
+      "source": "BBC News",
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "published": "2026-12-17T17:26:57+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "3d6fd04ec25bfc75": {
+      "source": "Al Jazeera",
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "published": "2026-12-17T17:37:09+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking",
+      "duplicate_of": "49e86a36bdd2ffd7"
+    },
+    "66146990eecb0921": {
+      "source": "BBC News",
+      "title": "Watch: Why has TikTok been fined \u20ac1.9 billion?",
+      "published": "2026-12-17T17:40:54+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "f7cd1343f8adddd6": {
+      "source": "BBC News",
+      "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
+      "published": "2026-12-17T17:48:25+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "545854749e158e4c": {
+      "source": "BBC News",
+      "title": "Watch: What's next for Trump after the House overrides his Epstein veto?",
+      "published": "2026-12-17T17:48:48+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "e6cb8e0b4c51ec66": {
+      "source": "Al Jazeera",
+      "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+      "published": "2026-12-17T18:07:28+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "ef1950fd9670f617": {
+      "source": "Al Jazeera",
+      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+      "published": "2026-12-17T18:09:44+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "c248aa90bda847da": {
+      "source": "Al Jazeera",
+      "title": "Qatar grant aims to ease Gaza\u2019s fuel crisis",
+      "published": "2026-12-17T18:17:15+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "77b38840f4779590": {
+      "source": "BBC News",
+      "title": "How MI5 stopped an Iran 'assassination' plot in London",
+      "published": "2026-12-17T18:28:09+00:00",
+      "first_seen": "2026-12-18T04:50:03.358767+10:00",
+      "category": "breaking"
+    },
+    "152150ca00a3469d": {
+      "source": "ABC News",
+      "title": "US House overrides Trump veto of Epstein bill, as president digs in",
+      "published": "2026-12-17T15:49:13+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "4304c9bbca498768": {
+      "source": "SMH",
+      "title": "After years of living next to a nightmare public housing tenancy in Perth, the bureaucracy finally broke me",
+      "published": "2026-12-17T16:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "9224fc9a752479ea": {
+      "source": "SMH",
+      "title": "Burnham vows to abolish UK\u2019s unelected House of Lords, triggering concern from King",
+      "published": "2026-12-17T16:18:53+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "9f557ab05810b452": {
+      "source": "The Age",
+      "title": "Burnham vows to abolish UK\u2019s unelected House of Lords, triggering concern from King",
+      "published": "2026-12-17T16:18:53+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "9224fc9a752479ea"
+    },
+    "aae1c8decb6c7ae6": {
+      "source": "ABC News",
+      "title": "Australian rescuer fears Pike River mining disaster repeat in India",
+      "published": "2026-12-17T16:35:12+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "da4f99ee217b82ce": {
+      "source": "SMH",
+      "title": "Put Australia on a \u2018war footing\u2019: Albanese urged to level with public on cyber crisis",
+      "published": "2026-12-17T17:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "1f3bb40b566f4ed6": {
+      "source": "The Age",
+      "title": "Put Australia on a \u2018war footing\u2019: Albanese urged to level with public on cyber crisis",
+      "published": "2026-12-17T17:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "da4f99ee217b82ce"
+    },
+    "7e6b0d4c96cb12fd": {
+      "source": "ABC News",
+      "title": "UK PM Andy Burnham unveils plan to abolish unelected House of Lords",
+      "published": "2026-12-17T17:00:04+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "cf7d535847d5c1b6": {
+      "source": "SMH",
+      "title": "Chinese businesswoman Alice Huang to be indicted \u2018very soon\u2019, Lutnick tells Nvidia hearing",
+      "published": "2026-12-17T17:15:29+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "164ec7e85b6653b9": {
+      "source": "The Age",
+      "title": "Chinese businesswoman Alice Huang to be indicted \u2018very soon\u2019, Lutnick tells Nvidia hearing",
+      "published": "2026-12-17T17:15:29+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "cf7d535847d5c1b6"
+    },
+    "3aaf81027a0aeddc": {
+      "source": "ABC News",
+      "title": "Fourteen Australians reveal the 'soul-suck' of being unemployed",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "bc5e01c3c45abc5a": {
+      "source": "ABC News",
+      "title": "Not even AI can tell us what 2027 will hold for Albanese, Taylor and Hanson",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "afb5c45a60e22fbe": {
+      "source": "ABC News",
+      "title": "More than half of public housing evictions in WA are Indigenous tenants",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "64013050725803ad": {
+      "source": "ABC News",
+      "title": "World leaders deliver dire AI warnings in push for global regulation",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "a74133549e58abfe": {
+      "source": "ABC News",
+      "title": "UK police not probing death of 35yo Sydney man 'seriously', inquest told",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "5644eefb011a8c55": {
+      "source": "ABC News",
+      "title": "Coles' November breach believed to be first known AI-assisted hack",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "41e385e063e48165": {
+      "source": "ABC News",
+      "title": "Scientists tracking seabirds stumble across potential new surveillance weapon",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "6269574a004f08a6": {
+      "source": "SMH",
+      "title": "Danielle Alvarez\u2019s unfussy tips to help save your sanity this party season",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "2f730dbe6ec28b14": {
+      "source": "SMH",
+      "title": "Just Landed: World\u2019s largest Guggenheim opens, plus more travel news",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "527f3b6f77c9acf4": {
+      "source": "SMH",
+      "title": "Adam Liaw on why cheaper (and simpler) is better when making smash burgers at home",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "29226d9c274b23c8": {
+      "source": "SMH",
+      "title": "What makes a great holiday? Just ask the kids",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "d40c9396dadc53b3": {
+      "source": "SMH",
+      "title": "US businessman feels \u2018betrayed\u2019 over Dr jags\u2019 unpaid $1million loan",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "f2d354bf2564dc98": {
+      "source": "SMH",
+      "title": "Bumper travel quiz: Which two Oscar-winning movies are named after cities?",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "f6979efdae73bc5e": {
+      "source": "SMH",
+      "title": "Cyberattacks can push prices in both directions. It will probably be up",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "d8040e30dde7e007": {
+      "source": "SMH",
+      "title": "Charity vows to soldier on after devastating pre-Christmas fire",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "a0a0465ff37bbdef": {
+      "source": "SMH",
+      "title": "We live like kings, but kings without fortresses. Our whole world is built on stilts",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "41f067360049285e": {
+      "source": "SMH",
+      "title": "A locked door, a triple bankrupt and the $100m housing charity",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "8b5bc013ecdd34e7": {
+      "source": "SMH",
+      "title": "The Coalition promises that were front of mind for Victorian voters",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "d524cc886e0f5fb0": {
+      "source": "SMH",
+      "title": "Revealed: The best schools for HSC English and some \u2018novel\u2019 approaches to teaching",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "a4b160f698fbc1bf": {
+      "source": "SMH",
+      "title": "Netanyahu brought Israel\u2019s reputation to its lowest ebb. Here\u2019s how it can win back friends",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "981ab8735c0ab1e0": {
+      "source": "SMH",
+      "title": "Want to know what the best family holiday is?",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "d4c989f604bb3db8": {
+      "source": "The Age",
+      "title": "Danielle Alvarez\u2019s unfussy tips to help save your sanity this party season",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "6269574a004f08a6"
+    },
+    "ef7e3515dddec0fe": {
+      "source": "The Age",
+      "title": "Just Landed: World\u2019s largest Guggenheim opens, plus more travel news",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "2f730dbe6ec28b14"
+    },
+    "31580beb7d34fd62": {
+      "source": "The Age",
+      "title": "Adam Liaw on why cheaper (and simpler) is better when making smash burgers at home",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "527f3b6f77c9acf4"
+    },
+    "cf2df69bad3ae28f": {
+      "source": "The Age",
+      "title": "What was the most-watched television program of 2026? Take The Age quiz",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "4676eba3a4918eb7": {
+      "source": "The Age",
+      "title": "What makes a great holiday? Just ask the kids",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "29226d9c274b23c8"
+    },
+    "4f47c59bd0e0567d": {
+      "source": "The Age",
+      "title": "US businessman feels \u2018betrayed\u2019 over Dr jags\u2019 unpaid $1million loan",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "d40c9396dadc53b3"
+    },
+    "70f87193b14e2dde": {
+      "source": "The Age",
+      "title": "Bumper travel quiz: Which two Oscar-winning movies are named after cities?",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "f2d354bf2564dc98"
+    },
+    "8c05bbb352071c88": {
+      "source": "The Age",
+      "title": "Cyberattacks can push prices in both directions. It will probably be up",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "f6979efdae73bc5e"
+    },
+    "cb524109e00d3ed7": {
+      "source": "The Age",
+      "title": "Charity vows to soldier on after devastating pre-Christmas fire",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "d8040e30dde7e007"
+    },
+    "15cc7fe78e705911": {
+      "source": "The Age",
+      "title": "We live like kings, but kings without fortresses. Our whole world is built on stilts",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "a0a0465ff37bbdef"
+    },
+    "a2ca76be052083d7": {
+      "source": "The Age",
+      "title": "A locked door, a triple bankrupt and the $100m housing charity",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "41f067360049285e"
+    },
+    "3d533416f7730c86": {
+      "source": "The Age",
+      "title": "The Coalition promises that were front of mind for Victorian voters",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "8b5bc013ecdd34e7"
+    },
+    "57be09cb9d7a7e31": {
+      "source": "The Age",
+      "title": "Revealed: The best schools for HSC English and some \u2018novel\u2019 approaches to teaching",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "d524cc886e0f5fb0"
+    },
+    "1f0748983fffec44": {
+      "source": "The Age",
+      "title": "Netanyahu brought Israel\u2019s reputation to its lowest ebb. Here\u2019s how it can win back friends",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "a4b160f698fbc1bf"
+    },
+    "a47d0ec686151e18": {
+      "source": "The Age",
+      "title": "Want to know what the best family holiday is?",
+      "published": "2026-12-17T18:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "981ab8735c0ab1e0"
+    },
+    "76be412eee9340a0": {
+      "source": "SMH",
+      "title": "ASX set to jump, Wall Street surges as AI stocks rally again",
+      "published": "2026-12-17T18:14:48+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "4462a3bc6a342f64": {
+      "source": "The Age",
+      "title": "ASX set to jump, Wall Street surges as AI stocks rally again",
+      "published": "2026-12-17T18:14:48+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "76be412eee9340a0"
+    },
+    "22c2081516abd588": {
+      "source": "ABC News",
+      "title": "What will and won\u2019t be in the antisemitism royal commission\u2019s final report",
+      "published": "2026-12-17T18:17:28+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "56e0b0bfaa88a9ab": {
+      "source": "ABC News",
+      "title": "Greedy python ends up at island vet after biting off more than it can chew",
+      "published": "2026-12-17T18:30:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "f44ecd3f2a325d5a": {
+      "source": "ABC News",
+      "title": "Australia's first genetically modified purple tomatoes hit grocery shelves",
+      "published": "2026-12-17T18:30:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "a5120af79a99b9a9": {
+      "source": "ABC News",
+      "title": "Friday news quiz: Harry and Meghan's Christmas card, the best trashy TV and a puppy rescue",
+      "published": "2026-12-17T18:30:00+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "75b9a52367cb3e47": {
+      "source": "ABC News",
+      "title": "Historic trees in Tasmanian town intentionally poisoned, council fears",
+      "published": "2026-12-17T18:36:49+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "9757d8446a98afe6": {
+      "source": "ABC News",
+      "title": "Baby delivered in Gaza after mother's death remains in critical condition",
+      "published": "2026-12-17T18:39:28+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "3b6ff530b469c0b7": {
+      "source": "SMH",
+      "title": "Congress overturns Trump\u2019s veto of Epstein files bill in stunning rebuke",
+      "published": "2026-12-17T18:43:21+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "4b65398ff168cdb6": {
+      "source": "The Age",
+      "title": "Congress overturns Trump\u2019s veto of Epstein files bill in stunning rebuke",
+      "published": "2026-12-17T18:43:21+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia",
+      "duplicate_of": "3b6ff530b469c0b7"
+    },
+    "258915013a60334a": {
+      "source": "ABC News",
+      "title": "High in the Himalayas, China\u2019s next mega hydro facility takes shape",
+      "published": "2026-12-17T18:43:53+00:00",
+      "first_seen": "2026-12-18T04:50:04.305009+10:00",
+      "category": "australia"
+    },
+    "7033f354cc3aa8b0": {
+      "source": "Nature",
+      "title": "What does Jason Arday\u2019s death mean for sociology?",
+      "published": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:06.591859+10:00",
+      "category": "archaeology"
+    },
+    "b162db91e4508526": {
+      "source": "Nature",
+      "title": "Descriptor-guided coordination engineering for perovskite\u2013CIGS tandems",
+      "published": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:06.591859+10:00",
+      "category": "archaeology"
+    },
+    "84aa48aeff5e07d0": {
+      "source": "Nature",
+      "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+      "published": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-18T04:50:06.591859+10:00",
+      "category": "archaeology"
+    },
+    "4007391fed8c4dbe": {
+      "source": "ScienceDaily",
+      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+      "published": "2026-12-17T02:04:31+00:00",
+      "first_seen": "2026-12-18T04:50:06.591859+10:00",
+      "category": "archaeology"
+    },
+    "af794cbfc82c1828": {
+      "source": "ScienceDaily",
+      "title": "Ancient \u201cpenis worms\u201d hold genetic secrets from the dawn of animal life",
+      "published": "2026-12-17T11:43:09+00:00",
+      "first_seen": "2026-12-18T04:50:06.591859+10:00",
+      "category": "archaeology"
+    },
+    "77a29907ac37b6dd": {
+      "source": "PhysOrg",
+      "title": "From dinosaurs to owls: The 170-million-year evolution of leg feathers",
+      "published": "2026-12-17T18:00:03+00:00",
+      "first_seen": "2026-12-18T04:50:06.591859+10:00",
+      "category": "archaeology"
+    },
+    "3bc21c00d735d1f2": {
+      "source": "Kicker",
+      "title": "Kompany: \"Es geht nicht um \u00c4nderungen\"",
+      "published": "2026-12-17T13:23:07+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "28d196e7ae06445b": {
+      "source": "Kicker",
+      "title": "Viererpack beim 5:0-Sieg: Ortiz erledigt Arosa im Alleingang",
+      "published": "2026-12-17T13:27:58+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "99a7ead79db7399f": {
+      "source": "Kicker",
+      "title": "Der BVB als Vorbild: Leipzigs Suche nach der Stabilit\u00e4t",
+      "published": "2026-12-17T13:31:45+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "ca421838dc0537f6": {
+      "source": "Kicker",
+      "title": "Faye bringt Klose ins Gr\u00fcbeln - Becker vor Comeback",
+      "published": "2026-12-17T13:48:00+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "61df7b755a53ff43": {
+      "source": "Kicker",
+      "title": "Matth\u00e4us, Reus und Co.: Wie haben sich andere Deutsche in der MLS geschlagen?",
+      "published": "2026-12-17T14:05:04+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "5df918d5ffbe32dd": {
+      "source": "Kicker",
+      "title": "Zum Karriereende: Gouweleeuw kehrt in Augsburg-Kader zur\u00fcck - Matsima fehlt",
+      "published": "2026-12-17T14:16:32+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "a14c1fb523e4b459": {
+      "source": "Kicker",
+      "title": "Messi, Mbapp\u00e9, Schalke, Ajax: Kehrer gibt spannende Einblicke",
+      "published": "2026-12-17T14:26:59+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "eb442b7cf71bc8ed": {
+      "source": "Kicker",
+      "title": "Erst Meister werden - und dann? Was nach dem Finale auf Vancouver und die MLS zukommt",
+      "published": "2026-12-17T14:58:09+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "1d3f4630102072d2": {
+      "source": "Kicker",
+      "title": "Hertha muss erneut auf Nilsson verzichten - OP wegen Handbruch",
+      "published": "2026-12-17T15:12:41+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "7751a5c298f4c2e3": {
+      "source": "Kicker",
+      "title": "\"Wir wussten auch nicht, dass er so gut ist\": Kettemanns Loblied auf Noll",
+      "published": "2026-12-17T15:30:00+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "b3ae22dfb000cf6c": {
+      "source": "Kicker",
+      "title": "\"Wir trauen ihm sehr viel zu\": Wolfsburg bindet Zielinski langfristig",
+      "published": "2026-12-17T15:36:04+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "aab2e8594d0922ca": {
+      "source": "Kicker",
+      "title": "Steigende Einsatzzeiten f\u00fcr deutsche Talente: Die 3. Liga wird zur B\u00fchne",
+      "published": "2026-12-17T15:48:05+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "b73aa53ec6a6f305": {
+      "source": "Kicker",
+      "title": "Wagner: \"F\u00fcr mich hat sich das Jahr etwas wilder angef\u00fchlt\"",
+      "published": "2026-12-17T15:53:56+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "ea5b1a9ec48b901e": {
+      "source": "Kicker",
+      "title": "\"Ein Meister Leverkusen w\u00fcrde nicht \u00fcberraschen\": Die gro\u00dfe Analyse zum Titelkampf",
+      "published": "2026-12-17T16:19:34+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "534a06dcdd5abcd6": {
+      "source": "Kicker",
+      "title": "Kwasniok wird nicht KSC-Trainer - Steffen neuer Top-Kandidat",
+      "published": "2026-12-17T16:19:49+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "3f36c381e76f0333": {
+      "source": "Kicker",
+      "title": "Bayers Loch im Zentrum - und die Gedankenspiele",
+      "published": "2026-12-17T16:46:42+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "5c5886bf21088fdd": {
+      "source": "Kicker",
+      "title": "M\u00e4zen Hopp gibt seine Anteile an der TSG Hoffenheim zur\u00fcck",
+      "published": "2026-12-17T17:14:05+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "2375ef28c6d23155": {
+      "source": "Kicker",
+      "title": "H\u00fctter warnt: \"Wenn es um die Statistik geht, m\u00fcsste man gar nicht anreisen\"",
+      "published": "2026-12-17T17:17:06+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "54c916caa05a5684": {
+      "source": "Kicker",
+      "title": "Trainingsverletzung: Osnabr\u00fcck ohne Kyereh nach N\u00fcrnberg",
+      "published": "2026-12-17T18:12:22+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
+    },
+    "d1b90a8435c24fa4": {
+      "source": "Kicker",
+      "title": "FIFA-Bericht: Klubs zahlen 1,33 Milliarden Dollar an Berater",
+      "published": "2026-12-17T18:16:04+00:00",
+      "first_seen": "2026-12-18T04:50:10.968118+10:00",
+      "category": "football"
     }
   }
 }

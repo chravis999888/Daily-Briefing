@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-17T20:52:36.769650+00:00",
+  "last_gdelt_attempt": "2026-12-17T23:20:41.419884+00:00",
   "article_store": {
     "f925ee9578ff108c": {
       "source": "BBC News",
@@ -16127,6 +16127,685 @@
       "published": "2026-12-17T22:21:37+00:00",
       "first_seen": "2026-12-18T08:22:05.215391+10:00",
       "category": "breaking"
+    },
+    "2752c02950d987ae": {
+      "source": "Al Jazeera",
+      "title": "Trump blasts Congress for overriding his Epstein files bill",
+      "published": "2026-12-17T22:16:29+00:00",
+      "first_seen": "2026-12-18T09:21:04.202007+10:00",
+      "category": "breaking"
+    },
+    "cba65d36768504ff": {
+      "source": "Al Jazeera",
+      "title": "Al Jazeera film on Hind Rajab\u2019s killing makes Oscars shortlist",
+      "published": "2026-12-17T22:31:11+00:00",
+      "first_seen": "2026-12-18T09:21:04.202007+10:00",
+      "category": "breaking"
+    },
+    "b7e6b29fcd0053f4": {
+      "source": "Al Jazeera",
+      "title": "Tunisians march against Saied on Arab Spring\u2019s 16th anniversary",
+      "published": "2026-12-17T22:40:03+00:00",
+      "first_seen": "2026-12-18T09:21:04.202007+10:00",
+      "category": "breaking"
+    },
+    "d20230e4f7a5b274": {
+      "source": "SMH",
+      "title": "The death of the day trip: Has highway traffic hell killed this summer pastime?",
+      "published": "2026-12-17T19:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "f7ec8aa4255ff857": {
+      "source": "SMH",
+      "title": "Uni students secured a pass for unlimited public transport. This is why most quit",
+      "published": "2026-12-17T19:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "7b158bdeb88f57f8": {
+      "source": "The Age",
+      "title": "The death of the day trip: Has highway traffic hell killed this summer pastime?",
+      "published": "2026-12-17T19:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "d20230e4f7a5b274"
+    },
+    "b30b8fd1f8af1087": {
+      "source": "The Age",
+      "title": "Uni students secured a pass for unlimited public transport. This is why most quit",
+      "published": "2026-12-17T19:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "f7ec8aa4255ff857"
+    },
+    "3658084ba0dfd41e": {
+      "source": "SMH",
+      "title": "Trump's veto of Epstein files bill overturned",
+      "published": "2026-12-17T19:03:55+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "e0949630885ad1f4": {
+      "source": "The Age",
+      "title": "Trump's veto of Epstein files bill overturned",
+      "published": "2026-12-17T19:03:55+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "3658084ba0dfd41e"
+    },
+    "8ea5397f1e97ccb2": {
+      "source": "SMH",
+      "title": "Home torched in Sydney",
+      "published": "2026-12-17T19:18:37+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "104264aeb85c650d": {
+      "source": "The Age",
+      "title": "Home torched in Sydney",
+      "published": "2026-12-17T19:18:37+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "24f8f8d57d74510c": {
+      "source": "SMH",
+      "title": "Nvidia scandal fallout",
+      "published": "2026-12-17T19:24:13+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "70a2c25cae2306e4": {
+      "source": "The Age",
+      "title": "Nvidia scandal fallout",
+      "published": "2026-12-17T19:24:13+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "56bd329410f4b4ee": {
+      "source": "SMH",
+      "title": "Palace concern over House of Lords plan",
+      "published": "2026-12-17T19:29:09+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "741b3148711201a0": {
+      "source": "The Age",
+      "title": "Palace concern over House of Lords plan",
+      "published": "2026-12-17T19:29:09+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "56bd329410f4b4ee"
+    },
+    "409af9cab150b48a": {
+      "source": "ABC News",
+      "title": "What happens if you did not get the ATAR score you need?",
+      "published": "2026-12-17T19:39:49+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "e70420ec10b2789d": {
+      "source": "ABC News",
+      "title": "Inking of Hobart stadium contract won't be the last word on the build",
+      "published": "2026-12-17T19:53:29+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "bdc9dc833f25cdb9": {
+      "source": "ABC News",
+      "title": "Republicans chastise Trump's commerce secretary over Nvidia scandal",
+      "published": "2026-12-17T19:55:36+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "fb4ee0cdc6b312f0": {
+      "source": "ABC News",
+      "title": "McIlroy comes close to hitting 150-yard hole-in-one with putter",
+      "published": "2026-12-17T20:08:14+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "132a2e59d1316bee": {
+      "source": "ABC News",
+      "title": "Mariners captain says women's side 'left for dead' after club sale",
+      "published": "2026-12-17T20:14:44+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "a8eb942b07265452": {
+      "source": "ABC News",
+      "title": "Live: Coles says 'shop early', US markets soar",
+      "published": "2026-12-17T20:20:21+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "ce843f65aacd03f5": {
+      "source": "ABC News",
+      "title": "PALM scheme worker paid $110 a week to share a garage with five others",
+      "published": "2026-12-17T20:38:08+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "3d6adf759c5b495c": {
+      "source": "SMH",
+      "title": "Starc toils, Kiwis dig in on old school Adelaide deck",
+      "published": "2026-12-17T20:42:13+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "f4e44224a9201dab": {
+      "source": "The Age",
+      "title": "Starc toils, Kiwis dig in on old school Adelaide deck",
+      "published": "2026-12-17T20:42:13+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "3d6adf759c5b495c"
+    },
+    "758b7a8c686c85d8": {
+      "source": "ABC News",
+      "title": "Live: Governor-general receives final report from royal commission into antisemitism",
+      "published": "2026-12-17T20:50:53+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "ea2ec6ed6af3b5c8": {
+      "source": "ABC News",
+      "title": "NT government blocks auditor-general from accessing conflict register",
+      "published": "2026-12-17T21:00:02+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "62896e9753b033b4": {
+      "source": "SMH",
+      "title": "Starc sends injury scare through Aussie camp",
+      "published": "2026-12-17T21:14:07+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "1f981ec5bb59d990": {
+      "source": "The Age",
+      "title": "Starc sends injury scare through Aussie camp",
+      "published": "2026-12-17T21:14:07+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "62896e9753b033b4"
+    },
+    "83b1d45b6c76df0a": {
+      "source": "ABC News",
+      "title": "Council winds back FOGO bins as costs soar and benefits fail to materialise",
+      "published": "2026-12-17T21:17:31+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "458574dab245ff4d": {
+      "source": "ABC News",
+      "title": "Crocodile captured after Fitzroy Island attack",
+      "published": "2026-12-17T21:18:57+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "5885006b4652fcde": {
+      "source": "SMH",
+      "title": "Coates: Storm decision was 'easy'",
+      "published": "2026-12-17T21:19:21+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "ce86d7a59905b0b1": {
+      "source": "The Age",
+      "title": "Coates: Storm decision was 'easy'",
+      "published": "2026-12-17T21:19:21+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "5885006b4652fcde"
+    },
+    "0c879db552fe75e0": {
+      "source": "ABC News",
+      "title": "Loophole enabled school to bulldoze koala trees unchecked, council says",
+      "published": "2026-12-17T21:20:15+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "10937cea096d554e": {
+      "source": "SMH",
+      "title": "Man dies after quad bike hits rock and flips south of Brisbane",
+      "published": "2026-12-17T21:20:40+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "3a6c675d83136b06": {
+      "source": "The Age",
+      "title": "Man dies after quad bike hits rock and flips south of Brisbane",
+      "published": "2026-12-17T21:20:40+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "10937cea096d554e"
+    },
+    "f63c290e0ad44d0e": {
+      "source": "ABC News",
+      "title": "The battle between a colonial name and an ancient one",
+      "published": "2026-12-17T21:21:27+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "101fac71b6d2ebf2": {
+      "source": "ABC News",
+      "title": "One month on, local MP wants answers on major power outage",
+      "published": "2026-12-17T21:39:34+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "12618b9a9e7ee065": {
+      "source": "ABC News",
+      "title": "Victorian council's decision to stop aged care services labelled 'cowardly'",
+      "published": "2026-12-17T21:43:50+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "b234240ccc0565d9": {
+      "source": "SMH",
+      "title": "McIlroy nearly hits 140m hole-in-one with putter",
+      "published": "2026-12-17T21:53:24+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "c3074114de0cfb36": {
+      "source": "The Age",
+      "title": "McIlroy nearly hits 140m hole-in-one with putter",
+      "published": "2026-12-17T21:53:24+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "b234240ccc0565d9"
+    },
+    "02a079b5601bf707": {
+      "source": "ABC News",
+      "title": "Archaeologist warns additional 375,000 rock images damaged by Pilbara industry",
+      "published": "2026-12-17T22:04:18+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "2b1d4b02cad66d97": {
+      "source": "ABC News",
+      "title": "Man and woman charged with alleged murder of five-year-old boy",
+      "published": "2026-12-17T22:10:48+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "e893425b45107f8d": {
+      "source": "ABC News",
+      "title": "Extreme heat is changing how tradies work. Are safety rules keeping up?",
+      "published": "2026-12-17T22:26:27+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "dd9a73839a317aa5": {
+      "source": "SMH",
+      "title": "New-look Mango Metals eyes low-capital path to Pilbara manganese production",
+      "published": "2026-12-17T22:43:32+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "9fff0caa3575d79d": {
+      "source": "The Age",
+      "title": "New-look Mango Metals eyes low-capital path to Pilbara manganese production",
+      "published": "2026-12-17T22:43:32+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "dd9a73839a317aa5"
+    },
+    "3408d0a2433433b2": {
+      "source": "SMH",
+      "title": "City star goes undercover as Santa",
+      "published": "2026-12-17T22:49:43+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "e4d9919a1440c09f": {
+      "source": "The Age",
+      "title": "City star goes undercover as Santa",
+      "published": "2026-12-17T22:49:43+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "3408d0a2433433b2"
+    },
+    "09b255f443f168e9": {
+      "source": "ABC News",
+      "title": "Underneath the space opera, Dune has always had a political warning",
+      "published": "2026-12-17T23:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "13eb137bddc1197f": {
+      "source": "ABC News",
+      "title": "Couple brings regional brewery back to life as place for community to connect",
+      "published": "2026-12-17T23:01:38+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "8b56b4e40a382862": {
+      "source": "SMH",
+      "title": "Verdict on Bondi royal commission to be delivered",
+      "published": "2026-12-17T23:05:11+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "c4c0cad6e7d10183": {
+      "source": "The Age",
+      "title": "Verdict on Bondi royal commission to be delivered",
+      "published": "2026-12-17T23:05:11+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "8b56b4e40a382862"
+    },
+    "10a627bafa9c196b": {
+      "source": "SMH",
+      "title": "Hannah Gadsby\u2019s Nanette",
+      "published": "2026-12-17T23:10:53+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "96843bd6775e9c87": {
+      "source": "The Age",
+      "title": "Hannah Gadsby\u2019s Nanette",
+      "published": "2026-12-17T23:10:53+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "10a627bafa9c196b"
+    },
+    "acfa806b94e65cd0": {
+      "source": "SMH",
+      "title": "Antisemitism royal commission report LIVE updates: Virginia Bell delivers findings after year-long inquiry",
+      "published": "2026-12-17T23:20:04+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia"
+    },
+    "208cc2477bc6721c": {
+      "source": "The Age",
+      "title": "Antisemitism royal commission report LIVE updates: Virginia Bell delivers findings after year-long inquiry",
+      "published": "2026-12-17T23:20:04+00:00",
+      "first_seen": "2026-12-18T09:21:05.227522+10:00",
+      "category": "australia",
+      "duplicate_of": "acfa806b94e65cd0"
+    },
+    "a84c6342f975e0b2": {
+      "source": "Nature",
+      "title": "Naked mole rats can breathe through their skin",
+      "published": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "b45e4ac9fa353e8b": {
+      "source": "Nature",
+      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+      "published": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "cd82b3b20468d8d6": {
+      "source": "Nature",
+      "title": "Scientists vow to protect academic freedom after far-right win in Germany",
+      "published": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "0aa6b97878a5042b": {
+      "source": "Nature",
+      "title": "This Moon rock could be long-sought piece of lunar mantle",
+      "published": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "ac30fccf07b3797d": {
+      "source": "Nature",
+      "title": "Anthropic releases hundreds of AI biology \u2018conjectures\u2019 \u2014 and offers $100 million for testing them",
+      "published": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "c8e506e39de68dbc": {
+      "source": "Science",
+      "title": "Rise of the AI zombies",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "0383058eb12f2a33": {
+      "source": "Science",
+      "title": "Non-Landau quasiparticles in strain-tuned Sr2RuO4",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "48af68269ece6f1f": {
+      "source": "Science",
+      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "e3201aa28a0e22c4": {
+      "source": "Science",
+      "title": "Supramolecular plastics from carbon dioxide",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "73eb789f610d0875": {
+      "source": "Science",
+      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "42ac201d9d611432": {
+      "source": "Science",
+      "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "037eaf225b9b09cf": {
+      "source": "Science",
+      "title": "Phase locking nuclear spins in silicon with spin-orbit coupling",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "656af9899f3059c3": {
+      "source": "Science",
+      "title": "High-specific-power lead-free nonlinear pyroelectric generator",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "cdfabffffbb10ff3": {
+      "source": "Science",
+      "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "0f070cb417ed3a56": {
+      "source": "Science",
+      "title": "A stalled 100,000-year-old human expansion wave out of Africa",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "ad9e3ec1bf6b3a9e": {
+      "source": "Science",
+      "title": "In Other Journals",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "209242118d16292f": {
+      "source": "Science",
+      "title": "AI\u2019s slippery slope",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "bd47a3969c5f95a4": {
+      "source": "Science",
+      "title": "A division of labor in immune tolerance to food",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "090a07085d29ee34": {
+      "source": "Science",
+      "title": "Edible batteries replenish an implant",
+      "published": "2026-12-17T07:00:20+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "8f61a887f5ebc00e": {
+      "source": "Science",
+      "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+      "published": "2026-12-17T08:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "c06d044c4bd20d9b": {
+      "source": "Science",
+      "title": "Eating battery noodles for in-body power",
+      "published": "2026-12-17T08:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "f1a9e310e37b8567": {
+      "source": "Science",
+      "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
+      "published": "2026-12-17T08:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "eed6bb2045f408b5": {
+      "source": "Science",
+      "title": "Tyrosine halogenation converts \u03b1-defensins into potent immunomodulators",
+      "published": "2026-12-17T08:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "32ab7e38844d79ea": {
+      "source": "Science",
+      "title": "mRNAs undergo 5\u2032 nucleotide additions in response to UTP fluctuations",
+      "published": "2026-12-17T08:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "8d2b6c57b6d53c3c": {
+      "source": "Science",
+      "title": "Polyamine dysregulation causes resistance to sodium channel\u2013targeting antiseizure medications",
+      "published": "2026-12-17T08:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "ccac9cb8e32c38c1": {
+      "source": "New Scientist",
+      "title": "Early migration out of Africa may have stalled as the climate got drier",
+      "published": "2026-12-17T19:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "2e819ebb5130af89": {
+      "source": "PhysOrg",
+      "title": "Shared set of genes influences boldness and social behavior in dogs and humans",
+      "published": "2026-12-17T19:00:11+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "f3973f05df08ce94": {
+      "source": "PhysOrg",
+      "title": "Algal lineage offers rare glimpse into the evolution of photosynthetic organelles",
+      "published": "2026-12-17T21:20:03+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "8a8282ed4dbce172": {
+      "source": "PhysOrg",
+      "title": "Social spiders defy expectations by mutating half as fast as their solitary cousins",
+      "published": "2026-12-17T21:30:01+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "f56a779ce0003195": {
+      "source": "PhysOrg",
+      "title": "A tiny worm deletes most of its own DNA\u2014and we still don't know why",
+      "published": "2026-12-17T21:50:01+00:00",
+      "first_seen": "2026-12-18T09:21:07.583128+10:00",
+      "category": "archaeology"
+    },
+    "e0006c65aabbea91": {
+      "source": "Kicker",
+      "title": "Auswirkungen der Schlammschlacht: VfB II muss gegen Saarbr\u00fccken ausweichen",
+      "published": "2026-12-17T18:52:19+00:00",
+      "first_seen": "2026-12-18T09:21:11.767334+10:00",
+      "category": "football"
+    },
+    "fc713a5a8ec12c7d": {
+      "source": "Kicker",
+      "title": "Union unter Thorup sieglos - und dennoch gibt es einen Gewinner",
+      "published": "2026-12-17T18:52:59+00:00",
+      "first_seen": "2026-12-18T09:21:11.767334+10:00",
+      "category": "football"
+    },
+    "d99f8478d93a382c": {
+      "source": "Kicker",
+      "title": "Bayern-Leihgabe Zaragoza: \"Muss noch ein bisschen zu mir selbst finden\"",
+      "published": "2026-12-17T18:58:54+00:00",
+      "first_seen": "2026-12-18T09:21:11.767334+10:00",
+      "category": "football"
+    },
+    "48bb9cc90c34fa26": {
+      "source": "Kicker",
+      "title": "Trainer Stephan fehlt Leipzig beim letzten Spiel 2026",
+      "published": "2026-12-17T19:11:14+00:00",
+      "first_seen": "2026-12-18T09:21:11.767334+10:00",
+      "category": "football"
+    },
+    "b8663ed25ef2258b": {
+      "source": "Kicker",
+      "title": "Versto\u00df gegen die Finanzauflagen: OM mit Punktabzug sanktioniert",
+      "published": "2026-12-17T19:42:59+00:00",
+      "first_seen": "2026-12-18T09:21:11.767334+10:00",
+      "category": "football"
+    },
+    "93d45099c580e566": {
+      "source": "Kicker",
+      "title": "\"Wieder den Drive gefunden\": Lieberknechts Lob f\u00fcr Joly",
+      "published": "2026-12-17T21:00:00+00:00",
+      "first_seen": "2026-12-18T09:21:11.767334+10:00",
+      "category": "football"
+    },
+    "ec99e6a55689c31c": {
+      "source": "Kicker",
+      "title": "OLG hebt Urteil in Causa Bayern gegen Viagogo auf",
+      "published": "2026-12-17T21:40:08+00:00",
+      "first_seen": "2026-12-18T09:21:11.767334+10:00",
+      "category": "football"
+    },
+    "d1c82245d66ff4ba": {
+      "source": "Kicker",
+      "title": "Perfekt: Netflix sichert sich WM-Rechte f\u00fcr die USA",
+      "published": "2026-12-17T22:38:47+00:00",
+      "first_seen": "2026-12-18T09:21:11.767334+10:00",
+      "category": "football"
+    },
+    "813d1bfbdb825b12": {
+      "source": "Kicker",
+      "title": "Ein \"Flexger\u00e4t\" und \"keine Angst\": Gladbach sch\u00f6pft Hoffnung vor Schalke",
+      "published": "2026-12-17T22:41:38+00:00",
+      "first_seen": "2026-12-18T09:21:11.767334+10:00",
+      "category": "football"
+    },
+    "98b0e624203cd2a0": {
+      "source": "Kicker",
+      "title": "Real souver\u00e4n: Vinicius Junior trifft und klatscht mit den Fans ab",
+      "published": "2026-12-17T22:44:49+00:00",
+      "first_seen": "2026-12-18T09:21:11.767334+10:00",
+      "category": "football"
     }
   }
 }

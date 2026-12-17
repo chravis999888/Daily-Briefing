@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-17T01:30:28.573955+00:00",
+  "last_gdelt_attempt": "2026-12-17T04:42:47.275211+00:00",
   "article_store": {
     "df0053d835a94854": {
       "source": "BBC News",
@@ -14622,6 +14622,512 @@
       "published": "2026-12-17T02:50:50+00:00",
       "first_seen": "2026-12-17T12:56:29.234998+10:00",
       "category": "breaking"
+    },
+    "e219bf41020ce9ae": {
+      "source": "BBC News",
+      "title": "Trump administration change allows guns inside US national parks facilities",
+      "published": "2026-12-17T02:20:44+00:00",
+      "first_seen": "2026-12-17T14:43:12.894256+10:00",
+      "category": "breaking"
+    },
+    "2b8ee92bd5b6e6cf": {
+      "source": "BBC News",
+      "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+      "published": "2026-12-17T03:09:13+00:00",
+      "first_seen": "2026-12-17T14:43:12.894256+10:00",
+      "category": "breaking"
+    },
+    "2071cddb4b40283b": {
+      "source": "Al Jazeera",
+      "title": "BBC to be funded by all UK households under reduced TV licence fee",
+      "published": "2026-12-17T03:20:44+00:00",
+      "first_seen": "2026-12-17T14:43:12.894256+10:00",
+      "category": "breaking"
+    },
+    "d06fb26d20e07e38": {
+      "source": "Al Jazeera",
+      "title": "India and EU sign trade deal covering 2 billion people",
+      "published": "2026-12-17T03:35:09+00:00",
+      "first_seen": "2026-12-17T14:43:12.894256+10:00",
+      "category": "breaking"
+    },
+    "6b4d0663cdcc21f1": {
+      "source": "Al Jazeera",
+      "title": "PSG beat Sundowns to retain Intercontinental Cup title",
+      "published": "2026-12-17T03:48:46+00:00",
+      "first_seen": "2026-12-17T14:43:12.894256+10:00",
+      "category": "breaking"
+    },
+    "e709cab5d571d598": {
+      "source": "Al Jazeera",
+      "title": "Arabs bear the brunt of anti-govt protests in Israel",
+      "published": "2026-12-17T04:17:18+00:00",
+      "first_seen": "2026-12-17T14:43:12.894256+10:00",
+      "category": "breaking"
+    },
+    "4ff6fd9eef1ec51e": {
+      "source": "ABC News",
+      "title": "Former fighter pilot on way to US as part of extradition",
+      "published": "2026-12-17T01:46:33+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "ef3f713889165ace": {
+      "source": "ABC News",
+      "title": "Life of Indigenous cricket pioneer and Barkly health advocate celebrated",
+      "published": "2026-12-17T01:50:26+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "bf4cf017e9ade90a": {
+      "source": "ABC News",
+      "title": "This exhibition brings the tender art of love letters to life",
+      "published": "2026-12-17T02:00:00+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "99228d0c4f92d812": {
+      "source": "ABC News",
+      "title": "Hundreds rally as men charged over alleged schoolies bashing face court",
+      "published": "2026-12-17T02:04:12+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "a0a413403986fc6b": {
+      "source": "ABC News",
+      "title": "Council's complaining hampered consideration for golf course management, premier says",
+      "published": "2026-12-17T02:05:09+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "e121cb534dbeb0c2": {
+      "source": "ABC News",
+      "title": "Council reveals 'high levels' of pool chlorine faded bathers, caused rashes",
+      "published": "2026-12-17T02:18:15+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "83e499eaf90066e2": {
+      "source": "ABC News",
+      "title": "Apartment owners in 'stand-off' with Canberra Strata liquidators over funds access",
+      "published": "2026-12-17T02:39:45+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "49d75c7d829d4235": {
+      "source": "SMH",
+      "title": "The Retreat Hotel",
+      "published": "2026-12-17T02:51:53+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "24bd98c372b3c0d9": {
+      "source": "The Age",
+      "title": "The Retreat Hotel",
+      "published": "2026-12-17T02:51:53+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "9f84f39ffde57ed1": {
+      "source": "SMH",
+      "title": "Every Australian hit with $1800 bill under \u2018broken\u2019 GST",
+      "published": "2026-12-17T02:59:24+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "57cb69c6335ac8c4": {
+      "source": "The Age",
+      "title": "Every Australian hit with $1800 bill under \u2018broken\u2019 GST",
+      "published": "2026-12-17T02:59:24+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "9f84f39ffde57ed1"
+    },
+    "9b7e70c5d253e0b9": {
+      "source": "SMH",
+      "title": "84m gold hit in SA hints at copper-gold giant for Broken Hill",
+      "published": "2026-12-17T03:04:15+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "b12b39b8699c9399": {
+      "source": "The Age",
+      "title": "84m gold hit in SA hints at copper-gold giant for Broken Hill",
+      "published": "2026-12-17T03:04:15+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "9b7e70c5d253e0b9"
+    },
+    "1490e13dfb5389dc": {
+      "source": "SMH",
+      "title": "Cook takes credit, swipes at east coast critics as WA retains GST deal",
+      "published": "2026-12-17T03:04:27+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "ec22bbaec4098596": {
+      "source": "The Age",
+      "title": "Cook takes credit, swipes at east coast critics as WA retains GST deal",
+      "published": "2026-12-17T03:04:27+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "1490e13dfb5389dc"
+    },
+    "2121ecfda0b15d86": {
+      "source": "ABC News",
+      "title": "US jet avoided icy weather but flew into turbulence before explosive crash",
+      "published": "2026-12-17T03:11:10+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "acc77117759d9727": {
+      "source": "SMH",
+      "title": "Angel of Malvern",
+      "published": "2026-12-17T03:11:18+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "cf6affa36077f412": {
+      "source": "The Age",
+      "title": "Angel of Malvern",
+      "published": "2026-12-17T03:11:18+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "286e8651acbe0a59": {
+      "source": "ABC News",
+      "title": "Prawn prices rise as trawlers face challenging year",
+      "published": "2026-12-17T03:11:58+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "55dd319e75971201": {
+      "source": "SMH",
+      "title": "Snowden sees more chances for Magic Millions campaign",
+      "published": "2026-12-17T03:25:22+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "0722e5257d30f6b9": {
+      "source": "The Age",
+      "title": "Snowden sees more chances for Magic Millions campaign",
+      "published": "2026-12-17T03:25:22+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "55dd319e75971201"
+    },
+    "475a977eb6a65af6": {
+      "source": "SMH",
+      "title": "This man built Hawthorn\u2019s gun list. He\u2019s on his way to Carlton",
+      "published": "2026-12-17T03:27:33+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "3efc81b1f5a57306": {
+      "source": "The Age",
+      "title": "This man built Hawthorn\u2019s gun list. He\u2019s on his way to Carlton",
+      "published": "2026-12-17T03:27:33+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "475a977eb6a65af6"
+    },
+    "80ec19c4b0562f31": {
+      "source": "SMH",
+      "title": "Auric unveils $441M earnings blueprint for WA gold hub",
+      "published": "2026-12-17T03:31:31+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "33f47e6dfede4af7": {
+      "source": "The Age",
+      "title": "Auric unveils $441M earnings blueprint for WA gold hub",
+      "published": "2026-12-17T03:31:31+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "80ec19c4b0562f31"
+    },
+    "6a225129b314ef10": {
+      "source": "ABC News",
+      "title": "Kava to be legalised in remote NT region for 12-month trial",
+      "published": "2026-12-17T03:51:03+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "0ea239079960a5c4": {
+      "source": "SMH",
+      "title": "Larvotto tees up NSW resource boost with high-grade tungsten hits",
+      "published": "2026-12-17T03:51:49+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "9569dbe3dcdaa0af": {
+      "source": "The Age",
+      "title": "Larvotto tees up NSW resource boost with high-grade tungsten hits",
+      "published": "2026-12-17T03:51:49+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "0ea239079960a5c4"
+    },
+    "99e86dd6f8879a64": {
+      "source": "SMH",
+      "title": "Rally outside courthouse as another charged over schoolies attack",
+      "published": "2026-12-17T03:52:12+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "44bc10b6ba09e5d9": {
+      "source": "The Age",
+      "title": "Rally outside courthouse as another charged over schoolies attack",
+      "published": "2026-12-17T03:52:12+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "99e86dd6f8879a64"
+    },
+    "5e209b14db4594d8": {
+      "source": "ABC News",
+      "title": "Breaking: David Jones's receivers to close more Australian stores",
+      "published": "2026-12-17T03:52:52+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "4b1bcd71cb2d9ea2": {
+      "source": "SMH",
+      "title": "Delivery vehicle nearly struck by landing Jetstar plane",
+      "published": "2026-12-17T03:55:27+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "d20230149dfd8382": {
+      "source": "The Age",
+      "title": "Delivery vehicle nearly struck by landing Jetstar plane",
+      "published": "2026-12-17T03:55:27+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "4b1bcd71cb2d9ea2"
+    },
+    "28808816c5038794": {
+      "source": "ABC News",
+      "title": "The shockingly cheap scam machine fuelled by Australian data",
+      "published": "2026-12-17T03:56:43+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "e2e9312b356c4017": {
+      "source": "ABC News",
+      "title": "Teen jailed for murder of intellectually disabled man at train station",
+      "published": "2026-12-17T03:58:29+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "683f6e174393eabc": {
+      "source": "ABC News",
+      "title": "Craft rum makers out to shed rowdy reputation and target whisky market",
+      "published": "2026-12-17T04:00:00+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "98edfa415df6da55": {
+      "source": "SMH",
+      "title": "Orbit wraps up partner-funded NSW copper-gold porphyry hunt",
+      "published": "2026-12-17T04:00:09+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "409555044655580d": {
+      "source": "The Age",
+      "title": "Orbit wraps up partner-funded NSW copper-gold porphyry hunt",
+      "published": "2026-12-17T04:00:09+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "98edfa415df6da55"
+    },
+    "2eb518ab234490d1": {
+      "source": "ABC News",
+      "title": "Consumers see red as power networks get green light for 'EV charger tax'",
+      "published": "2026-12-17T04:12:14+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "f2b219e6764384c2": {
+      "source": "ABC News",
+      "title": "Man completes Hobart-Sydney voyage in boat made from sea debris",
+      "published": "2026-12-17T04:14:14+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "9781cd8806f7788e": {
+      "source": "SMH",
+      "title": "Perth father cut wife out of will days before Bali murder-suicide, court documents allege",
+      "published": "2026-12-17T04:17:45+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "02a9418383f0c3da": {
+      "source": "The Age",
+      "title": "Perth father cut wife out of will days before Bali murder-suicide, court documents allege",
+      "published": "2026-12-17T04:17:45+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "9781cd8806f7788e"
+    },
+    "f4a5d9ca0f74f0d2": {
+      "source": "ABC News",
+      "title": "Breaking: Boy, 17, arrested in counter-terrorism operation in Tasmania",
+      "published": "2026-12-17T04:20:37+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "f5208fbb4f037d0e": {
+      "source": "SMH",
+      "title": "Artemis, Red Metal hit 125m alteration zone in WA copper-gold hunt",
+      "published": "2026-12-17T04:20:45+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "e539356cfb340e23": {
+      "source": "The Age",
+      "title": "Artemis, Red Metal hit 125m alteration zone in WA copper-gold hunt",
+      "published": "2026-12-17T04:20:45+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "f5208fbb4f037d0e"
+    },
+    "4c5e9cca601aae8a": {
+      "source": "ABC News",
+      "title": "Growing list of Australian retailers affected by Yotpo cyber attack",
+      "published": "2026-12-17T04:25:54+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "9c89f9f4855eb6b2": {
+      "source": "SMH",
+      "title": "\u2018Water off a duck\u2019s back\u2019: First woman to coach Collingwood embraces challenge",
+      "published": "2026-12-17T04:30:07+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "665c5ce184fde317": {
+      "source": "The Age",
+      "title": "\u2018Water off a duck\u2019s back\u2019: First woman to coach Collingwood embraces challenge",
+      "published": "2026-12-17T04:30:07+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "9c89f9f4855eb6b2"
+    },
+    "ca41258b33b8f928": {
+      "source": "ABC News",
+      "title": "Fault prompts CFA, Ambulance Victoria to disable phone alert system",
+      "published": "2026-12-17T04:31:28+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "193f9585e6c0107b": {
+      "source": "SMH",
+      "title": "Christmas crack",
+      "published": "2026-12-17T04:34:50+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "ff72bd329215ca60": {
+      "source": "The Age",
+      "title": "Christmas crack",
+      "published": "2026-12-17T04:34:50+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "02bd9b797030375e": {
+      "source": "SMH",
+      "title": "Former Home and Away star faces court charged with rape and torture",
+      "published": "2026-12-17T04:36:36+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "de98de48735ae25d": {
+      "source": "The Age",
+      "title": "Former Home and Away star faces court charged with rape and torture",
+      "published": "2026-12-17T04:36:36+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "02bd9b797030375e"
+    },
+    "c35187634d9d5f91": {
+      "source": "ABC News",
+      "title": "SA students renovate housing trust property to learn trade skills",
+      "published": "2026-12-17T04:39:28+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "09f9a176e6fd87d1": {
+      "source": "SMH",
+      "title": "IOC\u2019s courting of TikTok generation risks turning Olympics into a school sports carnival",
+      "published": "2026-12-17T04:40:00+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "bded0192b5d0572d": {
+      "source": "The Age",
+      "title": "IOC\u2019s courting of TikTok generation risks turning Olympics into a school sports carnival",
+      "published": "2026-12-17T04:40:00+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "09f9a176e6fd87d1"
+    },
+    "94dbc55f74f65b98": {
+      "source": "SMH",
+      "title": "Woolworths will face a Senate enquiry over its catastrophic hack. Here\u2019s how it will work",
+      "published": "2026-12-17T04:42:24+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia"
+    },
+    "e77275270a277d0a": {
+      "source": "The Age",
+      "title": "Woolworths will face a Senate enquiry over its catastrophic hack. Here\u2019s how it will work",
+      "published": "2026-12-17T04:42:24+00:00",
+      "first_seen": "2026-12-17T14:43:13.638734+10:00",
+      "category": "australia",
+      "duplicate_of": "94dbc55f74f65b98"
+    },
+    "16c9b4489d1e7bb7": {
+      "source": "Nature",
+      "title": "Gene-editing animal study retracted following death of child",
+      "published": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-17T14:43:16.110676+10:00",
+      "category": "archaeology"
+    },
+    "5b2f14f70f47587e": {
+      "source": "PhysOrg",
+      "title": "The link between protein synthesis errors and hereditary diseases is stronger than previously thought",
+      "published": "2026-12-17T04:00:01+00:00",
+      "first_seen": "2026-12-17T14:43:16.110676+10:00",
+      "category": "archaeology"
+    },
+    "962b542d07b48ef1": {
+      "source": "Kicker",
+      "title": "\"K\u00f6nnen es genie\u00dfen, mit ihr zu spielen\": Zadrazil schw\u00e4rmt von B\u00fchl",
+      "published": "2026-12-16T23:02:13+00:00",
+      "first_seen": "2026-12-17T14:43:22.432715+10:00",
+      "category": "football"
+    },
+    "fd02d685542fe990": {
+      "source": "Kicker",
+      "title": "B\u00fchl \u00fcber Barca-Ger\u00fcchte: \"Halte mich bis zur Winterpause zur\u00fcck\"",
+      "published": "2026-12-16T23:17:48+00:00",
+      "first_seen": "2026-12-17T14:43:22.432715+10:00",
+      "category": "football"
+    },
+    "f0bc818a781becde": {
+      "source": "Kicker",
+      "title": "Dallmann mahnt: \"Stolz sein, aber nicht viel darauf einbilden\"",
+      "published": "2026-12-16T23:22:38+00:00",
+      "first_seen": "2026-12-17T14:43:22.432715+10:00",
+      "category": "football"
+    },
+    "ad777d026656faba": {
+      "source": "Kicker",
+      "title": "Pr\u00fcgelei in der Nachspielzeit: McTominay und Viery kassieren Rot bei Pokalfight",
+      "published": "2026-12-16T23:23:27+00:00",
+      "first_seen": "2026-12-17T14:43:22.432715+10:00",
+      "category": "football"
     }
   }
 }

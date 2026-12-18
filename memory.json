@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-18T19:22:47.281172+00:00",
+  "last_gdelt_attempt": "2026-12-18T21:36:36.389038+00:00",
   "article_store": {
     "98ab484abdb01142": {
       "source": "BBC News",
@@ -16666,6 +16666,642 @@
       "published": "2026-12-18T20:08:53+00:00",
       "first_seen": "2026-12-19T06:42:57.469418+10:00",
       "category": "breaking"
+    },
+    "5ce4338dea053b7a": {
+      "source": "Al Jazeera",
+      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+      "published": "2026-12-18T20:47:38+00:00",
+      "first_seen": "2026-12-19T07:37:01.584012+10:00",
+      "category": "breaking"
+    },
+    "1992cf5828904d37": {
+      "source": "Al Jazeera",
+      "title": "Drones, arms exports: What\u2019s in Japan\u2019s new national security strategy?",
+      "published": "2026-12-18T20:47:45+00:00",
+      "first_seen": "2026-12-19T07:37:01.584012+10:00",
+      "category": "breaking"
+    },
+    "383511202b8d4ed0": {
+      "source": "Al Jazeera",
+      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "published": "2026-12-18T20:53:31+00:00",
+      "first_seen": "2026-12-19T07:37:01.584012+10:00",
+      "category": "breaking"
+    },
+    "cba639d8d85c8110": {
+      "source": "SMH",
+      "title": "The seven big trends transforming cruising",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "c4f73cdd810568e3": {
+      "source": "SMH",
+      "title": "Elephant camp\u2019s new luxury tent offers up-close window on rescued animals",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "52227c2f299bec58": {
+      "source": "SMH",
+      "title": "Male police always came to the door when my father got violent. Then one night a woman came",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "475d0a0cfcfc3247": {
+      "source": "SMH",
+      "title": "A $1.25m Newtown driveway and a Tamarama house with $9m discount: Sydney\u2019s wildest auctions of 2026",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "4376bff652288035": {
+      "source": "SMH",
+      "title": "Bitcoin might really be dead this time",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "69270ba5fd481a32": {
+      "source": "SMH",
+      "title": "The Good Food guide to a road trip in Torquay, from fish \u2018n\u2019 chips to Greek by the beach",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "6a8a170cc1aad38a": {
+      "source": "SMH",
+      "title": "Billionaire Chemist Warehouse co-founder pays $25m for Sydney pad",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "787cb9a0b36477c6": {
+      "source": "SMH",
+      "title": "A 15-minute delay was enough for us to miss our connection",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "6fffa968e892331f": {
+      "source": "SMH",
+      "title": "Next year will be sport-a-geddon. Here are the Aussie stars you\u2019ll be talking about",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "68b5779633c7d3c0": {
+      "source": "The Age",
+      "title": "The seven big trends transforming cruising",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "cba639d8d85c8110"
+    },
+    "bf8387b7a45bd2cf": {
+      "source": "The Age",
+      "title": "Elephant camp\u2019s new luxury tent offers up-close window on rescued animals",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "c4f73cdd810568e3"
+    },
+    "3421550f463896fd": {
+      "source": "The Age",
+      "title": "Male police always came to the door when my father got violent. Then one night a woman came",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "52227c2f299bec58"
+    },
+    "42a22054648aa777": {
+      "source": "The Age",
+      "title": "A $1.25m Newtown driveway and a Tamarama house with $9m discount: Sydney\u2019s wildest auctions of 2026",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "475d0a0cfcfc3247"
+    },
+    "26b644857ec58e46": {
+      "source": "The Age",
+      "title": "Bitcoin might really be dead this time",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "4376bff652288035"
+    },
+    "545dbdb60a940476": {
+      "source": "The Age",
+      "title": "The Good Food guide to a road trip in Torquay, from fish \u2018n\u2019 chips to Greek by the beach",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "69270ba5fd481a32"
+    },
+    "492f3ccb4a605f65": {
+      "source": "The Age",
+      "title": "Billionaire Chemist Warehouse co-founder pays $25m for Sydney pad",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "6a8a170cc1aad38a"
+    },
+    "d33d9fb109561ead": {
+      "source": "The Age",
+      "title": "A 15-minute delay was enough for us to miss our connection",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "787cb9a0b36477c6"
+    },
+    "ef50ec2f9541d784": {
+      "source": "The Age",
+      "title": "Next year will be sport-a-geddon. Here are the Aussie stars you\u2019ll be talking about",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "6fffa968e892331f"
+    },
+    "51397157453916e9": {
+      "source": "ABC News",
+      "title": "ABC 50/50 quiz: Live Aid, Psycho, Medusa and dogs playing poker",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "7ad4246de635ba70": {
+      "source": "ABC News",
+      "title": "Moon landing technician too busy to notice 'one small step for man'",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "449f94f841e50817": {
+      "source": "SMH",
+      "title": "My brother selflessly bought me a choc-top at the movies. The price he paid left me sobbing",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "4a01f98c02d69c39": {
+      "source": "SMH",
+      "title": "Why should children get all the fun? Here are my adult letters to Santa",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "39700775a1afac9e": {
+      "source": "SMH",
+      "title": "\u2018We\u2019d be crazy not to\u2019: Rugby Australia urged to snap up outgoing Storm supremo",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "05b4992cd239edf1": {
+      "source": "SMH",
+      "title": "\u2018Boring, average, mediocre\u2019: Empty seats and fuming fans have Victory looking for answers",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "7482e472fcf3d17d": {
+      "source": "SMH",
+      "title": "Ebola inches towards a megacity and a nightmare looms",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "3b0fcbb590d0c272": {
+      "source": "The Age",
+      "title": "My brother selflessly bought me a choc-top at the movies. The price he paid left me sobbing",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "449f94f841e50817"
+    },
+    "fcef4e37b609907c": {
+      "source": "The Age",
+      "title": "Why should children get all the fun? Here are my adult letters to Santa",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "4a01f98c02d69c39"
+    },
+    "c97c1cbe98c79fe6": {
+      "source": "The Age",
+      "title": "\u2018We\u2019d be crazy not to\u2019: Rugby Australia urged to snap up outgoing Storm supremo",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "39700775a1afac9e"
+    },
+    "6346701b44433501": {
+      "source": "The Age",
+      "title": "\u2018Boring, average, mediocre\u2019: Empty seats and fuming fans have Victory looking for answers",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "05b4992cd239edf1"
+    },
+    "e6316fbc62d942d0": {
+      "source": "The Age",
+      "title": "Ebola inches towards a megacity and a nightmare looms",
+      "published": "2026-12-18T18:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "7482e472fcf3d17d"
+    },
+    "7c89cc00c2bb5c36": {
+      "source": "SMH",
+      "title": "\u2018We knocked off Xavier\u2019: The budget-friendly Catholic boys school outperforming elite rivals",
+      "published": "2026-12-18T18:55:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "2c8457b38b4e8742": {
+      "source": "The Age",
+      "title": "\u2018We knocked off Xavier\u2019: The budget-friendly Catholic boys school outperforming elite rivals",
+      "published": "2026-12-18T18:55:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "7c89cc00c2bb5c36"
+    },
+    "0bf4848d84b09566": {
+      "source": "ABC News",
+      "title": "Justin Timberlake reveals he was sexually abused as a toddler",
+      "published": "2026-12-18T18:58:32+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "ee0a3ce14b5f592f": {
+      "source": "SMH",
+      "title": "Queensland Rail investigates worker\u2019s links to neo-Nazi network",
+      "published": "2026-12-18T19:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "1c921c162f6a9b5c": {
+      "source": "The Age",
+      "title": "Queensland Rail investigates worker\u2019s links to neo-Nazi network",
+      "published": "2026-12-18T19:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "ee0a3ce14b5f592f"
+    },
+    "2012772a28b5cd79": {
+      "source": "ABC News",
+      "title": "The women who travel vast distances for pregnancy care, leaving kids behind",
+      "published": "2026-12-18T19:07:28+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "2e418e44ebe66e7a": {
+      "source": "ABC News",
+      "title": "Judge deliberates Alan Jones ruling as 82-day trial concludes",
+      "published": "2026-12-18T19:07:58+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "451df722a45d0f83": {
+      "source": "ABC News",
+      "title": "Family shocked after regional Victorian hospital sent baby home with skull fracture",
+      "published": "2026-12-18T19:08:15+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "7349ae9d19d62202": {
+      "source": "ABC News",
+      "title": "After decades of disbelief, ME/CFS has new numbers to back its case",
+      "published": "2026-12-18T19:09:48+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "e643d4d39984d95e": {
+      "source": "ABC News",
+      "title": "What happens now the Philippines vice-president has been impeached?",
+      "published": "2026-12-18T19:13:57+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "075264f8110069d0": {
+      "source": "ABC News",
+      "title": "The questions Australian football's leaders don't want to answer",
+      "published": "2026-12-18T19:26:44+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "6a28a0396bbbf6a9": {
+      "source": "ABC News",
+      "title": "Wine drinkers rethink their festive pour as low-alcohol options gain popularity",
+      "published": "2026-12-18T19:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "35fe2ee8e93754f1": {
+      "source": "ABC News",
+      "title": "Rain cools off Queensland this weekend, uncertainty around tropical low",
+      "published": "2026-12-18T20:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "8ad27d1924b6b6cd": {
+      "source": "ABC News",
+      "title": "Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI",
+      "published": "2026-12-18T20:14:22+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "cfbdce192a54d141": {
+      "source": "SMH",
+      "title": "Cyber attack saga continues as more brands breached",
+      "published": "2026-12-18T20:29:26+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "87a35b13f5f1fc1b": {
+      "source": "The Age",
+      "title": "Cyber attack saga continues as more brands breached",
+      "published": "2026-12-18T20:29:26+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "cfbdce192a54d141"
+    },
+    "8e6b72c6907c3f26": {
+      "source": "ABC News",
+      "title": "Murdered NSW woman's loved ones question slow police response",
+      "published": "2026-12-18T20:30:00+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "d7ff63ff950ab21b": {
+      "source": "SMH",
+      "title": "New shark warning issued across Queensland",
+      "published": "2026-12-18T20:33:39+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "a55564b3396c900e": {
+      "source": "The Age",
+      "title": "New shark warning issued across Queensland",
+      "published": "2026-12-18T20:33:39+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "d7ff63ff950ab21b"
+    },
+    "9294b1f83c121220": {
+      "source": "SMH",
+      "title": "Man accused of gunning down US healthcare CEO faces sentence",
+      "published": "2026-12-18T20:39:05+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "03b82e8bbe53b0ce": {
+      "source": "The Age",
+      "title": "Man accused of gunning down US healthcare CEO faces sentence",
+      "published": "2026-12-18T20:39:05+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "9294b1f83c121220"
+    },
+    "d16148b872d5ddd7": {
+      "source": "ABC News",
+      "title": "Rubbish strike to hit bin collections across Victoria ahead of Christmas",
+      "published": "2026-12-18T20:59:42+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "34751eeb01e09d03": {
+      "source": "ABC News",
+      "title": "Canberrans are being generous ahead of holidays despite rising costs",
+      "published": "2026-12-18T21:06:31+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "92774a33931671c9": {
+      "source": "ABC News",
+      "title": "LNP's 'code' to One Nation voters dressed up as community consultation",
+      "published": "2026-12-18T21:06:55+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "ea2a98b2d77f1985": {
+      "source": "ABC News",
+      "title": "Gun control row rumbles on despite royal commission vindicating PM's stance",
+      "published": "2026-12-18T21:09:19+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "a92e733cb0f71e51": {
+      "source": "ABC News",
+      "title": "The cost of the Hobart stadium: The knowns and unknowns",
+      "published": "2026-12-18T21:09:45+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "3bf0aba0451c46d3": {
+      "source": "ABC News",
+      "title": "Qld health minister accused of being 'tricky' on voluntary assisted dying review",
+      "published": "2026-12-18T21:09:53+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "321482f047eaf860": {
+      "source": "ABC News",
+      "title": "Former billionaire Nathan Tinkler's coal comeback rejected",
+      "published": "2026-12-18T21:15:31+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "5b18789a9a2823ed": {
+      "source": "SMH",
+      "title": "Luigi Mangione jailed for more than 35 years for killing health insurance CEO",
+      "published": "2026-12-18T21:34:02+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia"
+    },
+    "d05aac05f9003858": {
+      "source": "The Age",
+      "title": "Luigi Mangione jailed for more than 35 years for killing health insurance CEO",
+      "published": "2026-12-18T21:34:02+00:00",
+      "first_seen": "2026-12-19T07:37:02.266929+10:00",
+      "category": "australia",
+      "duplicate_of": "5b18789a9a2823ed"
+    },
+    "04fc3e337aec4b4c": {
+      "source": "ScienceDaily",
+      "title": "400,000-year-old teeth reveal a stunning twist in human evolution",
+      "published": "2026-11-05T13:05:12+00:00",
+      "first_seen": "2026-12-19T07:37:04.243599+10:00",
+      "category": "archaeology"
+    },
+    "1ba94cb3817a8f5d": {
+      "source": "New Scientist",
+      "title": "Oldest evidence of humans relocating animals found on remote island",
+      "published": "2026-12-03T19:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:04.243599+10:00",
+      "category": "archaeology"
+    },
+    "ead0aba9bf99968f": {
+      "source": "ScienceDaily",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "published": "2026-12-03T19:37:21+00:00",
+      "first_seen": "2026-12-19T07:37:04.243599+10:00",
+      "category": "archaeology"
+    },
+    "67b4dc3f6f38b5b6": {
+      "source": "Nature",
+      "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "published": "2026-12-18T00:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:04.243599+10:00",
+      "category": "archaeology"
+    },
+    "67ecaa3f9a0a599d": {
+      "source": "Nature",
+      "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "published": "2026-12-18T00:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:04.243599+10:00",
+      "category": "archaeology"
+    },
+    "951564d92a6a3d1f": {
+      "source": "Nature",
+      "title": "The setbacks that catapulted these 14 scientists to career success",
+      "published": "2026-12-18T00:00:00+00:00",
+      "first_seen": "2026-12-19T07:37:04.243599+10:00",
+      "category": "archaeology"
+    },
+    "e5cb2013cf831da1": {
+      "source": "Kicker",
+      "title": "Eiskalter Konter: Dele-Bashiru bringt Lazio in F\u00fchrung",
+      "published": "2026-12-18T18:06:14+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "ec5b5a7e49a1e7ef": {
+      "source": "Kicker",
+      "title": "Leihe mit Luft nach oben: Alfa-Ruprecht klickt bei Hertha noch nicht",
+      "published": "2026-12-18T18:14:21+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "e9b220246501cc2c": {
+      "source": "Kicker",
+      "title": "Frosinone - Lazio: Tor zum 0:2 durch Isaksen in der 44. Minute",
+      "published": "2026-12-18T18:20:28+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "05a33c0e5340f69a": {
+      "source": "Kicker",
+      "title": "Frosinone - Lazio: Tor zum 0:3 durch Rovella in der 46. Minute",
+      "published": "2026-12-18T18:40:36+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "d3a7af957379632e": {
+      "source": "Kicker",
+      "title": "Frosinone - Lazio: Tor zum 0:4 durch Rovella in der 55. Minute",
+      "published": "2026-12-18T18:50:12+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "9e23ae93c7e12497": {
+      "source": "Kicker",
+      "title": "Frosinone - Lazio: Tor zum 0:5 durch Zaccagni in der 63. Minute",
+      "published": "2026-12-18T18:56:46+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "44d70e043620e744": {
+      "source": "Kicker",
+      "title": "Frosinone zerf\u00e4llt: Frattesi trifft kurios zum 6:0",
+      "published": "2026-12-18T18:58:08+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "4f8554bd6edd85f3": {
+      "source": "Kicker",
+      "title": "Frosinone - Lazio: Tor zum 1:6 durch Raimondo in der 82. Minute",
+      "published": "2026-12-18T19:17:05+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "15976b9c593b293a": {
+      "source": "Kicker",
+      "title": "Frosinone - Lazio: Tor zum 2:6 durch Schmid in der 86. Minute",
+      "published": "2026-12-18T19:21:02+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "c1ba7dfd7428281c": {
+      "source": "Kicker",
+      "title": "Lecce - Inter: Tor zum 0:1 durch Esposito in der 15. Minute",
+      "published": "2026-12-18T20:05:56+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "22e4281bbf2d2862": {
+      "source": "Kicker",
+      "title": "Pochettino: \"United ist attraktiver als 90 Prozent aller Klubs\"",
+      "published": "2026-12-18T20:07:09+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "43537c0662884797": {
+      "source": "Kicker",
+      "title": "Nach herrlicher Vorlage: Barella erh\u00f6ht per Heber",
+      "published": "2026-12-18T20:08:21+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "56a75ff1f1654589": {
+      "source": "Kicker",
+      "title": "Schmid mit sch\u00f6nem Ehrentreffer: Lazio fertigt Frosinone mit sechs Toren ab",
+      "published": "2026-12-18T20:24:35+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "6fab16951600e8d0": {
+      "source": "Kicker",
+      "title": "Lecce - Inter: Tor zum 0:3 durch Barella in der 43. Minute",
+      "published": "2026-12-18T20:34:40+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "507e5ee87b89aea0": {
+      "source": "Kicker",
+      "title": "Wollitz zur Causa Cigerci: \"Willkommen im richtigen Profifu\u00dfball\"",
+      "published": "2026-12-18T20:41:29+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "d4a348beab0e1492": {
+      "source": "Kicker",
+      "title": "Lecce - Inter: Tor zum 1:3 durch Geubbels in der 55. Minute",
+      "published": "2026-12-18T21:05:39+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "53958d4b95cdb8eb": {
+      "source": "Kicker",
+      "title": "Kiel hadert mit \"doofem\" Elfmeter: \"Er denkt, ich nehme ihn, und ich denke, er nimmt ihn\"",
+      "published": "2026-12-18T21:10:34+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "04ee172350f5a0ce": {
+      "source": "Kicker",
+      "title": "Lecce kann nur zuschauen: Thuram veredelt Hacken-Vorlage",
+      "published": "2026-12-18T21:13:34+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
+    },
+    "a277c50fd2145dc9": {
+      "source": "Kicker",
+      "title": "2:0 gegen Bremen: FC Bayern beendet Mini-Krise",
+      "published": "2026-12-18T21:23:07+00:00",
+      "first_seen": "2026-12-19T07:37:08.864337+10:00",
+      "category": "football"
     }
   }
 }

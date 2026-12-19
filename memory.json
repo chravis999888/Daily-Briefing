@@ -2089,135 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-19T13:51:33.098481+00:00",
+  "last_gdelt_attempt": "2026-12-19T18:06:40.501228+00:00",
   "article_store": {
-    "20f716e1a80e6abc": {
-      "source": "Al Jazeera",
-      "title": "Exiled Catalan separatist leader returns to Spain",
-      "published": "2026-12-12T12:09:36+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "7427e96774e8a13b": {
-      "source": "Al Jazeera",
-      "title": "The daily struggle of Sudanese families to access safe drinking water",
-      "published": "2026-12-12T12:13:12+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "e3e6e473770d87df": {
-      "source": "Al Jazeera",
-      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
-      "published": "2026-12-12T12:14:09+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "ed59f75888863a3c": {
-      "source": "BBC News",
-      "title": "Man arrested over Streatham attempted kidnapping",
-      "published": "2026-12-12T12:29:00+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "a11c01121be22762": {
-      "source": "BBC News",
-      "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
-      "published": "2026-12-12T12:37:23+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "9013dc7372801aa1": {
-      "source": "Al Jazeera",
-      "title": "Belgian government collapses as king accepts prime minister\u2019s resignation",
-      "published": "2026-12-12T12:57:33+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "f101628f61eee6b5": {
-      "source": "Al Jazeera",
-      "title": "Tunisians rally in four regions for jobs, freedom and dialogue",
-      "published": "2026-12-12T13:03:08+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "208fcf7985760930": {
-      "source": "Al Jazeera",
-      "title": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
-      "published": "2026-12-12T13:23:02+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "848dc1d3a0ecf11e": {
-      "source": "Al Jazeera",
-      "title": "Palestinian triathlete Abdelrahman Tantish sets sights on 2028 Olympics",
-      "published": "2026-12-12T13:25:42+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "cfe992ccd923fc74": {
-      "source": "Al Jazeera",
-      "title": "\u2018Sense of betrayal\u2019 for some Sikhs as Canada seeks to improve India ties",
-      "published": "2026-12-12T13:42:38+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "c3c853a76f25c794": {
-      "source": "Al Jazeera",
-      "title": "UK downplays China\u2019s suggestions of new military ties: What that means",
-      "published": "2026-12-12T13:51:50+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "b25cd3d8340068b0": {
-      "source": "BBC News",
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "published": "2026-12-12T13:56:31+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "395608f4115ac69b": {
-      "source": "BBC News",
-      "title": "Parents want answers over death of baby sent home from hospital twice",
-      "published": "2026-12-12T14:05:00+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "276faa2702e6db86": {
-      "source": "BBC News",
-      "title": "Rare baby rhino makes first public appearance",
-      "published": "2026-12-12T14:07:29+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "a74fe6cdc3bfd285": {
-      "source": "Al Jazeera",
-      "title": "Palestinian triathlete chases Olympic dream in brother\u2019s memory",
-      "published": "2026-12-12T14:14:53+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "a99517f0c92c11d4": {
-      "source": "Al Jazeera",
-      "title": "Manchester City vs Chelsea LIVE: Premier League",
-      "published": "2026-12-12T14:15:40+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking",
-      "duplicate_of": "f39353271cbb02ea"
-    },
-    "5288aa27daa635a2": {
-      "source": "Al Jazeera",
-      "title": "BBC funding row: Can traditional TV survive the streaming era?",
-      "published": "2026-12-12T14:28:26+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
-    "e91dfe0c1b2b4a9b": {
-      "source": "Al Jazeera",
-      "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
-      "published": "2026-12-12T14:39:43+00:00",
-      "first_seen": "2026-12-13T00:59:00.815567+10:00",
-      "category": "breaking"
-    },
     "1109b643dc7f988c": {
       "source": "BBC News",
       "title": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
@@ -17700,6 +17573,574 @@
       "published": "2026-12-19T14:32:38+00:00",
       "first_seen": "2026-12-20T00:49:19.310539+10:00",
       "category": "breaking"
+    },
+    "07075e6dec65ee96": {
+      "source": "BBC News",
+      "title": "Missing cat found at hotel 40 miles from home",
+      "published": "2026-12-17T13:32:23+00:00",
+      "first_seen": "2026-12-20T04:07:09.472604+10:00",
+      "category": "breaking"
+    },
+    "519de10d59d84073": {
+      "source": "BBC News",
+      "title": "West End star 'unnerved' after hotel staff entered room",
+      "published": "2026-12-19T13:45:40+00:00",
+      "first_seen": "2026-12-20T04:07:09.472604+10:00",
+      "category": "breaking"
+    },
+    "2478fc1811f39224": {
+      "source": "Al Jazeera",
+      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "published": "2026-12-19T15:11:18+00:00",
+      "first_seen": "2026-12-20T04:07:09.472604+10:00",
+      "category": "breaking"
+    },
+    "3bead2c0fcbce038": {
+      "source": "Al Jazeera",
+      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+      "published": "2026-12-19T15:11:58+00:00",
+      "first_seen": "2026-12-20T04:07:09.472604+10:00",
+      "category": "breaking"
+    },
+    "265f613ac6fc764d": {
+      "source": "Al Jazeera",
+      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "published": "2026-12-19T15:45:05+00:00",
+      "first_seen": "2026-12-20T04:07:09.472604+10:00",
+      "category": "breaking"
+    },
+    "724ad37a6309fa97": {
+      "source": "BBC News",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "published": "2026-12-19T15:59:59+00:00",
+      "first_seen": "2026-12-20T04:07:09.472604+10:00",
+      "category": "breaking"
+    },
+    "b8cb26016c3b638c": {
+      "source": "Al Jazeera",
+      "title": "\u2018Palestinian prisoners\u2019 protest Israel\u2019s death penalty law outside embassy",
+      "published": "2026-12-19T16:46:55+00:00",
+      "first_seen": "2026-12-20T04:07:09.472604+10:00",
+      "category": "breaking"
+    },
+    "7035cb76fb8b7d48": {
+      "source": "Al Jazeera",
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "published": "2026-12-19T17:19:35+00:00",
+      "first_seen": "2026-12-20T04:07:09.472604+10:00",
+      "category": "breaking"
+    },
+    "dc9853b36b51ed17": {
+      "source": "Al Jazeera",
+      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "published": "2026-12-19T17:20:20+00:00",
+      "first_seen": "2026-12-20T04:07:09.472604+10:00",
+      "category": "breaking"
+    },
+    "ed660e6db98a6853": {
+      "source": "Al Jazeera",
+      "title": "Gas station explosion injures several and destroys cars in Nigeria",
+      "published": "2026-12-19T17:22:24+00:00",
+      "first_seen": "2026-12-20T04:07:09.472604+10:00",
+      "category": "breaking"
+    },
+    "1c507ec771c238d0": {
+      "source": "BBC News",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "published": "2026-12-19T17:22:40+00:00",
+      "first_seen": "2026-12-20T04:07:09.472604+10:00",
+      "category": "breaking"
+    },
+    "7d13b834b7914b47": {
+      "source": "ABC News",
+      "title": "Ukrainian authorities charge man over car bombing that killed four people",
+      "published": "2026-12-19T15:31:49+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "33f3a7070f4b0275": {
+      "source": "ABC News",
+      "title": "Lab-grown duck could appear on menus but consumer appetite is uncertain",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "b36c1ed931df55de": {
+      "source": "ABC News",
+      "title": "The developer built apartments, but the people have made a village",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "0659db76def1091c": {
+      "source": "ABC News",
+      "title": "How to prepare for a crisis when cyber attacks clear supermarket shelves",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "23f7dad7b5536e38": {
+      "source": "ABC News",
+      "title": "Australia spent over $500m on Naoero detention programs in 12 months",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "a3abe472c101b22e": {
+      "source": "SMH",
+      "title": "How to ensure your next cruise shore excursion isn\u2019t a flop",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "170b62473f4e251e": {
+      "source": "SMH",
+      "title": "How the year of AI-pocalypse ate your Christmas lunch",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "b08936aa6c58e574": {
+      "source": "SMH",
+      "title": "Inside \u2018world\u2019s largest beauty salon for birds\u2019 as Australia\u2019s oldest museum prepares for 200th birthday",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "9f3ff09e1fc781f1": {
+      "source": "SMH",
+      "title": "How Australians holidayed before seatbelts, air-con and budget flights",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "3c44e750e657e117": {
+      "source": "SMH",
+      "title": "Recycling giant gets $10m grant despite audit mystery",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "739bc1a41c392acd": {
+      "source": "SMH",
+      "title": "The verdict on an abandoned Chinatown cinema turned pay-to-stay (\u2019til 2am) cafe",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "27457c6efcd06677": {
+      "source": "SMH",
+      "title": "Former Commonwealth Bank exec pays $30.75m for Bellevue Hill mansion",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "316c246537e2e069": {
+      "source": "SMH",
+      "title": "\u2018I didn\u2019t really talk about it\u2019: A legendary editor\u2019s double life",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "a5e8f244ed2c4e7b": {
+      "source": "SMH",
+      "title": "\u2018Mum had so much more life to live\u2019:\u00a0Family\u2019s warning after Australian\u2019s shock death in Japan",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "67a279432f35ccfd": {
+      "source": "SMH",
+      "title": "Neale in the spotlight, Ross nearing breaking point, and the Swans scandal: What to look out for in 2027",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "9d744a60ddb63bd2": {
+      "source": "SMH",
+      "title": "\u2018The umami is off the charts\u2019: Skip the pad thai for epic fried rice in the suburbs",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "977ebc189f2b7016": {
+      "source": "SMH",
+      "title": "From PNG and Perth to players\u2019 pay: Five pressing issues for the NRL in 2027",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "3e5f4674f2c6dacb": {
+      "source": "SMH",
+      "title": "\u2018A great year for oysters\u2019: The best-value seafood to hook this Christmas",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "195712023d973a70": {
+      "source": "SMH",
+      "title": "Nat Thaipun\u2019s Thai-style barbecued prawns (and two key tricks to avoid rubbery shellfish)",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "42362c46aebd20a9": {
+      "source": "SMH",
+      "title": "We fear AI will go rogue, but humans are the real problem",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "78470b5fd13696c4": {
+      "source": "SMH",
+      "title": "How this star principal shot her school 71 places up the HSC table",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "42949baf557e8068": {
+      "source": "SMH",
+      "title": "Many people could be about to lose their jobs. That\u2019s how Albanese keeps his",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "ee44aea590432fb5": {
+      "source": "SMH",
+      "title": "The two-ingredient brunch cocktail that\u2019s perfect for Christmas morning",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "22322d0bf220691f": {
+      "source": "SMH",
+      "title": "Recycling failures corrode trust in system",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "7a81b87c7f486bd9": {
+      "source": "The Age",
+      "title": "How to ensure your next cruise shore excursion isn\u2019t a flop",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "a3abe472c101b22e"
+    },
+    "f91766e43bea7868": {
+      "source": "The Age",
+      "title": "How the year of AI-pocalypse ate your Christmas lunch",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "170b62473f4e251e"
+    },
+    "1c60ce89bcfc2571": {
+      "source": "The Age",
+      "title": "Inside \u2018world\u2019s largest beauty salon for birds\u2019 as Australia\u2019s oldest museum prepares for 200th birthday",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "b08936aa6c58e574"
+    },
+    "b75f15cf2f90f456": {
+      "source": "The Age",
+      "title": "How Australians holidayed before seatbelts, air-con and budget flights",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "9f3ff09e1fc781f1"
+    },
+    "52ec6a6b316d3b3e": {
+      "source": "The Age",
+      "title": "Recycling giant gets $10m grant despite audit mystery",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "3c44e750e657e117"
+    },
+    "8ec17803970a9a1f": {
+      "source": "The Age",
+      "title": "The verdict on an abandoned Chinatown cinema turned pay-to-stay (\u2019til 2am) cafe",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "739bc1a41c392acd"
+    },
+    "a22c6883c967d539": {
+      "source": "The Age",
+      "title": "Former Commonwealth Bank exec pays $30.75m for Bellevue Hill mansion",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "27457c6efcd06677"
+    },
+    "5962811e15aaab35": {
+      "source": "The Age",
+      "title": "\u2018I didn\u2019t really talk about it\u2019: A legendary editor\u2019s double life",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "316c246537e2e069"
+    },
+    "5efbbf9cffb565c4": {
+      "source": "The Age",
+      "title": "\u2018Mum had so much more life to live\u2019:\u00a0Family\u2019s warning after Australian\u2019s shock death in Japan",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "a5e8f244ed2c4e7b"
+    },
+    "7d24bc04e98a53a9": {
+      "source": "The Age",
+      "title": "Neale in the spotlight, Ross nearing breaking point, and the Swans scandal: What to look out for in 2027",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "67a279432f35ccfd"
+    },
+    "f75016124bfa15f8": {
+      "source": "The Age",
+      "title": "\u2018The umami is off the charts\u2019: Skip the pad thai for epic fried rice in the suburbs",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "9d744a60ddb63bd2"
+    },
+    "db6ff1cead8a94d1": {
+      "source": "The Age",
+      "title": "From PNG and Perth to players\u2019 pay: Five pressing issues for the NRL in 2027",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "977ebc189f2b7016"
+    },
+    "d9b63a4fb29a57b5": {
+      "source": "The Age",
+      "title": "\u2018A great year for oysters\u2019: The best-value seafood to hook this Christmas",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "3e5f4674f2c6dacb"
+    },
+    "0f1dc8a4a0e811a0": {
+      "source": "The Age",
+      "title": "Nat Thaipun\u2019s Thai-style barbecued prawns (and two key tricks to avoid rubbery shellfish)",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "195712023d973a70"
+    },
+    "e44b6ff4d230c6f5": {
+      "source": "The Age",
+      "title": "We fear AI will go rogue, but humans are the real problem",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "42362c46aebd20a9"
+    },
+    "425fc7ac419f0d74": {
+      "source": "The Age",
+      "title": "How this star principal shot her school 71 places up the HSC table",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "78470b5fd13696c4"
+    },
+    "c31cde08edf1b593": {
+      "source": "The Age",
+      "title": "Many people could be about to lose their jobs. That\u2019s how Albanese keeps his",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "42949baf557e8068"
+    },
+    "6216214a2eac878f": {
+      "source": "The Age",
+      "title": "The two-ingredient brunch cocktail that\u2019s perfect for Christmas morning",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "ee44aea590432fb5"
+    },
+    "e61321be9c623c6f": {
+      "source": "The Age",
+      "title": "Recycling failures corrode trust in system",
+      "published": "2026-12-19T18:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "22322d0bf220691f"
+    },
+    "028121e79fc2943a": {
+      "source": "SMH",
+      "title": "High-density housing plans on hold as activity centre plan put on the chopping block",
+      "published": "2026-12-19T18:01:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia"
+    },
+    "13a4abf293400962": {
+      "source": "The Age",
+      "title": "High-density housing plans on hold as activity centre plan put on the chopping block",
+      "published": "2026-12-19T18:01:00+00:00",
+      "first_seen": "2026-12-20T04:07:10.521670+10:00",
+      "category": "australia",
+      "duplicate_of": "028121e79fc2943a"
+    },
+    "12b62bbbee2b6565": {
+      "source": "Nature",
+      "title": "100 Years of Attenborough: a festive song by <i>Nature</i>",
+      "published": "2026-12-19T00:00:00+00:00",
+      "first_seen": "2026-12-20T04:07:13.056720+10:00",
+      "category": "archaeology"
+    },
+    "81bf2301b1d6bb54": {
+      "source": "PhysOrg",
+      "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
+      "published": "2026-12-19T17:00:02+00:00",
+      "first_seen": "2026-12-20T04:07:13.056720+10:00",
+      "category": "archaeology"
+    },
+    "43dce44220a66605": {
+      "source": "Kicker",
+      "title": "Sassuolo - Parma: Tor zum 1:1 durch Esposito in der 68. Minute",
+      "published": "2026-12-19T15:29:13+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "fc9bfa161b8133ba": {
+      "source": "Kicker",
+      "title": "Sassuolo - Parma: Tor zum 1:1 durch Esposito in der 68. Minute",
+      "published": "2026-12-19T15:29:19+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football",
+      "duplicate_of": "43dce44220a66605"
+    },
+    "9bf87e2876c948de": {
+      "source": "Kicker",
+      "title": "Valencia - Espanyol: Tor zum 0:1 durch Fernandez in der 9. Minute",
+      "published": "2026-12-19T15:30:44+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "728ccc6bbd5d4a1a": {
+      "source": "Kicker",
+      "title": "Sassuolo - Parma: Tor zum 2:1 durch Thorstvedt in der 89. Minute",
+      "published": "2026-12-19T15:51:51+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "d20bc9788e4efa40": {
+      "source": "Kicker",
+      "title": "Sassuolo - Parma: Tor in der 90. Minute",
+      "published": "2026-12-19T15:52:35+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "077786b02a75d490": {
+      "source": "Kicker",
+      "title": "Sassuolo - Parma: Eigentor in der 90. Minute",
+      "published": "2026-12-19T15:54:19+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "f5b9e30248c9bbe7": {
+      "source": "Kicker",
+      "title": "Sassuolo - Parma: Tor zum 4:1 durch Dominguez in der 90.+6 Minute",
+      "published": "2026-12-19T15:58:21+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "55274289caeb24b0": {
+      "source": "Kicker",
+      "title": "Lindemann \u00fcber Emdens weiteren Weg: \"Es gibt keine Freifahrtscheine\"",
+      "published": "2026-12-19T16:00:35+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "afb93b11871c92e1": {
+      "source": "Kicker",
+      "title": "Valencia - Espanyol: Eigentor zum 0:2 durch Copete in der 45.+1 Minute",
+      "published": "2026-12-19T16:09:24+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "3d733574bc3e2b6d": {
+      "source": "Kicker",
+      "title": "Valencia - Espanyol: Eigentor zum 0:2 durch Copete in der 45.+1 Minute",
+      "published": "2026-12-19T16:10:46+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football",
+      "duplicate_of": "afb93b11871c92e1"
+    },
+    "f2bb1c75b4c9d2f7": {
+      "source": "Kicker",
+      "title": "LIVE! Solanke verpasst Blitzstart - und Isak die LFC-F\u00fchrung",
+      "published": "2026-12-19T16:30:00+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "cb64ee63dea55e47": {
+      "source": "Kicker",
+      "title": "Trotz Ansahs erstem PL-Treffer: Haalands Doppelpack f\u00fchrt ManCity zum Sieg \u00fcber Hull",
+      "published": "2026-12-19T17:05:31+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "92b0b18b6c090357": {
+      "source": "Kicker",
+      "title": "\"Wir laufen auf der Felge\": Duisburg schwinden zum Jahresende die Kr\u00e4fte",
+      "published": "2026-12-19T17:11:31+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "99cf20429ae9337e": {
+      "source": "Kicker",
+      "title": "LIVE! RB beginnt druckvoll und Nkunku trifft fr\u00fch",
+      "published": "2026-12-19T17:36:52+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "103a1c3816a9bae1": {
+      "source": "Kicker",
+      "title": "Osasuna - Villarreal: Tor zum 1:0 durch Aimar in der 5. Minute",
+      "published": "2026-12-19T17:40:46+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "aa5bd4403ed595c8": {
+      "source": "Kicker",
+      "title": "Zieler: \"Man hat gesehen, was ich imstande bin zu leisten\"",
+      "published": "2026-12-19T17:42:03+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "54cac167ce339b0c": {
+      "source": "Kicker",
+      "title": "Osasuna - Villarreal: Tor zum 1:1 durch Romero in der 8. Minute",
+      "published": "2026-12-19T17:43:20+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "3ab67fc675f7fde0": {
+      "source": "Kicker",
+      "title": "Milan - Como: Tor zum 1:0 durch Pulisic in der 40. Minute",
+      "published": "2026-12-19T17:45:57+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "2e2c3d55d660ff4f": {
+      "source": "Kicker",
+      "title": "In Unterzahl: Ingolstadt nimmt drei Punkte aus Meppen mit",
+      "published": "2026-12-19T17:46:47+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
+    },
+    "177539fb65098185": {
+      "source": "Kicker",
+      "title": "\"Verstehen uns blind\": K\u00f6ster bewertet seinen Doppelpack",
+      "published": "2026-12-19T17:49:02+00:00",
+      "first_seen": "2026-12-20T04:07:18.865490+10:00",
+      "category": "football"
     }
   }
 }

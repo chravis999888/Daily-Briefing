@@ -18232,6 +18232,568 @@
       "published": "2026-12-19T21:10:29+00:00",
       "first_seen": "2026-12-20T07:54:13.922229+10:00",
       "category": "breaking"
+    },
+    "5d69cd3403902593": {
+      "source": "BBC News",
+      "title": "Strictly Come Dancing crowns its latest winner",
+      "published": "2026-12-19T21:49:01+00:00",
+      "first_seen": "2026-12-20T08:46:08.207411+10:00",
+      "category": "breaking"
+    },
+    "d3a1d58249f95884": {
+      "source": "Al Jazeera",
+      "title": "Police fire tear gas as anti-government protests sweep France",
+      "published": "2026-12-19T21:53:46+00:00",
+      "first_seen": "2026-12-20T08:46:08.207411+10:00",
+      "category": "breaking"
+    },
+    "6654d2e12bc6ef85": {
+      "source": "Al Jazeera",
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "published": "2026-12-19T22:00:39+00:00",
+      "first_seen": "2026-12-20T08:46:08.207411+10:00",
+      "category": "breaking"
+    },
+    "b3bad3eea1ca668c": {
+      "source": "BBC News",
+      "title": "King's Christmas message to come from Highgrove for first time",
+      "published": "2026-12-19T22:02:29+00:00",
+      "first_seen": "2026-12-20T08:46:08.207411+10:00",
+      "category": "breaking"
+    },
+    "e2cf3cdf1a74fec9": {
+      "source": "Al Jazeera",
+      "title": "Arsenal vs Manchester United: Premier League \u2013 teams, prediction, lineups",
+      "published": "2026-12-19T22:11:36+00:00",
+      "first_seen": "2026-12-20T08:46:08.207411+10:00",
+      "category": "breaking"
+    },
+    "c787d5dedcf44001": {
+      "source": "SMH",
+      "title": "In an age of loneliness and AI chatbots, where do Australians find meaning?",
+      "published": "2026-12-19T18:30:00+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "599a949cbad305bd": {
+      "source": "SMH",
+      "title": "Want to know the biggest Christmas con? The Gruen team have the answers",
+      "published": "2026-12-19T18:30:00+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "82aab010b1fd93a9": {
+      "source": "SMH",
+      "title": "Two thousand years on, the Christmas story still calls us home",
+      "published": "2026-12-19T18:30:00+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "3397d279f73bd72f": {
+      "source": "The Age",
+      "title": "In an age of loneliness and AI chatbots, where do Australians find meaning?",
+      "published": "2026-12-19T18:30:00+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "c787d5dedcf44001"
+    },
+    "0b65305719693fe8": {
+      "source": "The Age",
+      "title": "Want to know the biggest Christmas con? The Gruen team have the answers",
+      "published": "2026-12-19T18:30:00+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "599a949cbad305bd"
+    },
+    "2c38de0cd5dc1b58": {
+      "source": "The Age",
+      "title": "Two thousand years on, the Christmas story still calls us home",
+      "published": "2026-12-19T18:30:00+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "82aab010b1fd93a9"
+    },
+    "e345830ef3bd57ab": {
+      "source": "ABC News",
+      "title": "As New York mourns a chef, an 'invisible' community rises up",
+      "published": "2026-12-19T18:45:30+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "72e34cd62b12a95f": {
+      "source": "SMH",
+      "title": "\u2018Panic stations\u2019: Monash IVF patients fearful and angry as its image \u2018falls apart like Jenga\u2019",
+      "published": "2026-12-19T18:50:00+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "ff14040f5fde8507": {
+      "source": "The Age",
+      "title": "\u2018Panic stations\u2019: Monash IVF patients fearful and angry as its image \u2018falls apart like Jenga\u2019",
+      "published": "2026-12-19T18:50:00+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "72e34cd62b12a95f"
+    },
+    "0f6082e3ace12440": {
+      "source": "ABC News",
+      "title": "Romania blames Russia for Black Sea drone strikes on ships",
+      "published": "2026-12-19T18:51:13+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "3f4f60a803843a86": {
+      "source": "SMH",
+      "title": "These students took a radical approach to play. The principal wants to shut it down",
+      "published": "2026-12-19T19:00:00+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "87926f425aa65423": {
+      "source": "The Age",
+      "title": "These students took a radical approach to play. The principal wants to shut it down",
+      "published": "2026-12-19T19:00:00+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "3f4f60a803843a86"
+    },
+    "1a58e8822e812dd4": {
+      "source": "ABC News",
+      "title": "Liz Bullen works seven days a week to help others but food charities need support",
+      "published": "2026-12-19T19:12:28+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "783a1d9257a1ba5e": {
+      "source": "ABC News",
+      "title": "William Tyrrell mystery reaches a defining moment after 12 years",
+      "published": "2026-12-19T19:21:16+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "ceaef4b51937fa21": {
+      "source": "ABC News",
+      "title": "Houthis threaten Red Sea ports after Saudi strikes",
+      "published": "2026-12-19T19:28:03+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "b6e39603e25bf171": {
+      "source": "ABC News",
+      "title": "Antisemitism royal commission 'vindicates' fears over online hate",
+      "published": "2026-12-19T19:33:35+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "9832cc4cd85cc4f4": {
+      "source": "ABC News",
+      "title": "Murder victim gets graveside justice 163 years after cover-up",
+      "published": "2026-12-19T19:35:24+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "7426f221775d3404": {
+      "source": "ABC News",
+      "title": "Prosecco recalled after it was wrongly labelled alcohol-free",
+      "published": "2026-12-19T20:16:17+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "5f57844755609607": {
+      "source": "SMH",
+      "title": "Prince William to visit Australia next year",
+      "published": "2026-12-19T20:30:11+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "7313ba51b3f51c04": {
+      "source": "The Age",
+      "title": "Prince William to visit Australia next year",
+      "published": "2026-12-19T20:30:11+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "5f57844755609607"
+    },
+    "e92331f447041965": {
+      "source": "SMH",
+      "title": "Passengers face delays as pilots strike",
+      "published": "2026-12-19T20:35:40+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "7bd820879fb9aed0": {
+      "source": "The Age",
+      "title": "Passengers face delays as pilots strike",
+      "published": "2026-12-19T20:35:40+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "e92331f447041965"
+    },
+    "f6bb4ef2f52afd30": {
+      "source": "SMH",
+      "title": "Aldi falls victim to security breach",
+      "published": "2026-12-19T20:35:57+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "388adcb6b11fee00": {
+      "source": "The Age",
+      "title": "Aldi falls victim to security breach",
+      "published": "2026-12-19T20:35:57+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "f6bb4ef2f52afd30"
+    },
+    "5bb4cf5c67914665": {
+      "source": "ABC News",
+      "title": "Diver leaves wine bottles to age offshore in DIY project",
+      "published": "2026-12-19T20:42:04+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "dcbbd1b31b19c925": {
+      "source": "ABC News",
+      "title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
+      "published": "2026-12-19T20:54:14+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "5f5272dac75d0078": {
+      "source": "ABC News",
+      "title": "Paramedic told to 'dump' patient at Launceston hospital",
+      "published": "2026-12-19T20:59:35+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "8efaed4d53f0f7b0": {
+      "source": "ABC News",
+      "title": "Parenting, poverty, boredom behind kids roaming the streets at night",
+      "published": "2026-12-19T21:04:49+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "256e86e4576a9557": {
+      "source": "ABC News",
+      "title": "Three-week closure of Brisbane's iconic Story Bridge 'short-sighted'",
+      "published": "2026-12-19T21:06:19+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "5fc03a1088de42c5": {
+      "source": "ABC News",
+      "title": "Festive cheer replaced by empty shelves at some David Jones stores",
+      "published": "2026-12-19T21:13:55+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "3d8d9b2665b373ec": {
+      "source": "SMH",
+      "title": "Walsh involved in servo scuffle",
+      "published": "2026-12-19T21:15:08+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "dc635f72a0adc30b": {
+      "source": "The Age",
+      "title": "Walsh involved in servo scuffle",
+      "published": "2026-12-19T21:15:08+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "3d8d9b2665b373ec"
+    },
+    "ba8005c49a709a2f": {
+      "source": "SMH",
+      "title": "Tubby backs calls for Head honour at home ground",
+      "published": "2026-12-19T21:17:07+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "4f3065b463bf53aa": {
+      "source": "The Age",
+      "title": "Tubby backs calls for Head honour at home ground",
+      "published": "2026-12-19T21:17:07+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "ba8005c49a709a2f"
+    },
+    "83180e76fa9ef20c": {
+      "source": "SMH",
+      "title": "Man dead after fight in Sydney\u2019s Inner West",
+      "published": "2026-12-19T21:23:55+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "934094ecf6c70ebe": {
+      "source": "The Age",
+      "title": "Man dead after fight in Sydney\u2019s Inner West",
+      "published": "2026-12-19T21:23:55+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "83180e76fa9ef20c"
+    },
+    "c28eb6a1214ca97b": {
+      "source": "ABC News",
+      "title": "Residents preserve town's historic buildings by simply moving in",
+      "published": "2026-12-19T21:30:39+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "b8e6ece7ba79668b": {
+      "source": "ABC News",
+      "title": "Man dead and woman critical after explosion in makeshift spray-paint booth",
+      "published": "2026-12-19T21:48:53+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "b660d490eb84781c": {
+      "source": "SMH",
+      "title": "Head explains heart sticker",
+      "published": "2026-12-19T21:59:31+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "b5c6acd44e1c792e": {
+      "source": "The Age",
+      "title": "Head explains heart sticker",
+      "published": "2026-12-19T21:59:31+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "b660d490eb84781c"
+    },
+    "91c8d600a06fd8a2": {
+      "source": "SMH",
+      "title": "Thunder win Sydney Smash after controversial call",
+      "published": "2026-12-19T21:59:56+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "cca079ba13d3f861": {
+      "source": "The Age",
+      "title": "Thunder win Sydney Smash after controversial call",
+      "published": "2026-12-19T21:59:56+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "91c8d600a06fd8a2"
+    },
+    "c8a888d51bd5df6e": {
+      "source": "ABC News",
+      "title": "Queensland council hit by scammers as caller impersonates IT help staff",
+      "published": "2026-12-19T22:01:02+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "e2e58966dc169eb1": {
+      "source": "SMH",
+      "title": "MP slams reports of funding cut to cyber security squad amid hacking crisis",
+      "published": "2026-12-19T22:01:22+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "3182ead31f063787": {
+      "source": "The Age",
+      "title": "MP slams reports of funding cut to cyber security squad amid hacking crisis",
+      "published": "2026-12-19T22:01:22+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "e2e58966dc169eb1"
+    },
+    "bc620c15c834e4a1": {
+      "source": "ABC News",
+      "title": "US to sell nearly $US7 billion worth of weapons to Israel",
+      "published": "2026-12-19T22:16:42+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "2e2cd4d652cbb552": {
+      "source": "SMH",
+      "title": "Head, Inglis keep Australia in the fight",
+      "published": "2026-12-19T22:27:19+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "687fb0377f454c7e": {
+      "source": "The Age",
+      "title": "Head, Inglis keep Australia in the fight",
+      "published": "2026-12-19T22:27:19+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "2e2cd4d652cbb552"
+    },
+    "091b0fd1a27fcfcb": {
+      "source": "ABC News",
+      "title": "Advocates say partners staying on maternity wards overnight 'necessary, needed'",
+      "published": "2026-12-19T22:32:27+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "d7c708b167fd8a65": {
+      "source": "ABC News",
+      "title": "Experts warn of privacy concerns with AI toys targeted at children",
+      "published": "2026-12-19T22:35:21+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "4ca2ca58046e3359": {
+      "source": "SMH",
+      "title": "Melania Trump accuses Republican of \u2018baseless lies\u2019 about Epstein files",
+      "published": "2026-12-19T22:41:41+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia"
+    },
+    "acce15db737ab72d": {
+      "source": "The Age",
+      "title": "Melania Trump accuses Republican of \u2018baseless lies\u2019 about Epstein files",
+      "published": "2026-12-19T22:41:41+00:00",
+      "first_seen": "2026-12-20T08:46:08.782108+10:00",
+      "category": "australia",
+      "duplicate_of": "4ca2ca58046e3359"
+    },
+    "46f7ce90427233f9": {
+      "source": "PhysOrg",
+      "title": "New shrew found hiding out in the Rockies",
+      "published": "2026-12-19T20:30:01+00:00",
+      "first_seen": "2026-12-20T08:46:10.927052+10:00",
+      "category": "archaeology"
+    },
+    "921c0d88427e0842": {
+      "source": "Kicker",
+      "title": "Fischer hadert: \"In der Summe einfach zu wenig\"",
+      "published": "2026-12-19T19:55:11+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "35b350267b764ecb": {
+      "source": "Kicker",
+      "title": "H\u00fctter: \"Ganz ehrlich, ich h\u00e4tte mir weit mehr erwartet von Leverkusen\"",
+      "published": "2026-12-19T20:03:22+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "5adbb6c69e4fa206": {
+      "source": "Kicker",
+      "title": "Kolo Muani l\u00e4sst Ndicka stehen: Juve f\u00fchrt in Rom",
+      "published": "2026-12-19T20:07:45+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "e2ec55227f52a079": {
+      "source": "Kicker",
+      "title": "Blitzstart Barca: Raphinha trifft nach 33 Sekunden",
+      "published": "2026-12-19T20:09:31+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "1ad8529860efff3b": {
+      "source": "Kicker",
+      "title": "Frech um die Mauer: Raphinha schn\u00fcrt Doppelpack per Freisto\u00df",
+      "published": "2026-12-19T20:14:23+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "7865ff8e36b3ee0e": {
+      "source": "Kicker",
+      "title": "\"Auf die Frage habe ich gewartet\": H\u00fctter erkl\u00e4rt Ebnoutalib-Verzicht",
+      "published": "2026-12-19T20:15:42+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "637d327ac47c117e": {
+      "source": "Kicker",
+      "title": "Svilar verladen: Woltemade erh\u00f6ht eiskalt f\u00fcr Juve",
+      "published": "2026-12-19T20:31:16+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "366df100e0879efb": {
+      "source": "Kicker",
+      "title": "Polzin schildert Halbzeitansprache: \"Es waren tolle Worte von Loic\"",
+      "published": "2026-12-19T20:43:50+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "5a4d91e2360f309a": {
+      "source": "Kicker",
+      "title": "Baum: \"Tolle Momente, die wir mit dem Sieg noch toller gemacht haben\"",
+      "published": "2026-12-19T20:45:55+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "d1ab23d823f8274e": {
+      "source": "Kicker",
+      "title": "\u00dcbler Tritt an den Kopf: Martin sieht Rote Karte",
+      "published": "2026-12-19T20:47:33+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "e1a0fd81e8807adf": {
+      "source": "Kicker",
+      "title": "Kovac hadert mit nicht gegebenem Elfmeter - Referee Schr\u00f6der widerspricht",
+      "published": "2026-12-19T21:07:28+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "7e0135aae7ae5aee": {
+      "source": "Kicker",
+      "title": "Rakete in den Winkel: Joao Cancelo erh\u00f6ht per Traumtor",
+      "published": "2026-12-19T21:21:58+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "0d4f68532eb7bb7a": {
+      "source": "Kicker",
+      "title": "RB hat aufgedeckt, was es selbst hat liegen lassen",
+      "published": "2026-12-19T21:25:25+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "c5ba17738865c5c5": {
+      "source": "Kicker",
+      "title": "F\u00fcnf Tore in H\u00e4lfte zwei: Magdeburg festigt in Bochum Rang 2",
+      "published": "2026-12-19T21:26:28+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "e15c77c6b42d61db": {
+      "source": "Kicker",
+      "title": "Roma - Juventus: Tor zum 0:3 durch Francisco Conceicao in der 79. Minute",
+      "published": "2026-12-19T21:27:45+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "b65079f0b38e0cba": {
+      "source": "Kicker",
+      "title": "Raum \u00fcber Vertrag: \"Ich war im Austausch mit Roger Schmidt\"",
+      "published": "2026-12-19T21:30:12+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "0b313921be2b89d7": {
+      "source": "Kicker",
+      "title": "Martinez zur Weihnachtsmeisterschaft: \"Das bedeutet nichts\"",
+      "published": "2026-12-19T21:43:25+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "ebfede23bf692e68": {
+      "source": "Kicker",
+      "title": "Woltemade trifft schon wieder: Juves Sieg in Rom im Video",
+      "published": "2026-12-19T22:05:49+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "8a4e1037f8778a09": {
+      "source": "Kicker",
+      "title": "Kettemann: \"Es braucht sehr viel, dass wir Geschichte schreiben\"",
+      "published": "2026-12-19T22:15:12+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
+    },
+    "7ad865d198694025": {
+      "source": "Kicker",
+      "title": "Raphinhas Doppelpack und Martins Rot: Barca l\u00e4sst Real Sociedad keine Chance",
+      "published": "2026-12-19T22:32:35+00:00",
+      "first_seen": "2026-12-20T08:46:14.643125+10:00",
+      "category": "football"
     }
   }
 }

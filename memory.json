@@ -2089,92 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-18T21:36:36.389038+00:00",
+  "last_gdelt_attempt": "2026-12-19T01:00:25.384248+00:00",
   "article_store": {
-    "f71ad7b54b51752a": {
-      "source": "BBC News",
-      "title": "World's oldest person dies aged 117",
-      "published": "2026-12-11T20:27:20+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
-    "3d3dfb5f6594f766": {
-      "source": "Al Jazeera",
-      "title": "Police swarm scene of Milwaukee mosque shooting",
-      "published": "2026-12-11T21:15:32+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
-    "9d197e2ea7ce07c6": {
-      "source": "Al Jazeera",
-      "title": "Russian strike on bus kills 20 in Ukraine\u2019s Zaporizhzhia",
-      "published": "2026-12-11T21:15:44+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
-    "32cf8301da738c55": {
-      "source": "BBC News",
-      "title": "Ryanair reports data breach, affecting half a million passengers",
-      "published": "2026-12-11T21:22:27+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
-    "bdc567bd746ac2b0": {
-      "source": "Al Jazeera",
-      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-      "published": "2026-12-11T21:26:44+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
-    "0adc5d819239320f": {
-      "source": "BBC News",
-      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-      "published": "2026-12-11T21:30:04+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
-    "3fdd747ea7a0d59b": {
-      "source": "Al Jazeera",
-      "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
-      "published": "2026-12-11T21:57:05+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
-    "ce5d468551d874c2": {
-      "source": "BBC News",
-      "title": "Driving tests facing disruption from strike action next week",
-      "published": "2026-12-11T22:00:53+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
-    "9f2d3ae432d496c4": {
-      "source": "BBC News",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "published": "2026-12-11T22:08:16+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
-    "831f9e5793fae209": {
-      "source": "Al Jazeera",
-      "title": "At least one killed in shooting at Milwaukee Islamic centre",
-      "published": "2026-12-11T23:04:02+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
-    "a90558ffb5c8c5aa": {
-      "source": "BBC News",
-      "title": "MP Sultana quits Your Party she founded with Corbyn",
-      "published": "2026-12-11T23:31:35+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
-    "dea95c7ba57f0b67": {
-      "source": "Al Jazeera",
-      "title": "Scene inside mosque moments after Milwaukee shooter stopped",
-      "published": "2026-12-11T23:38:40+00:00",
-      "first_seen": "2026-12-12T09:49:08.742908+10:00",
-      "category": "breaking"
-    },
     "9907319ee4270d0c": {
       "source": "BBC News",
       "title": "'Mega fan' buys Mr Blobby suit for \u00a33.5k at auction",
@@ -17169,6 +17085,354 @@
       "published": "2026-12-18T22:46:45+00:00",
       "first_seen": "2026-12-19T08:56:45.231639+10:00",
       "category": "breaking"
+    },
+    "d0216e34e07778ec": {
+      "source": "Al Jazeera",
+      "title": "Cuba\u2019s GDP collapses, US imposes new sanctions: What we know",
+      "published": "2026-12-18T22:43:57+00:00",
+      "first_seen": "2026-12-19T11:00:46.700296+10:00",
+      "category": "breaking"
+    },
+    "4837de002588dff7": {
+      "source": "Al Jazeera",
+      "title": "Mourners honour Brooklyn subway station assault victim \u201cJacky\u201d",
+      "published": "2026-12-18T22:59:22+00:00",
+      "first_seen": "2026-12-19T11:00:46.700296+10:00",
+      "category": "breaking"
+    },
+    "75b3d6089092438f": {
+      "source": "BBC News",
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "published": "2026-12-18T23:01:59+00:00",
+      "first_seen": "2026-12-19T11:00:46.700296+10:00",
+      "category": "breaking"
+    },
+    "824b484a3f6eebb8": {
+      "source": "Al Jazeera",
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "published": "2026-12-18T23:24:58+00:00",
+      "first_seen": "2026-12-19T11:00:46.700296+10:00",
+      "category": "breaking"
+    },
+    "997e478aa10e79ec": {
+      "source": "Al Jazeera",
+      "title": "Sara Duterte\u2019s impeachment is no victory for Philippine democracy",
+      "published": "2026-12-18T23:54:45+00:00",
+      "first_seen": "2026-12-19T11:00:46.700296+10:00",
+      "category": "breaking"
+    },
+    "8a21154f214319cd": {
+      "source": "Al Jazeera",
+      "title": "Canada\u2019s commitment to international law stops at Palestine",
+      "published": "2026-12-18T23:55:31+00:00",
+      "first_seen": "2026-12-19T11:00:46.700296+10:00",
+      "category": "breaking"
+    },
+    "1d26207424c05003": {
+      "source": "Al Jazeera",
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "published": "2026-12-19T00:00:00+00:00",
+      "first_seen": "2026-12-19T11:00:46.700296+10:00",
+      "category": "breaking"
+    },
+    "8d893415f2f8cb4e": {
+      "source": "Al Jazeera",
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "published": "2026-12-19T00:22:17+00:00",
+      "first_seen": "2026-12-19T11:00:46.700296+10:00",
+      "category": "breaking"
+    },
+    "edbab53957956841": {
+      "source": "BBC News",
+      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+      "published": "2026-12-19T00:27:37+00:00",
+      "first_seen": "2026-12-19T11:00:46.700296+10:00",
+      "category": "breaking"
+    },
+    "131577917d6610e1": {
+      "source": "Al Jazeera",
+      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "published": "2026-12-19T00:43:17+00:00",
+      "first_seen": "2026-12-19T11:00:46.700296+10:00",
+      "category": "breaking"
+    },
+    "b676edb8b4bdad4c": {
+      "source": "ABC News",
+      "title": "Luigi Mangione jailed for 35 years for stalking CEO before killing",
+      "published": "2026-12-18T21:32:48+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "254a941e5efce63c": {
+      "source": "ABC News",
+      "title": "Charities welcome surge in food donations amid Woolies cyber attack",
+      "published": "2026-12-18T21:34:51+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "1fffdaf55765d5ba": {
+      "source": "ABC News",
+      "title": "Bendigo obstetrician suspended amid health regulator investigation",
+      "published": "2026-12-18T21:44:50+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "30a77b9f7290ed59": {
+      "source": "ABC News",
+      "title": "Students pull thousands of invasive starfish from local waterway",
+      "published": "2026-12-18T21:51:00+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "bb053557d121be10": {
+      "source": "ABC News",
+      "title": "Rex Wallman wants to know what happened to his sister 54 years ago",
+      "published": "2026-12-18T22:03:07+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "db7b4475070d3389": {
+      "source": "ABC News",
+      "title": "'Backbreaking work': Sydney underground train network celebrates 100 years",
+      "published": "2026-12-18T22:04:43+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "a706f18d6ca84f39": {
+      "source": "ABC News",
+      "title": "'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido",
+      "published": "2026-12-18T22:34:31+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "224cce261e079b8e": {
+      "source": "ABC News",
+      "title": "Kmart becomes latest to reveal customer data breach via third party",
+      "published": "2026-12-18T22:35:45+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "4d1403522a541f2c": {
+      "source": "ABC News",
+      "title": "It's mango sticky rice time as summer fruit, rice harvest line up",
+      "published": "2026-12-18T22:39:00+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "ba3e01f259b08eea": {
+      "source": "SMH",
+      "title": "Thousands of handwritten notes, 5500 transcripts, 300 exhibits: What happens next in Jones trial",
+      "published": "2026-12-18T22:45:00+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "a3fdea25d374eb3e": {
+      "source": "The Age",
+      "title": "Thousands of handwritten notes, 5500 transcripts, 300 exhibits: What happens next in Jones trial",
+      "published": "2026-12-18T22:45:00+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia",
+      "duplicate_of": "ba3e01f259b08eea"
+    },
+    "9b92b170e490a12e": {
+      "source": "ABC News",
+      "title": "Distance stars cap breakout seasons with Aus Athletics awards",
+      "published": "2026-12-18T23:09:33+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "ab1bde56ce89a5d8": {
+      "source": "SMH",
+      "title": "All eyes on Head and Smith as pitch dries",
+      "published": "2026-12-18T23:21:21+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "c6f8c378b9e07390": {
+      "source": "The Age",
+      "title": "All eyes on Head and Smith as pitch dries",
+      "published": "2026-12-18T23:21:21+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia",
+      "duplicate_of": "ab1bde56ce89a5d8"
+    },
+    "e09b51085eb77f07": {
+      "source": "ABC News",
+      "title": "What a drought-prone US state wants Australians to know about data centres",
+      "published": "2026-12-18T23:31:44+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "6c2d42df5e179677": {
+      "source": "SMH",
+      "title": "Wallabies lock Frost signs French deal as Williams eyes European move",
+      "published": "2026-12-18T23:36:57+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "6f76fd32f6caa559": {
+      "source": "The Age",
+      "title": "Wallabies lock Frost signs French deal as Williams eyes European move",
+      "published": "2026-12-18T23:36:57+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia",
+      "duplicate_of": "6c2d42df5e179677"
+    },
+    "a3953eb933801929": {
+      "source": "ABC News",
+      "title": "Rider dies, 15yo passenger injured in motorbike and bus collision",
+      "published": "2026-12-18T23:37:41+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "3c28a11555e83bf7": {
+      "source": "SMH",
+      "title": "Danika Mason and Liam Knight welcome their first child",
+      "published": "2026-12-18T23:39:17+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "a9b9f92035b9ea5e": {
+      "source": "The Age",
+      "title": "Danika Mason and Liam Knight welcome their first child",
+      "published": "2026-12-18T23:39:17+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia",
+      "duplicate_of": "3c28a11555e83bf7"
+    },
+    "0fdf85772720b378": {
+      "source": "SMH",
+      "title": "Adelaide Test day three LIVE updates: Steve Smith starts with a flurry of runs as Travis Head chases historic fifth-straight hometown century",
+      "published": "2026-12-18T23:58:14+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "e6bf8efb90184fc7": {
+      "source": "The Age",
+      "title": "Adelaide Test day three LIVE updates: Steve Smith starts with a flurry of runs as Travis Head chases historic fifth-straight hometown century",
+      "published": "2026-12-18T23:58:14+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia",
+      "duplicate_of": "0fdf85772720b378"
+    },
+    "527eea5a91d73a62": {
+      "source": "ABC News",
+      "title": "Man with disability homeless after prison release",
+      "published": "2026-12-19T00:02:35+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "2ccc195da6949ddb": {
+      "source": "ABC News",
+      "title": "Live: Head eyeing another Adelaide Oval ton as Aussies resume on day three",
+      "published": "2026-12-19T00:07:50+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "b76f7c3e3fea8a7a": {
+      "source": "ABC News",
+      "title": "Police tell court of truck driver's failure to stop after fatal hit-and-run",
+      "published": "2026-12-19T00:31:42+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "cc98643738ae8d3f": {
+      "source": "ABC News",
+      "title": "US soldier who won bet on Nicol\u00e1s Maduro removal found guilty of wire fraud",
+      "published": "2026-12-19T00:42:52+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "f7e0eb79f04b04b9": {
+      "source": "ABC News",
+      "title": "Tribunal rules 13-year-old's confinement justified over safety concerns",
+      "published": "2026-12-19T00:58:17+00:00",
+      "first_seen": "2026-12-19T11:00:48.044434+10:00",
+      "category": "australia"
+    },
+    "a8dfbdb5b78d3e33": {
+      "source": "Nature",
+      "title": "A mystery people lived in Arabia 100,000 years ago \u2014 new clues hint at an African origin",
+      "published": "2026-12-18T00:00:00+00:00",
+      "first_seen": "2026-12-19T11:00:50.463579+10:00",
+      "category": "archaeology"
+    },
+    "54cd711cf2cb3255": {
+      "source": "Kicker",
+      "title": "Lecce - Inter: Tor zum 1:5 durch Bonny in der 83. Minute",
+      "published": "2026-12-18T21:32:55+00:00",
+      "first_seen": "2026-12-19T11:00:55.611964+10:00",
+      "category": "football"
+    },
+    "a74841e5a4fd5f1e": {
+      "source": "Kicker",
+      "title": "Fan-Protest in M\u00fcnchen: \"\u00dcbernehmt Verantwortung\"",
+      "published": "2026-12-18T21:43:54+00:00",
+      "first_seen": "2026-12-19T11:00:55.611964+10:00",
+      "category": "football"
+    },
+    "6bb6f8bd612be196": {
+      "source": "Kicker",
+      "title": "Kammerknecht: \"Wenn du oben drinstehst, kriegst du den gepfiffen\"",
+      "published": "2026-12-18T21:47:54+00:00",
+      "first_seen": "2026-12-19T11:00:55.611964+10:00",
+      "category": "football"
+    },
+    "f22f5d6a214d3d22": {
+      "source": "Kicker",
+      "title": "Lange warten, doppelt knipsen: Opitz' \"sch\u00f6nstes Weihnachtsgeschenk\"",
+      "published": "2026-12-18T21:58:43+00:00",
+      "first_seen": "2026-12-19T11:00:55.611964+10:00",
+      "category": "football"
+    },
+    "1ab71e8f85485ba0": {
+      "source": "Kicker",
+      "title": "Barella lupft, Esposito mit der Hacke: Inter siegt klar gegen Lecce",
+      "published": "2026-12-18T22:03:53+00:00",
+      "first_seen": "2026-12-19T11:00:55.611964+10:00",
+      "category": "football"
+    },
+    "e78dbedf3ce8363e": {
+      "source": "Kicker",
+      "title": "\"Die Krise ist f\u00fcrs Erste beendet\": Deutlich bessere Aussichten f\u00fcr Bayern",
+      "published": "2026-12-18T22:27:01+00:00",
+      "first_seen": "2026-12-19T11:00:55.611964+10:00",
+      "category": "football"
+    },
+    "3ef5fcd42644c066": {
+      "source": "Kicker",
+      "title": "Nach erstmaligem Einsatz als Sechser: Brown spricht \u00fcber seine Allrounder-Rolle",
+      "published": "2026-12-18T22:36:07+00:00",
+      "first_seen": "2026-12-19T11:00:55.611964+10:00",
+      "category": "football"
+    },
+    "09c3819a04b1a35b": {
+      "source": "Kicker",
+      "title": "Kein Foul? \u00dcber diese Szene stritten Bayer- und SGE-Fans",
+      "published": "2026-12-18T22:54:16+00:00",
+      "first_seen": "2026-12-19T11:00:55.611964+10:00",
+      "category": "football"
+    },
+    "4297aac3b45de895": {
+      "source": "Kicker",
+      "title": "\"Dann nehme ich es als Ostergeschenk\": Werder arbeitet am F\u00fcllkrug-Verbleib",
+      "published": "2026-12-18T23:16:15+00:00",
+      "first_seen": "2026-12-19T11:00:55.611964+10:00",
+      "category": "football"
+    },
+    "73ce8c64d841e614": {
+      "source": "Kicker",
+      "title": "\"Es wird viel \u00fcber Bayern geredet ...\": Kompanys Pl\u00e4doyer zum Jahresabschluss",
+      "published": "2026-12-18T23:18:10+00:00",
+      "first_seen": "2026-12-19T11:00:55.611964+10:00",
+      "category": "football"
+    },
+    "e9bf94899ce2fc1b": {
+      "source": "Kicker",
+      "title": "\"Andere Kragenweite\": Werder kann nicht mithalten - darf aber trotzdem tr\u00e4umen",
+      "published": "2026-12-18T23:35:05+00:00",
+      "first_seen": "2026-12-19T11:00:55.611964+10:00",
+      "category": "football"
     }
   }
 }

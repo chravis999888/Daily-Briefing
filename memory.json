@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-19T18:06:40.501228+00:00",
+  "last_gdelt_attempt": "2026-12-19T21:53:50.002667+00:00",
   "article_store": {
     "1109b643dc7f988c": {
       "source": "BBC News",
@@ -18154,6 +18154,83 @@
       "title": "China scraps \u2018Dune\u2019 premiere amid Dalai Lama-inspired costume controversy",
       "published": "2026-12-19T18:04:30+00:00",
       "first_seen": "2026-12-20T04:40:41.418390+10:00",
+      "category": "breaking"
+    },
+    "789fc9228baa4ec4": {
+      "source": "Al Jazeera",
+      "title": "Jerusalem\u2019s Latin Patriarch visits Gaza City",
+      "published": "2026-12-19T19:28:57+00:00",
+      "first_seen": "2026-12-20T07:54:13.922229+10:00",
+      "category": "breaking"
+    },
+    "4ce9a4b23af523ca": {
+      "source": "Al Jazeera",
+      "title": "Why Nigeria\u2019s battleground state is split ahead of January elections",
+      "published": "2026-12-19T19:33:09+00:00",
+      "first_seen": "2026-12-20T07:54:13.922229+10:00",
+      "category": "breaking"
+    },
+    "8a742d6051e15ebb": {
+      "source": "Al Jazeera",
+      "title": "Why does London say Wallahi?",
+      "published": "2026-12-19T19:52:46+00:00",
+      "first_seen": "2026-12-20T07:54:13.922229+10:00",
+      "category": "breaking"
+    },
+    "61dafef89993a3bf": {
+      "source": "Al Jazeera",
+      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+      "published": "2026-12-19T19:53:00+00:00",
+      "first_seen": "2026-12-20T07:54:13.922229+10:00",
+      "category": "breaking"
+    },
+    "fdc0249930803cdb": {
+      "source": "Al Jazeera",
+      "title": "Spotify Wrapped: How much does it know about you?",
+      "published": "2026-12-19T20:00:48+00:00",
+      "first_seen": "2026-12-20T07:54:13.922229+10:00",
+      "category": "breaking"
+    },
+    "ebbd9f84d90dd5e3": {
+      "source": "Al Jazeera",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "published": "2026-12-19T20:02:06+00:00",
+      "first_seen": "2026-12-20T07:54:13.922229+10:00",
+      "category": "breaking"
+    },
+    "2961093ee6befefc": {
+      "source": "Al Jazeera",
+      "title": "Spain\u2019s rail operator hit by cyberattack, compromising personal data",
+      "published": "2026-12-19T20:24:59+00:00",
+      "first_seen": "2026-12-20T07:54:13.922229+10:00",
+      "category": "breaking"
+    },
+    "ca1bb0eb06ce59a3": {
+      "source": "BBC News",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "published": "2026-12-19T20:38:17+00:00",
+      "first_seen": "2026-12-20T07:54:13.922229+10:00",
+      "category": "breaking"
+    },
+    "c2490b29f95477e5": {
+      "source": "Al Jazeera",
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
+      "published": "2026-12-19T20:52:16+00:00",
+      "first_seen": "2026-12-20T07:54:13.922229+10:00",
+      "category": "breaking"
+    },
+    "c6acee3841259f19": {
+      "source": "Al Jazeera",
+      "title": "Cuba\u2019s leader warns of \u2018hell on earth\u2019 if attacked as tensions with US rise",
+      "published": "2026-12-19T20:56:48+00:00",
+      "first_seen": "2026-12-20T07:54:13.922229+10:00",
+      "category": "breaking"
+    },
+    "8799887db440f182": {
+      "source": "Al Jazeera",
+      "title": "Three survivors rescued after US boat strike in Pacific",
+      "published": "2026-12-19T21:10:29+00:00",
+      "first_seen": "2026-12-20T07:54:13.922229+10:00",
       "category": "breaking"
     }
   }

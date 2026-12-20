@@ -2091,167 +2091,6 @@
   },
   "last_gdelt_attempt": "2026-12-20T18:42:15.302363+00:00",
   "article_store": {
-    "a639f2546bc5ceb5": {
-      "source": "BBC News",
-      "title": "Man charged after allegedly spitting at statue of murdered MP, Sir David Amess",
-      "published": "2026-12-13T13:19:21+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "71c150d9855ff490": {
-      "source": "Al Jazeera",
-      "title": "Eisenkot takes over as autopilot strikes hit Gaza\u2019s shrinking \u2018kill zone\u2019",
-      "published": "2026-12-13T15:35:31+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "6154b9dc56b1e33b": {
-      "source": "Al Jazeera",
-      "title": "Iran\u2019s authorities defiant as US eyes squeezed Chinese oil exports",
-      "published": "2026-12-13T15:41:55+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "a1e9e288623188f1": {
-      "source": "Al Jazeera",
-      "title": "Six Colombian soldiers killed in attack near Venezuelan border",
-      "published": "2026-12-13T16:00:03+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "e8bb7a9a15e2ebd5": {
-      "source": "Al Jazeera",
-      "title": "Should Israel be suspended from international basketball?",
-      "published": "2026-12-13T16:02:18+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "90ef3a65a48ea7d0": {
-      "source": "Al Jazeera",
-      "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-      "published": "2026-12-13T16:07:42+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "28b2f29815239ec2": {
-      "source": "BBC News",
-      "title": "Archbishop of Westminster Richard Moth to become Cardinal",
-      "published": "2026-12-13T16:14:56+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "9b07562d4adbd7dc": {
-      "source": "Al Jazeera",
-      "title": "Arsenal end winless run to take charge at the top of Premier League",
-      "published": "2026-12-13T16:17:44+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "2c73114c452b776b": {
-      "source": "BBC News",
-      "title": "Lacey Turner quit Strictly with suspected broken rib",
-      "published": "2026-12-13T16:28:26+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "5722168880052cd1": {
-      "source": "Al Jazeera",
-      "title": "Jerusalem Daily: Israelis protest new government",
-      "published": "2026-12-13T16:32:36+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "228dd4ffb804d889": {
-      "source": "Al Jazeera",
-      "title": "Israel FM Lapid says violent West Bank settlers are \u2018terrorists\u2019",
-      "published": "2026-12-13T16:39:22+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "8548c57a0977240f": {
-      "source": "Al Jazeera",
-      "title": "Iran\u2019s FM makes historic Libya visit in push for African ties",
-      "published": "2026-12-13T16:41:14+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "2f293fa3ecbce47b": {
-      "source": "BBC News",
-      "title": "TV actor Lee Majors dies aged 87",
-      "published": "2026-12-13T16:43:12+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "75e5ac7f3f31994f": {
-      "source": "Al Jazeera",
-      "title": "France\u2019s Greens vote to back Melenchon for president",
-      "published": "2026-12-13T16:47:06+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "3dd06345d36e44fb": {
-      "source": "Al Jazeera",
-      "title": "India and Canada strike landmark trade deal after years of tensions",
-      "published": "2026-12-13T16:55:58+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "4ed7244c4b900b3b": {
-      "source": "Al Jazeera",
-      "title": "Somalia relaunches national airline after 35-year absence from the skies",
-      "published": "2026-12-13T16:58:28+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "af63d00698c480fb": {
-      "source": "Al Jazeera",
-      "title": "Republicans win final two seats in US Congress",
-      "published": "2026-12-13T17:29:40+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "7e9d61435b22446f": {
-      "source": "Al Jazeera",
-      "title": "Aid pours in for survivors of Serbia\u2019s deadly factory blasts",
-      "published": "2026-12-13T18:21:32+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "c81aff35915f22e0": {
-      "source": "BBC News",
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "published": "2026-12-13T18:45:13+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "6501a791f6fe09f7": {
-      "source": "BBC News",
-      "title": "A plea that moved the PM - swimmer Goodburn wins Helen Rollason award",
-      "published": "2026-12-13T18:58:25+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "38691595d3775155": {
-      "source": "BBC News",
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "published": "2026-12-13T19:02:42+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "e59c175784ff9293": {
-      "source": "BBC News",
-      "title": "All of the winners from Sports Personality 2026",
-      "published": "2026-12-13T19:23:29+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
-    "d072a87386131e0c": {
-      "source": "BBC News",
-      "title": "Kane wins BBC Sports Personality of the Year 2026",
-      "published": "2026-12-13T19:42:44+00:00",
-      "first_seen": "2026-12-14T05:44:34.732454+10:00",
-      "category": "breaking"
-    },
     "a3952bb9e08fad1e": {
       "source": "Al Jazeera",
       "title": "Rebranding Israel: The myth of \u2018moderate\u2019 Eisenkot",
@@ -18889,6 +18728,558 @@
       "published": "2026-12-20T18:37:44+00:00",
       "first_seen": "2026-12-21T05:06:31.865729+10:00",
       "category": "breaking"
+    },
+    "e346bec6df43ebe1": {
+      "source": "Al Jazeera",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "published": "2026-12-20T19:32:57+00:00",
+      "first_seen": "2026-12-21T05:47:06.197239+10:00",
+      "category": "breaking"
+    },
+    "f8ebf167597845d7": {
+      "source": "ABC News",
+      "title": "NZ bank's climate risk policy holds a warning for Australian home owners",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "d4fe6b3fb60dcd23": {
+      "source": "ABC News",
+      "title": "How the cost of Christmas has changed since COVID",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "1c4b0325d46bf28e": {
+      "source": "ABC News",
+      "title": "Britain's PM wants to axe a resplendently bonkers institution. What could go wrong?",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "2129150321e6a442": {
+      "source": "SMH",
+      "title": "Bad blood, infighting and ruthless politics: How Football Australia killed its golden goose",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "067508203b6ab08b": {
+      "source": "SMH",
+      "title": "Khakis, a rogue condor and wrestling an escaped pig \u2013 this is the best job ever",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "440573690226d258": {
+      "source": "SMH",
+      "title": "Tourism has skyrocketed in Portugal, but Faro remains under the radar",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "0f2592db6e3a6cff": {
+      "source": "SMH",
+      "title": "We asked 20 celebrities for their travel style hacks. These were their answers",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "795dba0ecd0fde81": {
+      "source": "The Age",
+      "title": "Bad blood, infighting and ruthless politics: How Football Australia killed its golden goose",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "2129150321e6a442"
+    },
+    "e280912ab86ebddc": {
+      "source": "The Age",
+      "title": "Khakis, a rogue condor and wrestling an escaped pig \u2013 this is the best job ever",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "067508203b6ab08b"
+    },
+    "173b8def969ecbbe": {
+      "source": "The Age",
+      "title": "Tourism has skyrocketed in Portugal, but Faro remains under the radar",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "440573690226d258"
+    },
+    "06d731bef0594379": {
+      "source": "The Age",
+      "title": "We asked 20 celebrities for their travel style hacks. These were their answers",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "0f2592db6e3a6cff"
+    },
+    "22baaf6c99419eeb": {
+      "source": "The Age",
+      "title": "Less than three years after opening, flagship Sydney museum needs rescue package",
+      "published": "2026-12-20T18:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "18c0ae02429f616a": {
+      "source": "SMH",
+      "title": "The triple whammy that\u2019s sent Australian bank shares tumbling",
+      "published": "2026-12-20T18:01:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "19a474bdaeeb108a": {
+      "source": "The Age",
+      "title": "The triple whammy that\u2019s sent Australian bank shares tumbling",
+      "published": "2026-12-20T18:01:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "18c0ae02429f616a"
+    },
+    "f27f9daa3f5bfdf7": {
+      "source": "SMH",
+      "title": "\u2018Getting punched in the face again and again\u2019: Crypto stocks cap brutal year",
+      "published": "2026-12-20T18:04:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "d00f584d79b98271": {
+      "source": "The Age",
+      "title": "\u2018Getting punched in the face again and again\u2019: Crypto stocks cap brutal year",
+      "published": "2026-12-20T18:04:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "f27f9daa3f5bfdf7"
+    },
+    "ecbb822e1e3c669b": {
+      "source": "SMH",
+      "title": "From Peter Carey to Min Jin Lee: Writers pick their best reads of 2026",
+      "published": "2026-12-20T18:15:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "e0902997dc4bd9b4": {
+      "source": "The Age",
+      "title": "From Peter Carey to Min Jin Lee: Writers pick their best reads of 2026",
+      "published": "2026-12-20T18:15:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "ecbb822e1e3c669b"
+    },
+    "4d477c16ac0a809b": {
+      "source": "ABC News",
+      "title": "Law and order top of the agenda as Victorian parliament resumes",
+      "published": "2026-12-20T18:16:42+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "4f8c6dba40b79b81": {
+      "source": "SMH",
+      "title": "ASX set to rise as Wall Street surges again",
+      "published": "2026-12-20T18:18:29+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "34dd347257a42816": {
+      "source": "The Age",
+      "title": "ASX set to rise as Wall Street surges again",
+      "published": "2026-12-20T18:18:29+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "4f8c6dba40b79b81"
+    },
+    "04fdd828fb445e05": {
+      "source": "ABC News",
+      "title": "How to reach 100 points of recovery this festive season",
+      "published": "2026-12-20T18:30:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "edbbf129702cc70d": {
+      "source": "ABC News",
+      "title": "The best video games released in 2026",
+      "published": "2026-12-20T18:30:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "c860858f4fa739b4": {
+      "source": "ABC News",
+      "title": "Grab your Santa hat, it's time for the history quiz",
+      "published": "2026-12-20T18:30:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "55dc140e2ce6ebf1": {
+      "source": "SMH",
+      "title": "Triple-premiership Lions accept $6m cut to AFL funding",
+      "published": "2026-12-20T18:30:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "590524334d184506": {
+      "source": "The Age",
+      "title": "Triple-premiership Lions accept $6m cut to AFL funding",
+      "published": "2026-12-20T18:30:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "55dc140e2ce6ebf1"
+    },
+    "76b1c8569f4a1b5c": {
+      "source": "ABC News",
+      "title": "Qld's Christmas Day forecast is for rain with chance of cyclone",
+      "published": "2026-12-20T18:40:52+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "31c0e95cfa159737": {
+      "source": "ABC News",
+      "title": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability",
+      "published": "2026-12-20T18:43:38+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "acc4757930583a61": {
+      "source": "ABC News",
+      "title": "Australia is being swamped by cyber attacks, but it's far from alone",
+      "published": "2026-12-20T18:45:53+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "c59f69dada21986e": {
+      "source": "SMH",
+      "title": "Prince William and family carry tree home through woods in Christmas card photo",
+      "published": "2026-12-20T18:48:44+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "bbc2b43879b77a05": {
+      "source": "The Age",
+      "title": "Prince William and family carry tree home through woods in Christmas card photo",
+      "published": "2026-12-20T18:48:44+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "c59f69dada21986e"
+    },
+    "72446476980869ef": {
+      "source": "SMH",
+      "title": "The cleanest and dirtiest beaches in south-east Queensland",
+      "published": "2026-12-20T19:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "24fbdc1a1073ac11": {
+      "source": "SMH",
+      "title": "Nobody has heard of my suburb, but you\u2019ve probably driven through it, and pointed at things",
+      "published": "2026-12-20T19:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "a4ac53269553e59e": {
+      "source": "SMH",
+      "title": "Facing cystic fibrosis: Capturing the unseen reality of life with the condition",
+      "published": "2026-12-20T19:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "2808d21b8d09cd98": {
+      "source": "SMH",
+      "title": "$600,000 a match: Why Head\u2019s wild $23 million offer could be good for Australian cricket",
+      "published": "2026-12-20T19:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "b244c19a82e22e45": {
+      "source": "The Age",
+      "title": "The cleanest and dirtiest beaches in south-east Queensland",
+      "published": "2026-12-20T19:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "72446476980869ef"
+    },
+    "6374d51f78a09d8c": {
+      "source": "The Age",
+      "title": "Nobody has heard of my suburb, but you\u2019ve probably driven through it, and pointed at things",
+      "published": "2026-12-20T19:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "24fbdc1a1073ac11"
+    },
+    "21b9f00eaf0f341a": {
+      "source": "The Age",
+      "title": "$600,000 a match: Why Head\u2019s wild $23 million offer could be good for Australian cricket",
+      "published": "2026-12-20T19:00:00+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "2808d21b8d09cd98"
+    },
+    "645ec51169d2725b": {
+      "source": "ABC News",
+      "title": "Coroner to deliver findings after mammoth William Tyrrell inquest",
+      "published": "2026-12-20T19:01:42+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "58cab384f59fd481": {
+      "source": "ABC News",
+      "title": "Deadly car explosion in Iran labelled 'targeted assassination'",
+      "published": "2026-12-20T19:02:13+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "ca53d9c65413419b": {
+      "source": "ABC News",
+      "title": "Revenge killing of police witness prompts family to push for review",
+      "published": "2026-12-20T19:07:29+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "673d821b6aca87e6": {
+      "source": "SMH",
+      "title": "Heatwave smashes Adelaide, Melbourne",
+      "published": "2026-12-20T19:08:23+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "7546c4442d172ed1": {
+      "source": "The Age",
+      "title": "Heatwave smashes Adelaide, Melbourne",
+      "published": "2026-12-20T19:08:23+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "673d821b6aca87e6"
+    },
+    "90015b335e77868a": {
+      "source": "SMH",
+      "title": "Woolworths say supply is stabilising after cyber crisis",
+      "published": "2026-12-20T19:09:02+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "5e56242532ea6ce4": {
+      "source": "The Age",
+      "title": "Woolworths say supply is stabilising after cyber crisis",
+      "published": "2026-12-20T19:09:02+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "90015b335e77868a"
+    },
+    "e9ff52d336c111c8": {
+      "source": "SMH",
+      "title": "Woman dies after suspected Melbourne brawl",
+      "published": "2026-12-20T19:09:47+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "e3d5e91622997fb6": {
+      "source": "The Age",
+      "title": "Woman dies after suspected Melbourne brawl",
+      "published": "2026-12-20T19:09:47+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "e9ff52d336c111c8"
+    },
+    "110bae28c85232ee": {
+      "source": "ABC News",
+      "title": "Hopes traffic cones will restore 'devastated' fish habitat",
+      "published": "2026-12-20T19:10:23+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "1a9e1ea6cc9328d8": {
+      "source": "SMH",
+      "title": "Coroner to hand down findings in William Tyrell inquest",
+      "published": "2026-12-20T19:11:19+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "1025a83dae932513": {
+      "source": "The Age",
+      "title": "Coroner to hand down findings in William Tyrell inquest",
+      "published": "2026-12-20T19:11:19+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "1a9e1ea6cc9328d8"
+    },
+    "9f3df4de5d27a69d": {
+      "source": "SMH",
+      "title": "Walsh involved in servo scuffle",
+      "published": "2026-12-20T19:19:45+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "3d8d9b2665b373ec"
+    },
+    "e2b059434e0e57f4": {
+      "source": "The Age",
+      "title": "Walsh involved in servo scuffle",
+      "published": "2026-12-20T19:19:45+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "3d8d9b2665b373ec"
+    },
+    "e78b35df5dcad89c": {
+      "source": "SMH",
+      "title": "Havertz goal continues United woes",
+      "published": "2026-12-20T19:19:46+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "91764ca08d9b76eb": {
+      "source": "The Age",
+      "title": "Havertz goal continues United woes",
+      "published": "2026-12-20T19:19:46+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia",
+      "duplicate_of": "e78b35df5dcad89c"
+    },
+    "45b8ca4f04a1a39f": {
+      "source": "ABC News",
+      "title": "Man United to spend Christmas at the bottom of the Premier League",
+      "published": "2026-12-20T19:30:27+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "29437ccb9f1e39e0": {
+      "source": "ABC News",
+      "title": "Research centre linked to Kathleen Folbigg exoneration in evidence bungle",
+      "published": "2026-12-20T19:32:45+00:00",
+      "first_seen": "2026-12-21T05:47:06.883978+10:00",
+      "category": "australia"
+    },
+    "883d8855ff95c5ca": {
+      "source": "Kicker",
+      "title": "Vigo - Atl. Madrid: Tor zum 0:2 durch Hancko in der 84. Minute",
+      "published": "2026-12-20T17:04:57+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "16e1d0476368fa96": {
+      "source": "Kicker",
+      "title": "Schmidt will seinen Job erledigen, bevor ein neuer Trainer \"nass durchwischt\"",
+      "published": "2026-12-20T17:07:05+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "efbd988230d32d1f": {
+      "source": "Kicker",
+      "title": "Treffer nach 59 Sekunden, Jokerin B\u00fchl assistiert: FCB gewinnt beim HSV",
+      "published": "2026-12-20T17:38:11+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "c7e0f195fcd95351": {
+      "source": "Kicker",
+      "title": "LIVE! Obuz kommt: Essen dr\u00fcckt nach dem Wiederanpfiff",
+      "published": "2026-12-20T17:42:45+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "8c9a14a74adf79d8": {
+      "source": "Kicker",
+      "title": "Genoa - Udinese: Tor zum 0:1 durch Zarraga in der 68. Minute",
+      "published": "2026-12-20T18:30:29+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "3c850cd4b373acb7": {
+      "source": "Kicker",
+      "title": "Arsenal wackelt, schie\u00dft ManUnited aber ans Tabellenende",
+      "published": "2026-12-20T18:38:17+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "116c4d349853f719": {
+      "source": "Kicker",
+      "title": "Genoa - Udinese: Tor zum 0:2 durch Gueye in der 77. Minute",
+      "published": "2026-12-20T18:40:25+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "2200d172f477d3e6": {
+      "source": "Kicker",
+      "title": "Klausel greift: Kapit\u00e4n Kijewski verl\u00e4ngert in Verl",
+      "published": "2026-12-20T18:43:01+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "4e641a780d25d655": {
+      "source": "Kicker",
+      "title": "Schusters Jubel mit Folgen: \"Meine Frau wird stinkig sein\"",
+      "published": "2026-12-20T18:46:42+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "bed025cc33826ba1": {
+      "source": "Kicker",
+      "title": "Alaves - Elche: Tor zum 1:0 durch Toni Martinez in der 59. Minute",
+      "published": "2026-12-20T18:53:15+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "c6844bee8f3e3162": {
+      "source": "Kicker",
+      "title": "Willig deutlich: \"Werde jetzt nicht versuchen, 18 Spieler zu verkaufen\"",
+      "published": "2026-12-20T18:55:49+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "04158c83f813b5d8": {
+      "source": "Kicker",
+      "title": "LIVE! Hack spielt lang: Kleindienst ist durch und gleicht aus",
+      "published": "2026-12-20T19:02:25+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "63fbbad9c5ebad4f": {
+      "source": "Kicker",
+      "title": "Alaves - Elche: Tor zum 2:0 durch Boy\u00e9 in der 71. Minute",
+      "published": "2026-12-20T19:03:19+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "d72cf222d4602840": {
+      "source": "Kicker",
+      "title": "Getafe - Levante: Tor in der 91. Minute",
+      "published": "2026-12-20T19:27:13+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "aa1ac6dc0cce5987": {
+      "source": "Kicker",
+      "title": "Viele Fragezeichen unter dem FCK-Weihnachtsbaum",
+      "published": "2026-12-20T19:27:17+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "094d3dfaa0087c88": {
+      "source": "Kicker",
+      "title": "Getafe - Levante: Elfmeter in der 91. Minute",
+      "published": "2026-12-20T19:27:20+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "daccebbfb5a4c8c8": {
+      "source": "Kicker",
+      "title": "Getafe - Levante: Rote Karte f\u00fcr in der 92. Minute",
+      "published": "2026-12-20T19:29:00+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "7ec0a9281067093e": {
+      "source": "Kicker",
+      "title": "LIVE! Um Barca nicht ziehen zu lassen: Real muss Pflichtaufgabe bei A Coruna l\u00f6sen",
+      "published": "2026-12-20T19:33:38+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
+    },
+    "67915fd2d9b5161e": {
+      "source": "Kicker",
+      "title": "Thorups Ansage an Unions Mannschaft: \"Keiner kann uns helfen\"",
+      "published": "2026-12-20T19:40:39+00:00",
+      "first_seen": "2026-12-21T05:47:15.096384+10:00",
+      "category": "football"
     }
   }
 }

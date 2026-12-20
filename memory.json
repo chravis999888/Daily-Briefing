@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-20T12:44:15.415970+00:00",
+  "last_gdelt_attempt": "2026-12-20T14:58:50.840725+00:00",
   "article_store": {
     "d0117a3ce00e7167": {
       "source": "BBC News",
@@ -19146,6 +19146,119 @@
       "title": "How severe is Iran\u2019s energy crisis as winter sets in?",
       "published": "2026-12-20T12:08:06+00:00",
       "first_seen": "2026-12-20T22:44:36.691427+10:00",
+      "category": "breaking"
+    },
+    "e9251af301ba9e02": {
+      "source": "Al Jazeera",
+      "title": "Algerian goalkeeper praised for helping collapsed opponent",
+      "published": "2026-12-20T12:31:29+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "be666b301188ae3f": {
+      "source": "BBC News",
+      "title": "Seven arrested after teenager injured in suspected shooting",
+      "published": "2026-12-20T12:31:31+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "729a902c6f0eb92f": {
+      "source": "Al Jazeera",
+      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "published": "2026-12-20T12:33:11+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "cf7d69d2d65bd08b": {
+      "source": "Al Jazeera",
+      "title": "Eisenkot\u2019s Gaza strategy mixes Trump diplomacy with renewed war threats",
+      "published": "2026-12-20T12:46:41+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "1972a3bcefe7c294": {
+      "source": "BBC News",
+      "title": "Two men held after British man's death in Pakistan",
+      "published": "2026-12-20T12:48:24+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "59134a8876486775": {
+      "source": "Al Jazeera",
+      "title": "India cricket board says funds recovered after bank cyberattack",
+      "published": "2026-12-20T13:01:20+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "5de67cfde5114fd5": {
+      "source": "Al Jazeera",
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "published": "2026-12-20T13:05:44+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "569c014d0dbcd880": {
+      "source": "BBC News",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "published": "2026-12-20T13:11:23+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "dd8350c9fb7a9be2": {
+      "source": "Al Jazeera",
+      "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+      "published": "2026-12-20T13:13:48+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "9cfa690849bfdc31": {
+      "source": "Al Jazeera",
+      "title": "Arsenal vs Manchester United LIVE: Premier League",
+      "published": "2026-12-20T13:24:25+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking",
+      "duplicate_of": "e2cf3cdf1a74fec9"
+    },
+    "f7a4e43ef1af9ac9": {
+      "source": "BBC News",
+      "title": "William drags Christmas tree as family laugh in festive photos",
+      "published": "2026-12-20T13:33:23+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "21cb4b4664bf0496": {
+      "source": "BBC News",
+      "title": "Snow is on the way - but will it last until Christmas?",
+      "published": "2026-12-20T13:34:53+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "15947d362bfd0abe": {
+      "source": "Al Jazeera",
+      "title": "US border security chief vows to ramp up ICE arrests next year",
+      "published": "2026-12-20T13:35:36+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "d578cc1907bebeaf": {
+      "source": "Al Jazeera",
+      "title": "Fire kills furniture factory workers in India",
+      "published": "2026-12-20T14:04:24+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "d11b8634503ffbe3": {
+      "source": "BBC News",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "published": "2026-12-20T14:38:23+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
+      "category": "breaking"
+    },
+    "47f6e141c0d80837": {
+      "source": "BBC News",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "published": "2026-12-20T14:42:11+00:00",
+      "first_seen": "2026-12-21T00:59:13.496072+10:00",
       "category": "breaking"
     }
   }

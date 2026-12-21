@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-21T04:00:46.735889+00:00",
+  "last_gdelt_attempt": "2026-12-21T06:01:08.166933+00:00",
   "article_store": {
     "affa07ea95822ef7": {
       "source": "Al Jazeera",
@@ -20260,6 +20260,55 @@
       "published": "2026-12-20T23:36:03+00:00",
       "first_seen": "2026-12-21T14:01:20.669458+10:00",
       "category": "football"
+    },
+    "cbc354ee10e0244f": {
+      "source": "Al Jazeera",
+      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+      "published": "2026-12-21T04:34:18+00:00",
+      "first_seen": "2026-12-21T16:01:29.558845+10:00",
+      "category": "breaking"
+    },
+    "00631f7f3f2292a9": {
+      "source": "Al Jazeera",
+      "title": "Israel suspected in Iranian scientist assassination",
+      "published": "2026-12-21T04:47:03+00:00",
+      "first_seen": "2026-12-21T16:01:29.558845+10:00",
+      "category": "breaking"
+    },
+    "8995cf349b8a298c": {
+      "source": "BBC News",
+      "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+      "published": "2026-12-21T04:50:40+00:00",
+      "first_seen": "2026-12-21T16:01:29.558845+10:00",
+      "category": "breaking"
+    },
+    "bc5701934997dcf8": {
+      "source": "BBC News",
+      "title": "European investigators to arrive in Serbia to help establish cause of deadly explosion",
+      "published": "2026-12-21T05:14:59+00:00",
+      "first_seen": "2026-12-21T16:01:29.558845+10:00",
+      "category": "breaking"
+    },
+    "82ea22e7cfa17bc2": {
+      "source": "Al Jazeera",
+      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+      "published": "2026-12-21T05:20:53+00:00",
+      "first_seen": "2026-12-21T16:01:29.558845+10:00",
+      "category": "breaking"
+    },
+    "9814154575026297": {
+      "source": "BBC News",
+      "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
+      "published": "2026-12-21T05:35:00+00:00",
+      "first_seen": "2026-12-21T16:01:29.558845+10:00",
+      "category": "breaking"
+    },
+    "bfdf54734009609b": {
+      "source": "Al Jazeera",
+      "title": "Judge gets emotional freeing man wrongly jailed for 16 years",
+      "published": "2026-12-21T05:39:29+00:00",
+      "first_seen": "2026-12-21T16:01:29.558845+10:00",
+      "category": "breaking"
     }
   }
 }

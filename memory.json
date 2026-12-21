@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-21T01:43:50.921356+00:00",
+  "last_gdelt_attempt": "2026-12-21T04:00:46.735889+00:00",
   "article_store": {
     "affa07ea95822ef7": {
       "source": "Al Jazeera",
@@ -19827,6 +19827,439 @@
       "published": "2026-12-21T01:19:57+00:00",
       "first_seen": "2026-12-21T11:44:15.236266+10:00",
       "category": "breaking"
+    },
+    "946ea14af4a0b322": {
+      "source": "Al Jazeera",
+      "title": "US Senate passes chip export controls amid Nvidia scandal",
+      "published": "2026-12-21T01:46:28+00:00",
+      "first_seen": "2026-12-21T14:01:13.335875+10:00",
+      "category": "breaking"
+    },
+    "70fb4cc42b9577a4": {
+      "source": "BBC News",
+      "title": "The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'",
+      "published": "2026-12-21T01:55:08+00:00",
+      "first_seen": "2026-12-21T14:01:13.335875+10:00",
+      "category": "breaking"
+    },
+    "d86efac8a6097b03": {
+      "source": "BBC News",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "published": "2026-12-21T02:10:32+00:00",
+      "first_seen": "2026-12-21T14:01:13.335875+10:00",
+      "category": "breaking"
+    },
+    "7b0a8b7aca4997c3": {
+      "source": "Al Jazeera",
+      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "published": "2026-12-21T02:25:07+00:00",
+      "first_seen": "2026-12-21T14:01:13.335875+10:00",
+      "category": "breaking"
+    },
+    "2ed893f8fd79d91a": {
+      "source": "BBC News",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "published": "2026-12-21T02:48:47+00:00",
+      "first_seen": "2026-12-21T14:01:13.335875+10:00",
+      "category": "breaking"
+    },
+    "06382e88b5510634": {
+      "source": "Al Jazeera",
+      "title": "OpenAI says it paused use of model after it began training \u2018daughter\u2019",
+      "published": "2026-12-21T03:03:25+00:00",
+      "first_seen": "2026-12-21T14:01:13.335875+10:00",
+      "category": "breaking"
+    },
+    "8b30c584d051e754": {
+      "source": "Al Jazeera",
+      "title": "Copper mine in Chile still spilling contaminated water into river",
+      "published": "2026-12-21T03:15:23+00:00",
+      "first_seen": "2026-12-21T14:01:13.335875+10:00",
+      "category": "breaking"
+    },
+    "9242340efcfc538d": {
+      "source": "Al Jazeera",
+      "title": "The giant winter waves of Nazare, Portugal are back",
+      "published": "2026-12-21T03:19:13+00:00",
+      "first_seen": "2026-12-21T14:01:13.335875+10:00",
+      "category": "breaking"
+    },
+    "c7420605b3dd3c0a": {
+      "source": "Al Jazeera",
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "published": "2026-12-21T03:41:30+00:00",
+      "first_seen": "2026-12-21T14:01:13.335875+10:00",
+      "category": "breaking"
+    },
+    "014f4954c2e61f9c": {
+      "source": "ABC News",
+      "title": "Retired octogenarian accountant enjoys second innings driving bobcats",
+      "published": "2026-12-20T23:13:50+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "3e4ecea5a61984f2": {
+      "source": "ABC News",
+      "title": "Live: Clayton dismissed in bizarre scenes as Black Caps hunt famous win",
+      "published": "2026-12-21T00:00:31+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "b022ed52cd7dcc92": {
+      "source": "ABC News",
+      "title": "Inside the dangerous missions to evacuate Ukraine's civilians",
+      "published": "2026-12-21T00:16:53+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "5907c8cd8f9b7f70": {
+      "source": "ABC News",
+      "title": "Woman fatally stabbed in Melbourne's west",
+      "published": "2026-12-21T00:18:44+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "a6a970536b3cebe2": {
+      "source": "ABC News",
+      "title": "Underworld figure Mick Gatto charged with fraud, weapons offences",
+      "published": "2026-12-21T00:23:47+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "2631fabceb171c89": {
+      "source": "SMH",
+      "title": "The walls are closing in on the global economy",
+      "published": "2026-12-21T00:58:47+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "119fdcec47c46372": {
+      "source": "The Age",
+      "title": "The walls are closing in on the global economy",
+      "published": "2026-12-21T00:58:47+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "2631fabceb171c89"
+    },
+    "00e8942d03303e70": {
+      "source": "ABC News",
+      "title": "Russia behind Serbia's deadly factory blasts, US intelligence finds",
+      "published": "2026-12-21T00:58:53+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "594602771abfb81d": {
+      "source": "SMH",
+      "title": "Dozens of Qantas flights cancelled as pilots\u2019 work ban disrupts Christmas travel",
+      "published": "2026-12-21T00:59:26+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "ac780fe37106bfe9": {
+      "source": "The Age",
+      "title": "Dozens of Qantas flights cancelled as pilots\u2019 work ban disrupts Christmas travel",
+      "published": "2026-12-21T00:59:26+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "594602771abfb81d"
+    },
+    "2d7c009f42fd40d2": {
+      "source": "SMH",
+      "title": "The Fifth Province",
+      "published": "2026-12-21T01:02:22+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "f96bedc84aea60b2": {
+      "source": "The Age",
+      "title": "The Fifth Province",
+      "published": "2026-12-21T01:02:22+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "d1d2189a9d249d50": {
+      "source": "ABC News",
+      "title": "Taiwanese lychees could extend summer harvest",
+      "published": "2026-12-21T01:02:41+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "1a496524457c3d35": {
+      "source": "SMH",
+      "title": "Tedesco re-signs with Roosters",
+      "published": "2026-12-21T01:02:47+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "570c7b3addb1cbff": {
+      "source": "The Age",
+      "title": "Tedesco re-signs with Roosters",
+      "published": "2026-12-21T01:02:47+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "1a496524457c3d35"
+    },
+    "9421449af4dced54": {
+      "source": "ABC News",
+      "title": "Roosters captain Tedesco signs contract extension",
+      "published": "2026-12-21T01:13:59+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "47f5aeb3b1090fb4": {
+      "source": "SMH",
+      "title": "New CCTV shows Aussie tourist on day of disappearance",
+      "published": "2026-12-21T01:18:08+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "ef850ed6492e68e5": {
+      "source": "The Age",
+      "title": "New CCTV shows Aussie tourist on day of disappearance",
+      "published": "2026-12-21T01:18:08+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "47f5aeb3b1090fb4"
+    },
+    "f2414af726cfe51b": {
+      "source": "SMH",
+      "title": "Black Caps star misses 'crucial' catch",
+      "published": "2026-12-21T01:18:30+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "a20bd785c97a3dc4": {
+      "source": "The Age",
+      "title": "Black Caps star misses 'crucial' catch",
+      "published": "2026-12-21T01:18:30+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "f2414af726cfe51b"
+    },
+    "d61efc25d9352044": {
+      "source": "SMH",
+      "title": "Aguia pivots to Brazilian phosphate with $10M Colombian gold deal",
+      "published": "2026-12-21T01:23:10+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "034a2baa46338dd6": {
+      "source": "The Age",
+      "title": "Aguia pivots to Brazilian phosphate with $10M Colombian gold deal",
+      "published": "2026-12-21T01:23:10+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "d61efc25d9352044"
+    },
+    "1e7f35faa3e0101c": {
+      "source": "ABC News",
+      "title": "Alleged mistreatment of Tasmanian racing animals referred for investigation",
+      "published": "2026-12-21T01:27:32+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "55ffc7df21c4aa91": {
+      "source": "SMH",
+      "title": "ICAC investigates alleged fraud at Canterbury-Bankstown Council",
+      "published": "2026-12-21T01:32:17+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "7884a7bf949dc41c": {
+      "source": "The Age",
+      "title": "ICAC investigates alleged fraud at Canterbury-Bankstown Council",
+      "published": "2026-12-21T01:32:17+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "55ffc7df21c4aa91"
+    },
+    "344a2ad201553567": {
+      "source": "ABC News",
+      "title": "Spinner joins growing Australian Test injury list",
+      "published": "2026-12-21T01:55:21+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "51c0111db557a7e7": {
+      "source": "ABC News",
+      "title": "Ryan Bayldon-Lumsden acquitted of stepfather's murder",
+      "published": "2026-12-21T01:59:01+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "e714c7eb1e6098b5": {
+      "source": "ABC News",
+      "title": "How to lock down your money in preparation for a cyber attack",
+      "published": "2026-12-21T02:00:41+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "f36506d2124e9cc0": {
+      "source": "ABC News",
+      "title": "Five no-bake desserts worthy of the Christmas table",
+      "published": "2026-12-21T02:13:25+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "38622c8e30760e69": {
+      "source": "ABC News",
+      "title": "Man admits to killing woman who disappeared 24 years ago",
+      "published": "2026-12-21T02:17:45+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "54ccf1cdd5a479f7": {
+      "source": "SMH",
+      "title": "Thousands rally against government's plan to scrap historic First Nations treaty",
+      "published": "2026-12-21T02:23:42+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "fe7396823682e9ad": {
+      "source": "The Age",
+      "title": "Thousands rally against government's plan to scrap historic First Nations treaty",
+      "published": "2026-12-21T02:23:42+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "54ccf1cdd5a479f7"
+    },
+    "e97c2575b239146d": {
+      "source": "ABC News",
+      "title": "Apprentice cooks, bakers and butchers win temporary wage subsidy reprieve",
+      "published": "2026-12-21T02:57:55+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "5356cda2044fb621": {
+      "source": "ABC News",
+      "title": "Consumer groups 'blindsided' by government decision to delay scam obligations",
+      "published": "2026-12-21T03:07:13+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "ec0113c3e9c93ac2": {
+      "source": "SMH",
+      "title": "TMK Energy finishes year with record-setting Mongolian gas well",
+      "published": "2026-12-21T03:07:57+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "0853782b79cfcff1": {
+      "source": "The Age",
+      "title": "TMK Energy finishes year with record-setting Mongolian gas well",
+      "published": "2026-12-21T03:07:57+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "ec0113c3e9c93ac2"
+    },
+    "f060130b075c5801": {
+      "source": "SMH",
+      "title": "Head bowled after reaching fifty",
+      "published": "2026-12-21T03:08:25+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "7df2ef9cb0d5acee": {
+      "source": "The Age",
+      "title": "Head bowled after reaching fifty",
+      "published": "2026-12-21T03:08:25+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "f060130b075c5801"
+    },
+    "2281f06dcb02d064": {
+      "source": "ABC News",
+      "title": "Couple banned after trying to hide their ownership of NDIS business",
+      "published": "2026-12-21T03:08:35+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "99abecf5ab3bc104": {
+      "source": "SMH",
+      "title": "Manhattan reshapes board ahead of Canadian gold drill blitz",
+      "published": "2026-12-21T03:12:04+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "2e2836ce585236b9": {
+      "source": "The Age",
+      "title": "Manhattan reshapes board ahead of Canadian gold drill blitz",
+      "published": "2026-12-21T03:12:04+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "99abecf5ab3bc104"
+    },
+    "10e6f9c08d9e5eb8": {
+      "source": "SMH",
+      "title": "Swan Valley restaurant fined $365,000 after flies, cockroaches found in dirty kitchen",
+      "published": "2026-12-21T03:18:51+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "e31b997641917ffd": {
+      "source": "The Age",
+      "title": "Swan Valley restaurant fined $365,000 after flies, cockroaches found in dirty kitchen",
+      "published": "2026-12-21T03:18:51+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "10e6f9c08d9e5eb8"
+    },
+    "795dcce71697594d": {
+      "source": "ABC News",
+      "title": "Failure to fit a $10 sticker could cost WA EV owners $800 from 2027",
+      "published": "2026-12-21T03:27:08+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "63505516e154d2c7": {
+      "source": "SMH",
+      "title": "Adelaide Test day five live updates: Test to go down to wire after Kiwis roar back; fresh injury gives Lyon hope of return",
+      "published": "2026-12-21T03:34:45+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "ed29731fb0dafc11": {
+      "source": "The Age",
+      "title": "Adelaide Test day five live updates: Test to go down to wire after Kiwis roar back; fresh injury gives Lyon hope of return",
+      "published": "2026-12-21T03:34:45+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia",
+      "duplicate_of": "63505516e154d2c7"
+    },
+    "4be429bb655cb24b": {
+      "source": "ABC News",
+      "title": "Lack of dogs sees support for new greyhound track withdrawn",
+      "published": "2026-12-21T03:44:59+00:00",
+      "first_seen": "2026-12-21T14:01:13.896315+10:00",
+      "category": "australia"
+    },
+    "1bac3453f265c5f4": {
+      "source": "Kicker",
+      "title": "Trotz sehenswerter Kombination: Neapel gibt zwei F\u00fchrungen her",
+      "published": "2026-12-20T22:54:25+00:00",
+      "first_seen": "2026-12-21T14:01:20.669458+10:00",
+      "category": "football"
+    },
+    "8906c1253d3dc76b": {
+      "source": "Kicker",
+      "title": "Schleusener erleichtert: \"Mussten in letzter Zeit viel Schei\u00dfe fressen\"",
+      "published": "2026-12-20T23:13:35+00:00",
+      "first_seen": "2026-12-21T14:01:20.669458+10:00",
+      "category": "football"
+    },
+    "38603492fe164d98": {
+      "source": "Kicker",
+      "title": "Blessin: \"Jeder, der da mitziehen will, kann das gerne machen\"",
+      "published": "2026-12-20T23:31:48+00:00",
+      "first_seen": "2026-12-21T14:01:20.669458+10:00",
+      "category": "football"
+    },
+    "2abf5ee3133920b5": {
+      "source": "Kicker",
+      "title": "Schleusener steht zweimal goldrichtig: D\u00fcsseldorf siegt gegen Essen",
+      "published": "2026-12-20T23:36:03+00:00",
+      "first_seen": "2026-12-21T14:01:20.669458+10:00",
+      "category": "football"
     }
   }
 }

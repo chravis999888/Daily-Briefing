@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-22T05:37:57.923376+00:00",
+  "last_gdelt_attempt": "2026-12-22T09:43:11.636193+00:00",
   "article_store": {
     "5b823f234b252fc7": {
       "source": "BBC News",
@@ -20747,6 +20747,83 @@
       "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
       "published": "2026-12-22T06:15:16+00:00",
       "first_seen": "2026-12-22T16:55:19.185887+10:00",
+      "category": "breaking"
+    },
+    "9a79dd29e698e6d7": {
+      "source": "Al Jazeera",
+      "title": "Are Israel\u2019s far-right media outlets and Nation State Law under attack?",
+      "published": "2026-12-22T07:02:18+00:00",
+      "first_seen": "2026-12-22T19:43:40.130237+10:00",
+      "category": "breaking"
+    },
+    "b9c6e01e47616772": {
+      "source": "Al Jazeera",
+      "title": "As the AfD enters power, some in eastern Germany organise to resist",
+      "published": "2026-12-22T07:05:48+00:00",
+      "first_seen": "2026-12-22T19:43:40.130237+10:00",
+      "category": "breaking"
+    },
+    "f05ab48350c230d7": {
+      "source": "BBC News",
+      "title": "On the front line of the fight to stop Ebola spreading in DR Congo",
+      "published": "2026-12-22T07:35:32+00:00",
+      "first_seen": "2026-12-22T19:43:40.130237+10:00",
+      "category": "breaking"
+    },
+    "e6f6a82520f54d1c": {
+      "source": "Al Jazeera",
+      "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+      "published": "2026-12-22T07:43:20+00:00",
+      "first_seen": "2026-12-22T19:43:40.130237+10:00",
+      "category": "breaking"
+    },
+    "39b4389eb97bb5da": {
+      "source": "Al Jazeera",
+      "title": "MERS cases confirmed in China: Here\u2019s what you need to know",
+      "published": "2026-12-22T07:55:59+00:00",
+      "first_seen": "2026-12-22T19:43:40.130237+10:00",
+      "category": "breaking"
+    },
+    "bfb310df25ab776e": {
+      "source": "Al Jazeera",
+      "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+      "published": "2026-12-22T08:14:20+00:00",
+      "first_seen": "2026-12-22T19:43:40.130237+10:00",
+      "category": "breaking"
+    },
+    "36cd49f31bfb862a": {
+      "source": "Al Jazeera",
+      "title": "The German government risks losing the public on foreign policy",
+      "published": "2026-12-22T08:18:29+00:00",
+      "first_seen": "2026-12-22T19:43:40.130237+10:00",
+      "category": "breaking"
+    },
+    "780e56b8c616d5d5": {
+      "source": "BBC News",
+      "title": "UK government borrows less than expected in November",
+      "published": "2026-12-22T08:59:14+00:00",
+      "first_seen": "2026-12-22T19:43:40.130237+10:00",
+      "category": "breaking"
+    },
+    "43cb96a0cb39e47e": {
+      "source": "Al Jazeera",
+      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+      "published": "2026-12-22T09:07:35+00:00",
+      "first_seen": "2026-12-22T19:43:40.130237+10:00",
+      "category": "breaking"
+    },
+    "613ac3428159d8fe": {
+      "source": "BBC News",
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "published": "2026-12-22T09:12:49+00:00",
+      "first_seen": "2026-12-22T19:43:40.130237+10:00",
+      "category": "breaking"
+    },
+    "f8cb74661556e6ec": {
+      "source": "BBC News",
+      "title": "Rape charity 'inundated' with calls after Joanne Young case",
+      "published": "2026-12-22T09:42:03+00:00",
+      "first_seen": "2026-12-22T19:43:40.130237+10:00",
       "category": "breaking"
     }
   }

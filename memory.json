@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-22T20:13:00.383578+00:00",
+  "last_gdelt_attempt": "2026-12-22T23:37:23.774317+00:00",
   "article_store": {
     "15995bd2c65f8ab0": {
       "source": "BBC News",
@@ -22276,6 +22276,76 @@
       "title": "Father tries to build a life in Spain after Israel killed his wife and son",
       "published": "2026-12-22T21:31:52+00:00",
       "first_seen": "2026-12-23T07:37:31.977091+10:00",
+      "category": "breaking"
+    },
+    "b703cd4e06b869e3": {
+      "source": "BBC News",
+      "title": "Teenager found with fatal stab wounds after crash",
+      "published": "2026-12-22T17:14:37+00:00",
+      "first_seen": "2026-12-23T09:37:54.427798+10:00",
+      "category": "breaking"
+    },
+    "4be4325f27cc247e": {
+      "source": "Al Jazeera",
+      "title": "Maradona\u2019s medical team sentenced over football legend\u2019s death",
+      "published": "2026-12-22T21:34:26+00:00",
+      "first_seen": "2026-12-23T09:37:54.427798+10:00",
+      "category": "breaking"
+    },
+    "2c7d9ef3239776b6": {
+      "source": "BBC News",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "published": "2026-12-22T21:44:53+00:00",
+      "first_seen": "2026-12-23T09:37:54.427798+10:00",
+      "category": "breaking"
+    },
+    "4ee4a4938eca3c5e": {
+      "source": "BBC News",
+      "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+      "published": "2026-12-22T21:55:49+00:00",
+      "first_seen": "2026-12-23T09:37:54.427798+10:00",
+      "category": "breaking"
+    },
+    "88970e045ed29aa7": {
+      "source": "Al Jazeera",
+      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+      "published": "2026-12-22T22:06:12+00:00",
+      "first_seen": "2026-12-23T09:37:54.427798+10:00",
+      "category": "breaking"
+    },
+    "60884c0dbeec119f": {
+      "source": "Al Jazeera",
+      "title": "Mexico\u2019s president condemns death of another Mexican in US ICE custody",
+      "published": "2026-12-22T22:13:39+00:00",
+      "first_seen": "2026-12-23T09:37:54.427798+10:00",
+      "category": "breaking"
+    },
+    "e1343441ccc2d6fe": {
+      "source": "Al Jazeera",
+      "title": "Crane falls onto six-storey apartment building in Istanbul",
+      "published": "2026-12-22T22:17:06+00:00",
+      "first_seen": "2026-12-23T09:37:54.427798+10:00",
+      "category": "breaking"
+    },
+    "9a9e74c7b6e2da62": {
+      "source": "Al Jazeera",
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "published": "2026-12-22T22:36:31+00:00",
+      "first_seen": "2026-12-23T09:37:54.427798+10:00",
+      "category": "breaking"
+    },
+    "34c3310e20b92aac": {
+      "source": "Al Jazeera",
+      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "published": "2026-12-22T22:55:17+00:00",
+      "first_seen": "2026-12-23T09:37:54.427798+10:00",
+      "category": "breaking"
+    },
+    "0c157e748c2899f2": {
+      "source": "BBC News",
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "published": "2026-12-22T23:17:10+00:00",
+      "first_seen": "2026-12-23T09:37:54.427798+10:00",
       "category": "breaking"
     }
   }

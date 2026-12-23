@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-23T14:31:56.354196+00:00",
+  "last_gdelt_attempt": "2026-12-23T17:01:11.234335+00:00",
   "article_store": {
     "493b65cd8820f49d": {
       "source": "BBC News",
@@ -21802,6 +21802,620 @@
       "published": "2026-12-23T14:16:50+00:00",
       "first_seen": "2026-12-24T00:32:18.516586+10:00",
       "category": "breaking"
+    },
+    "037e5eb888f2a904": {
+      "source": "BBC News",
+      "title": "Final supermoon of 2026 to brighten UK skies tonight",
+      "published": "2026-12-23T09:18:38+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "ef296cd9c7804c5e": {
+      "source": "Al Jazeera",
+      "title": "Man United\u2019s Lammens says Forest game is \u2018most important of our lives\u2019",
+      "published": "2026-12-23T14:27:33+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "d0165fbc0701e002": {
+      "source": "Al Jazeera",
+      "title": "Argentine president mocks opposition members of parliament",
+      "published": "2026-12-23T14:39:57+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "136d3fb2f2cc9651": {
+      "source": "Al Jazeera",
+      "title": "Ukrainians shelter in Kyiv\u2019s metro station before Christmas ceasefire",
+      "published": "2026-12-23T15:03:08+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "df49da93583df679": {
+      "source": "Al Jazeera",
+      "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
+      "published": "2026-12-23T15:05:33+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "0b592b51e6e64fd4": {
+      "source": "BBC News",
+      "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+      "published": "2026-12-23T15:16:52+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "23b11b4b43fb6e8a": {
+      "source": "Al Jazeera",
+      "title": "Chelsea\u2019s Cole Palmer has home burgled during Premier League game",
+      "published": "2026-12-23T15:35:54+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "f053349c1fd746d1": {
+      "source": "Al Jazeera",
+      "title": "Iran\u2019s strategy for a wider war and building economic resilience",
+      "published": "2026-12-23T15:43:05+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "1b8983c5447236ff": {
+      "source": "Al Jazeera",
+      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+      "published": "2026-12-23T15:52:23+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "0eb6880bf0b0df8d": {
+      "source": "BBC News",
+      "title": "Man jailed after abuse victim signalled stranger",
+      "published": "2026-12-23T16:06:58+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "eb8f489f23cb4035": {
+      "source": "Al Jazeera",
+      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+      "published": "2026-12-23T16:12:58+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "9823e85d285c9816": {
+      "source": "BBC News",
+      "title": "Medals stolen from ex armed forces minister's home",
+      "published": "2026-12-23T16:57:04+00:00",
+      "first_seen": "2026-12-24T03:01:41.809120+10:00",
+      "category": "breaking"
+    },
+    "7b3edffc16504ded": {
+      "source": "SMH",
+      "title": "When baking a Christmas cake, brandy is essential (for the cook)",
+      "published": "2026-12-23T08:30:00+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "58299ec89e2a7ddf": {
+      "source": "SMH",
+      "title": "Whistleblower says crucial Sydney utility at risk of hacking",
+      "published": "2026-12-23T08:30:00+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "e7a5b9670f6de9fa": {
+      "source": "The Age",
+      "title": "When baking a Christmas cake, brandy is essential (for the cook)",
+      "published": "2026-12-23T08:30:00+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "7b3edffc16504ded"
+    },
+    "64b5e6d462715447": {
+      "source": "The Age",
+      "title": "Whistleblower says crucial Sydney utility at risk of hacking",
+      "published": "2026-12-23T08:30:00+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "58299ec89e2a7ddf"
+    },
+    "f4607831f78475e5": {
+      "source": "SMH",
+      "title": "Tributes flow for young security guard killed at Adelaide MotoGP worksite",
+      "published": "2026-12-23T08:53:27+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "63ec39da617ce6c5": {
+      "source": "The Age",
+      "title": "Tributes flow for young security guard killed at Adelaide MotoGP worksite",
+      "published": "2026-12-23T08:53:27+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "f4607831f78475e5"
+    },
+    "77e56bccd041410f": {
+      "source": "ABC News",
+      "title": "Dead beached whale likely to be rare species",
+      "published": "2026-12-23T08:58:55+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "9b45c1d9d68b2bb9": {
+      "source": "The Age",
+      "title": "Treaty is not something that can be kicked around",
+      "published": "2026-12-23T09:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "01214935f8e874ac": {
+      "source": "SMH",
+      "title": "Tens of thousands of staff, a dozen patients caught in new data leaks",
+      "published": "2026-12-23T09:53:49+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "baae492d7266852f": {
+      "source": "The Age",
+      "title": "Tens of thousands of staff, a dozen patients caught in new data leaks",
+      "published": "2026-12-23T09:53:49+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "01214935f8e874ac"
+    },
+    "0fe3934ce3fd6119": {
+      "source": "SMH",
+      "title": "When the best man gets busted",
+      "published": "2026-12-23T10:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "58c4c82d958f56e0": {
+      "source": "The Age",
+      "title": "When the best man gets busted",
+      "published": "2026-12-23T10:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "0fe3934ce3fd6119"
+    },
+    "fb462c694190151d": {
+      "source": "SMH",
+      "title": "Two teenagers charged over \u2018cold-blooded execution-style murder\u2019 in Sydney pub",
+      "published": "2026-12-23T10:02:35+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "103835c831bd5187": {
+      "source": "The Age",
+      "title": "Two teenagers charged over \u2018cold-blooded execution-style murder\u2019 in Sydney pub",
+      "published": "2026-12-23T10:02:35+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "fb462c694190151d"
+    },
+    "62e4f3ed28398755": {
+      "source": "SMH",
+      "title": "Couple in induced coma after fire destroys Perth home",
+      "published": "2026-12-23T10:18:50+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "162e94443ce5a96e": {
+      "source": "The Age",
+      "title": "Couple in induced coma after fire destroys Perth home",
+      "published": "2026-12-23T10:18:50+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "62e4f3ed28398755"
+    },
+    "1666263d1deeb09f": {
+      "source": "SMH",
+      "title": "Cartoons of the week",
+      "published": "2026-12-23T10:43:01+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "47f9bdfa980bec49": {
+      "source": "The Age",
+      "title": "Cartoons of the week",
+      "published": "2026-12-23T10:43:01+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "41754757ee52f5db": {
+      "source": "SMH",
+      "title": "Best of cartoons, December 24, 2026",
+      "published": "2026-12-23T10:53:44+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "394428e523d61c2e": {
+      "source": "The Age",
+      "title": "Best of cartoons, December 24, 2026",
+      "published": "2026-12-23T10:53:44+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "41754757ee52f5db"
+    },
+    "9ebf1e99ab273025": {
+      "source": "SMH",
+      "title": "New Israeli prime minister meets with Donald Trump in Florida",
+      "published": "2026-12-23T10:54:11+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "00cb7ba08ca4eac2": {
+      "source": "The Age",
+      "title": "New Israeli prime minister meets with Donald Trump in Florida",
+      "published": "2026-12-23T10:54:11+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "9ebf1e99ab273025"
+    },
+    "60cae6ca7366a634": {
+      "source": "SMH",
+      "title": "Superquiz, Thursday, December 24",
+      "published": "2026-12-23T12:59:00+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "738dd8999ab03bd0": {
+      "source": "The Age",
+      "title": "Superquiz, Thursday, December 24",
+      "published": "2026-12-23T12:59:00+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "60cae6ca7366a634"
+    },
+    "fb810997e4b47d90": {
+      "source": "SMH",
+      "title": "A forgotten river is now the new focus for Colombian tourism",
+      "published": "2026-12-23T13:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "f2eda40f4ca789e2": {
+      "source": "The Age",
+      "title": "A forgotten river is now the new focus for Colombian tourism",
+      "published": "2026-12-23T13:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "fb810997e4b47d90"
+    },
+    "5f4f73fe33c51990": {
+      "source": "ABC News",
+      "title": "NZ mayor vows to stop drinking after threatening reporter, but refuses to resign",
+      "published": "2026-12-23T13:22:33+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "d9a18b2c3606ec8f": {
+      "source": "ABC News",
+      "title": "Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire",
+      "published": "2026-12-23T14:09:49+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "31ab5ee11c178156": {
+      "source": "ABC News",
+      "title": "Retail faces double-edged sword as landscape changes ahead of Boxing Day sales",
+      "published": "2026-12-23T14:25:11+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "0a5cf22a02e46980": {
+      "source": "SMH",
+      "title": "Fitness influencer caught cheating at marathon in Taiwan",
+      "published": "2026-12-23T15:18:09+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia"
+    },
+    "e20cfb64b93fa136": {
+      "source": "The Age",
+      "title": "Fitness influencer caught cheating at marathon in Taiwan",
+      "published": "2026-12-23T15:18:09+00:00",
+      "first_seen": "2026-12-24T03:01:42.569321+10:00",
+      "category": "australia",
+      "duplicate_of": "0a5cf22a02e46980"
+    },
+    "39931d28742eaf53": {
+      "source": "ScienceDaily",
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "published": "2026-12-16T12:38:32+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "79de6b09cfb70157": {
+      "source": "Nature",
+      "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "8c5d57c79e5ab8d6": {
+      "source": "Nature",
+      "title": "Defective human somitogenesis in the absence of <i>HOX</i> genes",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "eeaf503a85a8d86f": {
+      "source": "Nature",
+      "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "7411edf738dfc42f": {
+      "source": "Nature",
+      "title": "Robotic telesurgery brings surgical expertise across continents",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "23d3fb2fc4adb636": {
+      "source": "Nature",
+      "title": "Improving our historical record",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "b3605351a0ce22f4": {
+      "source": "Nature",
+      "title": "\u2018Everybody could become a PI\u2019: Google research chief on how AI is changing science",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "dbb8905620170bf1": {
+      "source": "Nature",
+      "title": "AI can use smartwatch signals to detect high blood pressure",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "2f3ba945886eebe5": {
+      "source": "Nature",
+      "title": "PubPeer to pay moderators as numbers of comments climb",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "ca8b57c647a27d2d": {
+      "source": "Nature",
+      "title": "\u2018Molecular earthquakes\u2019 ripple through Earth\u2019s main methane-producing enzyme",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "1833c227da208f2d": {
+      "source": "Nature",
+      "title": "An increasing number of papers are citing articles that don\u2019t exist \u2014 and AI is to blame",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "626e031363c429eb": {
+      "source": "Nature",
+      "title": "Toxic TDP-43 protein rewrites the Alzheimer\u2019s script",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "25ac0a263ce889e4": {
+      "source": "Nature",
+      "title": "Lost in the machine: what AI still can\u2019t translate",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "44218d069f68c3cc": {
+      "source": "Nature",
+      "title": "Brain cells that insulate nerves can switch into a damaging state \u2014 and back again",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "9a31ac2501b2ab08": {
+      "source": "Nature",
+      "title": "Poor outcomes in colon cancer when tissue and cell state change together",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "9cf9e81a9baef3f3": {
+      "source": "Nature",
+      "title": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "ab82c91c08d70b42": {
+      "source": "Nature",
+      "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "d643859463890b16": {
+      "source": "Nature",
+      "title": "Versatile photonic integration of modulation-free stabilized lasers",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "ffddbe2cbdc0ad40": {
+      "source": "Nature",
+      "title": "Structure of active methyl-CoM reductase, Earth\u2019s main methane producer",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "ea75869004c63e9b": {
+      "source": "Nature",
+      "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "e978e25ed9bd4ea7": {
+      "source": "Nature",
+      "title": "A neural clock underlying an auditory memory",
+      "published": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "3f073920208f5c7d": {
+      "source": "PhysOrg",
+      "title": "Fish responders: How biologists saved a tiny endangered species after the Palisades Fire",
+      "published": "2026-12-23T12:00:03+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "f40521c0dc2c5ea6": {
+      "source": "PhysOrg",
+      "title": "Let it grow, let it grow, let it grow: Mistletoe genome claims Guinness World Records title",
+      "published": "2026-12-23T14:45:30+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "4ab865bfbabf9b88": {
+      "source": "PhysOrg",
+      "title": "Drought-tolerant variants discovered in Amazonian cacao trees",
+      "published": "2026-12-23T16:40:04+00:00",
+      "first_seen": "2026-12-24T03:01:44.959342+10:00",
+      "category": "archaeology"
+    },
+    "8e954f333b4d07c2": {
+      "source": "Kicker",
+      "title": "\"Haben sich sehr um mich bem\u00fcht\": Porath geht nach Osnabr\u00fcck",
+      "published": "2026-12-23T10:33:46+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "aa536d1620582649": {
+      "source": "Kicker",
+      "title": "Neuer KSC-Trainer best\u00e4tigt: Fink folgt auf Senft",
+      "published": "2026-12-23T11:18:52+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "b7772bb8cca4ae0a": {
+      "source": "Kicker",
+      "title": "Fr\u00fcherer Eintracht-Pr\u00e4sident Ohms ist tot",
+      "published": "2026-12-23T11:22:58+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "616eb756d0f97a7f": {
+      "source": "Kicker",
+      "title": "Die 1:0-Mannschaft spielt pl\u00f6tzlich 5:6",
+      "published": "2026-12-23T11:27:04+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "85a192e6fa75398f": {
+      "source": "Kicker",
+      "title": "Das sind die Zweitliga-Trainer der Saison 2026/27",
+      "published": "2026-12-23T11:29:52+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "0e76d6cfefd51876": {
+      "source": "Kicker",
+      "title": "Trier bef\u00f6rdert Wilde offiziell zum Cheftrainer",
+      "published": "2026-12-23T11:48:18+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "1b175efee602f719": {
+      "source": "Kicker",
+      "title": "H\u00fcrzelers Lobeshymne auf Vuskovic: \"Mentalit\u00e4t eines Champions\"",
+      "published": "2026-12-23T12:35:47+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "9ccd12479ea36ecb": {
+      "source": "Kicker",
+      "title": "Mexikanisches Finale stellt Zuschauer-Weltrekord auf",
+      "published": "2026-12-23T13:11:41+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "4698e737058f3edf": {
+      "source": "Kicker",
+      "title": "Als Fink f\u00fcr den KSC die Bayern aus dem Pokal schoss",
+      "published": "2026-12-23T13:33:15+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "81dfa688a06929f4": {
+      "source": "Kicker",
+      "title": "Die Trainer in der 3. Liga f\u00fcr die Saison 2026/27",
+      "published": "2026-12-23T14:10:13+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "eff325ef01e21957": {
+      "source": "Kicker",
+      "title": "\"Klare Handschrift\": Metaxas steigt bei Fortuna K\u00f6ln zum Chefcoach auf",
+      "published": "2026-12-23T14:40:02+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "5bd0605cd7aef1b1": {
+      "source": "Kicker",
+      "title": "Rettet Thorsten Fink den Karlsruher SC vor dem Abstieg?",
+      "published": "2026-12-23T14:52:17+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "c00906d45cde821d": {
+      "source": "Kicker",
+      "title": "Die Winter-Neuzug\u00e4nge der Zweitligisten im \u00dcberblick",
+      "published": "2026-12-23T15:08:26+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "9b535f944bf5462e": {
+      "source": "Kicker",
+      "title": "\"Flexibel einsetzbar\": Milojevic soll Heidenheims Defensive stabilisieren",
+      "published": "2026-12-23T15:12:12+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "bbb049b96db0fceb": {
+      "source": "Kicker",
+      "title": "Warum manche Torh\u00fcter Vaseline an den Torpfosten schmieren",
+      "published": "2026-12-23T15:13:39+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "fd3d4497a1e83bce": {
+      "source": "Kicker",
+      "title": "Tahs Kritik wegen Musiala: Bayern-Bosse \"k\u00f6nnten sich entschuldigen\"",
+      "published": "2026-12-23T15:57:16+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "9e6cf3c1c75c6fb6": {
+      "source": "Kicker",
+      "title": "Die Winter-Zug\u00e4nge der Drittligisten im \u00dcberblick",
+      "published": "2026-12-23T16:00:30+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "d3286affec378b61": {
+      "source": "Kicker",
+      "title": "Vereinslos seit Sommer: Bell Bell unterschreibt in Regensburg",
+      "published": "2026-12-23T16:33:19+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
+    },
+    "cf0c6478c0fbecc3": {
+      "source": "Kicker",
+      "title": "\"Einer der besten Trainer der Bundesliga\": Wehrle k\u00fcndigt Vertragsgespr\u00e4che mit Hoene\u00df an",
+      "published": "2026-12-23T16:41:50+00:00",
+      "first_seen": "2026-12-24T03:01:49.959999+10:00",
+      "category": "football"
     }
   }
 }

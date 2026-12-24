@@ -2089,43 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-24T19:46:24.107270+00:00",
+  "last_gdelt_attempt": "2026-12-24T23:10:20.204856+00:00",
   "article_store": {
-    "efa3ed92fbd0c663": {
-      "source": "Al Jazeera",
-      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-      "published": "2026-12-17T20:39:15+00:00",
-      "first_seen": "2026-12-18T08:22:05.215391+10:00",
-      "category": "breaking"
-    },
-    "c09af59830f14f40": {
-      "source": "Al Jazeera",
-      "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
-      "published": "2026-12-17T20:44:18+00:00",
-      "first_seen": "2026-12-18T08:22:05.215391+10:00",
-      "category": "breaking"
-    },
-    "4bc1e5435df23480": {
-      "source": "Al Jazeera",
-      "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-      "published": "2026-12-17T21:18:33+00:00",
-      "first_seen": "2026-12-18T08:22:05.215391+10:00",
-      "category": "breaking"
-    },
-    "61cf848765a6c1cc": {
-      "source": "Al Jazeera",
-      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
-      "published": "2026-12-17T21:46:18+00:00",
-      "first_seen": "2026-12-18T08:22:05.215391+10:00",
-      "category": "breaking"
-    },
-    "9374cdb7d994739d": {
-      "source": "BBC News",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "published": "2026-12-17T22:21:37+00:00",
-      "first_seen": "2026-12-18T08:22:05.215391+10:00",
-      "category": "breaking"
-    },
     "2752c02950d987ae": {
       "source": "Al Jazeera",
       "title": "Trump blasts Congress for overriding his Epstein files bill",
@@ -21531,6 +21496,20 @@
       "title": "The UN\u2019s blue helmets: Who risks their lives to keep the peace?",
       "published": "2026-12-24T21:29:16+00:00",
       "first_seen": "2026-12-25T07:44:55.931344+10:00",
+      "category": "breaking"
+    },
+    "339b0ec4fbb417ec": {
+      "source": "Al Jazeera",
+      "title": "What\u2019s behind the record $1 trillion US holiday shopping spree?",
+      "published": "2026-12-24T22:08:21+00:00",
+      "first_seen": "2026-12-25T09:10:41.221556+10:00",
+      "category": "breaking"
+    },
+    "641ac7d59d0e9960": {
+      "source": "BBC News",
+      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+      "published": "2026-12-24T22:28:24+00:00",
+      "first_seen": "2026-12-25T09:10:41.221556+10:00",
       "category": "breaking"
     }
   }

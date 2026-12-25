@@ -1,10 +1,10 @@
 # API Cost Summary
-_Updated 2026-12-25T19:42:40.997540+10:00 (AEST). USD is exact; AUD = USD x 1.55 (conversion only)._
+_Updated 2026-12-25T23:04:50.253509+10:00 (AEST). USD is exact; AUD = USD x 1.55 (conversion only)._
 
 - **Today (2026-12-25):** $0.0000 USD (A$0.0000) over 0 calls
 - **Month to date (2026-12):** $0.0000 USD (A$0.0000) over 0 calls
 - **Spend cap:** A$0.00 of A$15.00 used this month (0.0%), state: ok
-- **Calls skipped today:** 17 (category_off 0, cap 0, claude_disabled 17); month to date: 350 (category_off 0, cap 0, claude_disabled 350)
+- **Calls skipped today:** 20 (category_off 0, cap 0, claude_disabled 20); month to date: 353 (category_off 0, cap 0, claude_disabled 353)
 - **Wasted spend (truncated/empty) today:** $0.0000 USD (A$0.0000)
 - **Wasted spend month to date:** $0.0000 USD (A$0.0000)
 

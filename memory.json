@@ -2091,69 +2091,6 @@
   },
   "last_gdelt_attempt": "2026-12-25T22:01:40.375947+00:00",
   "article_store": {
-    "0d0943a4727c725b": {
-      "source": "BBC News",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "published": "2026-12-18T20:23:54+00:00",
-      "first_seen": "2026-12-19T08:56:45.231639+10:00",
-      "category": "breaking"
-    },
-    "e6add1f9ecd4c708": {
-      "source": "Al Jazeera",
-      "title": "\u2018We are one\u2019: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-      "published": "2026-12-18T21:29:35+00:00",
-      "first_seen": "2026-12-19T08:56:45.231639+10:00",
-      "category": "breaking"
-    },
-    "001c0c3c8a9d1376": {
-      "source": "Al Jazeera",
-      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-      "published": "2026-12-18T21:34:12+00:00",
-      "first_seen": "2026-12-19T08:56:45.231639+10:00",
-      "category": "breaking"
-    },
-    "6ff6bbb4e32bd58d": {
-      "source": "Al Jazeera",
-      "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-      "published": "2026-12-18T21:38:49+00:00",
-      "first_seen": "2026-12-19T08:56:45.231639+10:00",
-      "category": "breaking"
-    },
-    "cb6fbca2cac08ce9": {
-      "source": "Al Jazeera",
-      "title": "China launches new remote sensing satellite",
-      "published": "2026-12-18T22:02:14+00:00",
-      "first_seen": "2026-12-19T08:56:45.231639+10:00",
-      "category": "breaking"
-    },
-    "698c3bb1f2bb5ea3": {
-      "source": "Al Jazeera",
-      "title": "US government to extend Trump tariff refunds to small importers",
-      "published": "2026-12-18T22:14:40+00:00",
-      "first_seen": "2026-12-19T08:56:45.231639+10:00",
-      "category": "breaking"
-    },
-    "c79cc1165c6406c2": {
-      "source": "Al Jazeera",
-      "title": "How UNESCO\u2019s intangible heritage list became a political flashpoint",
-      "published": "2026-12-18T22:21:51+00:00",
-      "first_seen": "2026-12-19T08:56:45.231639+10:00",
-      "category": "breaking"
-    },
-    "5ed5bc84d5fa8ebe": {
-      "source": "BBC News",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "published": "2026-12-18T22:41:40+00:00",
-      "first_seen": "2026-12-19T08:56:45.231639+10:00",
-      "category": "breaking"
-    },
-    "61b8957d157637a3": {
-      "source": "BBC News",
-      "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
-      "published": "2026-12-18T22:46:45+00:00",
-      "first_seen": "2026-12-19T08:56:45.231639+10:00",
-      "category": "breaking"
-    },
     "d0216e34e07778ec": {
       "source": "Al Jazeera",
       "title": "Cuba\u2019s GDP collapses, US imposes new sanctions: What we know",
@@ -20221,6 +20158,289 @@
       "published": "2026-12-25T21:14:34+00:00",
       "first_seen": "2026-12-26T08:02:05.068382+10:00",
       "category": "breaking"
+    },
+    "0374755536467892": {
+      "source": "Al Jazeera",
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "published": "2026-12-25T21:58:09+00:00",
+      "first_seen": "2026-12-26T09:41:36.302339+10:00",
+      "category": "breaking"
+    },
+    "5919a39723629108": {
+      "source": "Al Jazeera",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "published": "2026-12-25T22:13:39+00:00",
+      "first_seen": "2026-12-26T09:41:36.302339+10:00",
+      "category": "breaking"
+    },
+    "dec38e8fa4139557": {
+      "source": "Al Jazeera",
+      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "published": "2026-12-25T23:08:46+00:00",
+      "first_seen": "2026-12-26T09:41:36.302339+10:00",
+      "category": "breaking"
+    },
+    "fb840d2cec620a4a": {
+      "source": "Al Jazeera",
+      "title": "AI Disaster Deadlines",
+      "published": "2026-12-25T23:31:32+00:00",
+      "first_seen": "2026-12-26T09:41:36.302339+10:00",
+      "category": "breaking"
+    },
+    "76beec4c113e8b67": {
+      "source": "ABC News",
+      "title": "Early shoppers trickle into Boxing Day sales after tough retail year",
+      "published": "2026-12-25T19:44:17+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "5f629433889c01ec": {
+      "source": "ABC News",
+      "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+      "published": "2026-12-25T19:59:46+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "98d050d0320884ba": {
+      "source": "ABC News",
+      "title": "Drag queen's circus skills and Australian roots shine on global stage",
+      "published": "2026-12-25T20:01:50+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "af316d48cb2b59f9": {
+      "source": "SMH",
+      "title": "Clean-up underway after wild NSW Christmas weather",
+      "published": "2026-12-25T20:56:25+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "b3e4482cba5f6968": {
+      "source": "SMH",
+      "title": "Australians to spend record amount in Boxing Day sales",
+      "published": "2026-12-25T20:56:25+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "da586b80361eb99e": {
+      "source": "The Age",
+      "title": "Clean-up underway after wild NSW Christmas weather",
+      "published": "2026-12-25T20:56:25+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia",
+      "duplicate_of": "af316d48cb2b59f9"
+    },
+    "7ba534d689c86753": {
+      "source": "The Age",
+      "title": "Australians to spend record amount in Boxing Day sales",
+      "published": "2026-12-25T20:56:25+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia",
+      "duplicate_of": "b3e4482cba5f6968"
+    },
+    "b023162ee57cdea7": {
+      "source": "ABC News",
+      "title": "The year that showed Peter Malinauskas is no longer invincible",
+      "published": "2026-12-25T21:00:24+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "d6698da8d25a7f47": {
+      "source": "ABC News",
+      "title": "Late slip on advertising stickers costs Kings on Christmas Day",
+      "published": "2026-12-25T21:00:55+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "84b26e3c5f472472": {
+      "source": "SMH",
+      "title": "King Charles warns of AI rise in Christmas message",
+      "published": "2026-12-25T21:02:43+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "de65e7d868cb7a0d": {
+      "source": "The Age",
+      "title": "King Charles warns of AI rise in Christmas message",
+      "published": "2026-12-25T21:02:43+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia",
+      "duplicate_of": "84b26e3c5f472472"
+    },
+    "a9fbe59291578fd3": {
+      "source": "ABC News",
+      "title": "What to know about the three-week closure of Brisbane's Story Bridge",
+      "published": "2026-12-25T21:05:11+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "9c7644ade04ae7ad": {
+      "source": "ABC News",
+      "title": "ACT's most popular girl's name appeared for the first time this year",
+      "published": "2026-12-25T21:15:25+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "1a0de1035694555f": {
+      "source": "ABC News",
+      "title": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW",
+      "published": "2026-12-25T21:24:17+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "6e2abe750bfa9bc4": {
+      "source": "SMH",
+      "title": "Finland says it shot down \u2018likely\u2019 Russian cruise missile, reports new airspace violation",
+      "published": "2026-12-25T22:02:30+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "244f50a4b04262a2": {
+      "source": "The Age",
+      "title": "Finland says it shot down \u2018likely\u2019 Russian cruise missile, reports new airspace violation",
+      "published": "2026-12-25T22:02:30+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia",
+      "duplicate_of": "6e2abe750bfa9bc4"
+    },
+    "21f0a4c5fadb7dd2": {
+      "source": "SMH",
+      "title": "Australia makes four changes for Boxing Day",
+      "published": "2026-12-25T22:13:04+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "c3635b3890d140a9": {
+      "source": "The Age",
+      "title": "Australia makes four changes for Boxing Day",
+      "published": "2026-12-25T22:13:04+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia",
+      "duplicate_of": "21f0a4c5fadb7dd2"
+    },
+    "6c53613ecbc5e2d3": {
+      "source": "SMH",
+      "title": "\u2018Where\u2019s our cut?\u2019 The northern Sydney suburb at the epicentre of NSW\u2019s data centre boom",
+      "published": "2026-12-25T22:30:00+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "6e9876220ee3c9c0": {
+      "source": "SMH",
+      "title": "How a 2003 Panthers VHS tape sparked the fight for survival of rugby league in Ukraine",
+      "published": "2026-12-25T22:30:00+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "3899d878b8744b2d": {
+      "source": "The Age",
+      "title": "\u2018Where\u2019s our cut?\u2019 The northern Sydney suburb at the epicentre of NSW\u2019s data centre boom",
+      "published": "2026-12-25T22:30:00+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia",
+      "duplicate_of": "6c53613ecbc5e2d3"
+    },
+    "9e40f647f667929b": {
+      "source": "The Age",
+      "title": "How a 2003 Panthers VHS tape sparked the fight for survival of rugby league in Ukraine",
+      "published": "2026-12-25T22:30:00+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia",
+      "duplicate_of": "6e9876220ee3c9c0"
+    },
+    "909303ac809d0a4b": {
+      "source": "SMH",
+      "title": "Police warn of shoplifting blitz after woman busted with boot full of booty",
+      "published": "2026-12-25T22:44:12+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "1d9c4283be7948bb": {
+      "source": "The Age",
+      "title": "Police warn of shoplifting blitz after woman busted with boot full of booty",
+      "published": "2026-12-25T22:44:12+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia",
+      "duplicate_of": "909303ac809d0a4b"
+    },
+    "e6799dbfd1bc1970": {
+      "source": "ABC News",
+      "title": "Live: Australia looks to respond against New Zealand as Boxing Day Test begins",
+      "published": "2026-12-25T22:51:52+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "4160921c1d4abfbb": {
+      "source": "ABC News",
+      "title": "Melbourne to Hobart yacht race cancelled due to dangerous weather",
+      "published": "2026-12-25T22:52:10+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "132f30ba9a34eff4": {
+      "source": "SMH",
+      "title": "\u2018Massive disruption\u2019: China hits Trump with unusually aggressive warning over US chip law",
+      "published": "2026-12-25T22:58:45+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "def760867b78eec6": {
+      "source": "The Age",
+      "title": "\u2018Massive disruption\u2019: China hits Trump with unusually aggressive warning over US chip law",
+      "published": "2026-12-25T22:58:45+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia",
+      "duplicate_of": "132f30ba9a34eff4"
+    },
+    "e69339ff821b7b09": {
+      "source": "SMH",
+      "title": "Australia vs NZ third Test LIVE: NZ wins the toss, puts Aussies into bat; Boxing Day cricket returns to the MCG",
+      "published": "2026-12-25T23:02:26+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia"
+    },
+    "97496f2c0343aa1d": {
+      "source": "The Age",
+      "title": "Australia vs NZ third Test LIVE: NZ wins the toss, puts Aussies into bat; Boxing Day cricket returns to the MCG",
+      "published": "2026-12-25T23:02:26+00:00",
+      "first_seen": "2026-12-26T09:41:36.951200+10:00",
+      "category": "australia",
+      "duplicate_of": "e69339ff821b7b09"
+    },
+    "04fc3e337aec4b4c": {
+      "source": "ScienceDaily",
+      "title": "400,000-year-old teeth reveal a stunning twist in human evolution",
+      "published": "2026-11-05T13:05:12+00:00",
+      "first_seen": "2026-12-26T09:41:39.235228+10:00",
+      "category": "archaeology"
+    },
+    "1ba94cb3817a8f5d": {
+      "source": "New Scientist",
+      "title": "Oldest evidence of humans relocating animals found on remote island",
+      "published": "2026-12-03T19:00:00+00:00",
+      "first_seen": "2026-12-26T09:41:39.235228+10:00",
+      "category": "archaeology"
+    },
+    "ead0aba9bf99968f": {
+      "source": "ScienceDaily",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "published": "2026-12-03T19:37:21+00:00",
+      "first_seen": "2026-12-26T09:41:39.235228+10:00",
+      "category": "archaeology"
+    },
+    "aa1a4de45fb245d3": {
+      "source": "Kicker",
+      "title": "Diese 19 Partien erhielten 2026 die kicker-Spielnote 1",
+      "published": "2026-12-25T21:03:58+00:00",
+      "first_seen": "2026-12-26T09:41:43.380654+10:00",
+      "category": "football"
+    },
+    "b2b43e597582cb9c": {
+      "source": "Kicker",
+      "title": "Wirtz' enthaltsame Weihnachten: \"Man kann nicht abschalten\"",
+      "published": "2026-12-25T21:47:37+00:00",
+      "first_seen": "2026-12-26T09:41:43.380654+10:00",
+      "category": "football"
     }
   }
 }

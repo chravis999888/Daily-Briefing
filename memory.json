@@ -2089,64 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-25T02:51:16.612782+00:00",
+  "last_gdelt_attempt": "2026-12-25T06:42:46.466378+00:00",
   "article_store": {
-    "aa6cdfdcae523e16": {
-      "source": "BBC News",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "published": "2026-12-18T03:17:44+00:00",
-      "first_seen": "2026-12-18T16:03:33.589469+10:00",
-      "category": "breaking"
-    },
-    "bb1bb2fc11cf54ec": {
-      "source": "Al Jazeera",
-      "title": "Cuba strengthens defences as US military pressure mounts",
-      "published": "2026-12-18T03:46:28+00:00",
-      "first_seen": "2026-12-18T16:03:33.589469+10:00",
-      "category": "breaking"
-    },
-    "ace30cae40137ca2": {
-      "source": "Al Jazeera",
-      "title": "Israelis block roads in violent anti-government protests",
-      "published": "2026-12-18T03:53:14+00:00",
-      "first_seen": "2026-12-18T16:03:33.589469+10:00",
-      "category": "breaking"
-    },
-    "0246f84baf9bae55": {
-      "source": "Al Jazeera",
-      "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
-      "published": "2026-12-18T04:54:09+00:00",
-      "first_seen": "2026-12-18T16:03:33.589469+10:00",
-      "category": "breaking"
-    },
-    "ce4b11193d54ccd7": {
-      "source": "Al Jazeera",
-      "title": "Europe\u2019s far-right movements are gaining power. Can they work together?",
-      "published": "2026-12-18T05:06:11+00:00",
-      "first_seen": "2026-12-18T16:03:33.589469+10:00",
-      "category": "breaking"
-    },
-    "f92e4ff84914e0b5": {
-      "source": "Al Jazeera",
-      "title": "Hundreds left homeless by deadly flooding in Tanzania\u2019s Dar es Salaam",
-      "published": "2026-12-18T05:37:03+00:00",
-      "first_seen": "2026-12-18T16:03:33.589469+10:00",
-      "category": "breaking"
-    },
-    "ac993560a9bc6b98": {
-      "source": "BBC News",
-      "title": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
-      "published": "2026-12-18T06:00:11+00:00",
-      "first_seen": "2026-12-18T16:03:33.589469+10:00",
-      "category": "breaking"
-    },
-    "22f646c838533d0d": {
-      "source": "BBC News",
-      "title": "'Judge me on the cost of living' says Burnham",
-      "published": "2026-12-18T06:00:23+00:00",
-      "first_seen": "2026-12-18T16:03:33.589469+10:00",
-      "category": "breaking"
-    },
     "d2d1820c94a70d67": {
       "source": "Al Jazeera",
       "title": "How much can a stadium change in 50 years?",
@@ -21092,6 +21036,62 @@
       "published": "2026-12-02T18:00:00+00:00",
       "first_seen": "2026-12-25T14:43:00.676355+10:00",
       "category": "archaeology"
+    },
+    "921ee139e321ef08": {
+      "source": "BBC News",
+      "title": "Download now",
+      "published": "2025-04-30T14:04:28+00:00",
+      "first_seen": "2026-12-25T16:43:16.583561+10:00",
+      "category": "breaking"
+    },
+    "0cc1f5def267da7f": {
+      "source": "Al Jazeera",
+      "title": "Christmas Eve flooding hits California\u2019s Bay Area",
+      "published": "2026-12-25T04:23:51+00:00",
+      "first_seen": "2026-12-25T16:43:16.583561+10:00",
+      "category": "breaking"
+    },
+    "29a4e4957bfcae57": {
+      "source": "Al Jazeera",
+      "title": "China accuses US of \u2018weaponising\u2019 trade as Trump to sign chip export bill",
+      "published": "2026-12-25T04:52:42+00:00",
+      "first_seen": "2026-12-25T16:43:16.583561+10:00",
+      "category": "breaking"
+    },
+    "d6e09f5ccf1db492": {
+      "source": "Al Jazeera",
+      "title": "OpenAI reveals details about \u2018wedding\u2019 organised by its AI agents",
+      "published": "2026-12-25T04:58:44+00:00",
+      "first_seen": "2026-12-25T16:43:16.583561+10:00",
+      "category": "breaking"
+    },
+    "77ec72e33f11e46f": {
+      "source": "Al Jazeera",
+      "title": "Khartoum\u2019s Christians look to church for hope after years of Sudan war",
+      "published": "2026-12-25T05:28:55+00:00",
+      "first_seen": "2026-12-25T16:43:16.583561+10:00",
+      "category": "breaking"
+    },
+    "16fa994b8ca34d17": {
+      "source": "Al Jazeera",
+      "title": "A Ukrainian soldier prays for peace on Christmas",
+      "published": "2026-12-25T05:47:58+00:00",
+      "first_seen": "2026-12-25T16:43:16.583561+10:00",
+      "category": "breaking"
+    },
+    "29a18bbf41e8e962": {
+      "source": "Al Jazeera",
+      "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+      "published": "2026-12-25T05:55:39+00:00",
+      "first_seen": "2026-12-25T16:43:16.583561+10:00",
+      "category": "breaking"
+    },
+    "932a039a82f89c98": {
+      "source": "BBC News",
+      "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
+      "published": "2026-12-25T06:03:59+00:00",
+      "first_seen": "2026-12-25T16:43:16.583561+10:00",
+      "category": "breaking"
     }
   }
 }

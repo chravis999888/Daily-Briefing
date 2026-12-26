@@ -2091,20 +2091,6 @@
   },
   "last_gdelt_attempt": "2026-12-26T18:38:03.542292+00:00",
   "article_store": {
-    "85f629bd6ae17eaf": {
-      "source": "Al Jazeera",
-      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-      "published": "2026-12-19T17:52:54+00:00",
-      "first_seen": "2026-12-20T04:40:41.418390+10:00",
-      "category": "breaking"
-    },
-    "a1d7cdf284a43a62": {
-      "source": "Al Jazeera",
-      "title": "China scraps \u2018Dune\u2019 premiere amid Dalai Lama-inspired costume controversy",
-      "published": "2026-12-19T18:04:30+00:00",
-      "first_seen": "2026-12-20T04:40:41.418390+10:00",
-      "category": "breaking"
-    },
     "789fc9228baa4ec4": {
       "source": "Al Jazeera",
       "title": "Jerusalem\u2019s Latin Patriarch visits Gaza City",
@@ -19901,6 +19887,41 @@
       "published": "2026-12-26T17:06:45+00:00",
       "first_seen": "2026-12-27T04:38:43.298524+10:00",
       "category": "football"
+    },
+    "1427da063faf5867": {
+      "source": "BBC News",
+      "title": "Why TV prices are beating inflation",
+      "published": "2026-12-23T00:01:37+00:00",
+      "first_seen": "2026-12-27T06:35:06.698012+10:00",
+      "category": "breaking"
+    },
+    "ecc68f4d5e7322d0": {
+      "source": "Al Jazeera",
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "published": "2026-12-26T18:44:12+00:00",
+      "first_seen": "2026-12-27T06:35:06.698012+10:00",
+      "category": "breaking"
+    },
+    "885947f0bafbe37d": {
+      "source": "BBC News",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "published": "2026-12-26T19:03:59+00:00",
+      "first_seen": "2026-12-27T06:35:06.698012+10:00",
+      "category": "breaking"
+    },
+    "8c25958ea3fa972b": {
+      "source": "Al Jazeera",
+      "title": "Can the US block China\u2019s access to AI chips?",
+      "published": "2026-12-26T19:04:00+00:00",
+      "first_seen": "2026-12-27T06:35:06.698012+10:00",
+      "category": "breaking"
+    },
+    "562d13f30ff14755": {
+      "source": "Al Jazeera",
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "published": "2026-12-26T19:31:34+00:00",
+      "first_seen": "2026-12-27T06:35:06.698012+10:00",
+      "category": "breaking"
     }
   }
 }

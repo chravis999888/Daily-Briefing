@@ -2089,57 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-27T04:25:14.198340+00:00",
+  "last_gdelt_attempt": "2026-12-27T06:45:11.916444+00:00",
   "article_store": {
-    "913aab8dd6c79fea": {
-      "source": "Al Jazeera",
-      "title": "5.7 magnitude earthquake hits eastern Turkiye",
-      "published": "2026-12-20T03:32:09+00:00",
-      "first_seen": "2026-12-20T15:29:04.232478+10:00",
-      "category": "breaking"
-    },
-    "407da21725ee429e": {
-      "source": "Al Jazeera",
-      "title": "Thief robs Brazilian reporter live on air",
-      "published": "2026-12-20T03:41:10+00:00",
-      "first_seen": "2026-12-20T15:29:04.232478+10:00",
-      "category": "breaking"
-    },
-    "b65b62cfe072d21f": {
-      "source": "Al Jazeera",
-      "title": "US Vice President JD Vance jeered at conservative convention",
-      "published": "2026-12-20T03:47:48+00:00",
-      "first_seen": "2026-12-20T15:29:04.232478+10:00",
-      "category": "breaking"
-    },
-    "01a8634ada8325d5": {
-      "source": "Al Jazeera",
-      "title": "Australia\u2019s Department of Home Affairs hit by cyberattack",
-      "published": "2026-12-20T03:55:02+00:00",
-      "first_seen": "2026-12-20T15:29:04.232478+10:00",
-      "category": "breaking"
-    },
-    "44705d057dd93c1c": {
-      "source": "BBC News",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "published": "2026-12-20T04:15:07+00:00",
-      "first_seen": "2026-12-20T15:29:04.232478+10:00",
-      "category": "breaking"
-    },
-    "aba5a24f65ffe86b": {
-      "source": "Al Jazeera",
-      "title": "US strike on alleged drug boat in Caribbean kills four",
-      "published": "2026-12-20T04:32:33+00:00",
-      "first_seen": "2026-12-20T15:29:04.232478+10:00",
-      "category": "breaking"
-    },
-    "86cef88552ab3051": {
-      "source": "Al Jazeera",
-      "title": "\u2018Operation Lame\u2019: Muslims targeted as police in India shoot suspects in leg",
-      "published": "2026-12-20T05:17:46+00:00",
-      "first_seen": "2026-12-20T15:29:04.232478+10:00",
-      "category": "breaking"
-    },
     "2b0d66a4f1d225fa": {
       "source": "BBC News",
       "title": "Donkey twins born on farm in 'one in 10,000' Christmas miracle",
@@ -19501,6 +19452,27 @@
       "published": "2026-12-26T23:19:00+00:00",
       "first_seen": "2026-12-27T14:25:49.605223+10:00",
       "category": "football"
+    },
+    "5373dbc1f6606671": {
+      "source": "Al Jazeera",
+      "title": "US ambassador says Cuba is the \u2018most isolated\u2019 it has ever been",
+      "published": "2026-12-27T05:06:12+00:00",
+      "first_seen": "2026-12-27T16:45:32.895023+10:00",
+      "category": "breaking"
+    },
+    "16c745444da6b103": {
+      "source": "BBC News",
+      "title": "England faces more water restrictions this summer unless heavy rain falls",
+      "published": "2026-12-27T05:08:33+00:00",
+      "first_seen": "2026-12-27T16:45:32.895023+10:00",
+      "category": "breaking"
+    },
+    "c8f77a6bec9374cd": {
+      "source": "Al Jazeera",
+      "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+      "published": "2026-12-27T06:03:04+00:00",
+      "first_seen": "2026-12-27T16:45:32.895023+10:00",
+      "category": "breaking"
     }
   }
 }

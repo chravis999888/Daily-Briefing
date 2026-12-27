@@ -2089,398 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-27T12:41:18.648461+00:00",
+  "last_gdelt_attempt": "2026-12-27T17:02:46.459823+00:00",
   "article_store": {
-    "e9251af301ba9e02": {
-      "source": "Al Jazeera",
-      "title": "Algerian goalkeeper praised for helping collapsed opponent",
-      "published": "2026-12-20T12:31:29+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "be666b301188ae3f": {
-      "source": "BBC News",
-      "title": "Seven arrested after teenager injured in suspected shooting",
-      "published": "2026-12-20T12:31:31+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "729a902c6f0eb92f": {
-      "source": "Al Jazeera",
-      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-      "published": "2026-12-20T12:33:11+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "cf7d69d2d65bd08b": {
-      "source": "Al Jazeera",
-      "title": "Eisenkot\u2019s Gaza strategy mixes Trump diplomacy with renewed war threats",
-      "published": "2026-12-20T12:46:41+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "1972a3bcefe7c294": {
-      "source": "BBC News",
-      "title": "Two men held after British man's death in Pakistan",
-      "published": "2026-12-20T12:48:24+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "59134a8876486775": {
-      "source": "Al Jazeera",
-      "title": "India cricket board says funds recovered after bank cyberattack",
-      "published": "2026-12-20T13:01:20+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "5de67cfde5114fd5": {
-      "source": "Al Jazeera",
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "published": "2026-12-20T13:05:44+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "569c014d0dbcd880": {
-      "source": "BBC News",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "published": "2026-12-20T13:11:23+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "dd8350c9fb7a9be2": {
-      "source": "Al Jazeera",
-      "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-      "published": "2026-12-20T13:13:48+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "9cfa690849bfdc31": {
-      "source": "Al Jazeera",
-      "title": "Arsenal vs Manchester United LIVE: Premier League",
-      "published": "2026-12-20T13:24:25+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking",
-      "duplicate_of": "e2cf3cdf1a74fec9"
-    },
-    "f7a4e43ef1af9ac9": {
-      "source": "BBC News",
-      "title": "William drags Christmas tree as family laugh in festive photos",
-      "published": "2026-12-20T13:33:23+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "21cb4b4664bf0496": {
-      "source": "BBC News",
-      "title": "Snow is on the way - but will it last until Christmas?",
-      "published": "2026-12-20T13:34:53+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "15947d362bfd0abe": {
-      "source": "Al Jazeera",
-      "title": "US border security chief vows to ramp up ICE arrests next year",
-      "published": "2026-12-20T13:35:36+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "d578cc1907bebeaf": {
-      "source": "Al Jazeera",
-      "title": "Fire kills furniture factory workers in India",
-      "published": "2026-12-20T14:04:24+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "d11b8634503ffbe3": {
-      "source": "BBC News",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "published": "2026-12-20T14:38:23+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "47f6e141c0d80837": {
-      "source": "BBC News",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "published": "2026-12-20T14:42:11+00:00",
-      "first_seen": "2026-12-21T00:59:13.496072+10:00",
-      "category": "breaking"
-    },
-    "b2b2ab4bb64926ff": {
-      "source": "BBC News",
-      "title": "Root leads England to statement win in South Africa",
-      "published": "2026-12-20T14:42:37+00:00",
-      "first_seen": "2026-12-21T01:33:03.109101+10:00",
-      "category": "breaking"
-    },
-    "0333a0798c54c58f": {
-      "source": "Al Jazeera",
-      "title": "Nine Months of Lies",
-      "published": "2026-12-20T14:51:39+00:00",
-      "first_seen": "2026-12-21T01:33:03.109101+10:00",
-      "category": "breaking"
-    },
-    "dc82c771deec2195": {
-      "source": "Al Jazeera",
-      "title": "Explosion near Tehran kills two in suspected assassination",
-      "published": "2026-12-20T14:58:40+00:00",
-      "first_seen": "2026-12-21T01:33:03.109101+10:00",
-      "category": "breaking"
-    },
-    "3a62eca1726f2819": {
-      "source": "Al Jazeera",
-      "title": "Rohingya \u2018held for ransom\u2019 on uninhabited Thai island",
-      "published": "2026-12-20T15:03:17+00:00",
-      "first_seen": "2026-12-21T01:33:03.109101+10:00",
-      "category": "breaking"
-    },
-    "b9e2670f9b5b4001": {
-      "source": "SMH",
-      "title": "Sole brother No.1",
-      "published": "2026-12-20T10:00:00+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia"
-    },
-    "69f0f83bcce3475f": {
-      "source": "The Age",
-      "title": "Sole brother No.1",
-      "published": "2026-12-20T10:00:00+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia",
-      "duplicate_of": "b9e2670f9b5b4001"
-    },
-    "7a5c44fd3ac29306": {
-      "source": "SMH",
-      "title": "Mum pays tribute to toddler killed in \u2018tragic, freak accident\u2019",
-      "published": "2026-12-20T10:17:56+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia"
-    },
-    "5f26797c7c7c7bc2": {
-      "source": "The Age",
-      "title": "Mum pays tribute to toddler killed in \u2018tragic, freak accident\u2019",
-      "published": "2026-12-20T10:17:56+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia",
-      "duplicate_of": "7a5c44fd3ac29306"
-    },
-    "7248ec051c76455b": {
-      "source": "ABC News",
-      "title": "Hundreds arrested as France cracks down on cost-of-living protests",
-      "published": "2026-12-20T10:43:35+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia"
-    },
-    "0ad51e4ba1ead1ed": {
-      "source": "SMH",
-      "title": "Best of cartoons, December 21, 2026",
-      "published": "2026-12-20T11:13:07+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia"
-    },
-    "ed86f06c65917c48": {
-      "source": "The Age",
-      "title": "Best of cartoons, December 21, 2026",
-      "published": "2026-12-20T11:13:07+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia",
-      "duplicate_of": "0ad51e4ba1ead1ed"
-    },
-    "1147288e8e5016fc": {
-      "source": "ABC News",
-      "title": "Defence bill fails to pass US Senate, despite last-minute Republican push",
-      "published": "2026-12-20T12:24:17+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia"
-    },
-    "c56646bdb2013086": {
-      "source": "ABC News",
-      "title": "Unidentified gunfire rings out at largest Hezbollah rally in Beirut",
-      "published": "2026-12-20T12:52:08+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia"
-    },
-    "c713da235abd554d": {
-      "source": "SMH",
-      "title": "Superquiz, Monday, December 21",
-      "published": "2026-12-20T12:59:00+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia"
-    },
-    "167d1a2d90403bd8": {
-      "source": "The Age",
-      "title": "Superquiz, Monday, December 21",
-      "published": "2026-12-20T12:59:00+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia",
-      "duplicate_of": "c713da235abd554d"
-    },
-    "62ac1f62e3d3a365": {
-      "source": "ABC News",
-      "title": "Perry bats her way to greatest Australian run-scorer with unbeaten century",
-      "published": "2026-12-20T14:03:01+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia"
-    },
-    "89cbeec8105c1c67": {
-      "source": "ABC News",
-      "title": "Ukraine targets key bridge linking Crimea and Russia with 200 drones",
-      "published": "2026-12-20T14:57:15+00:00",
-      "first_seen": "2026-12-21T01:33:03.666719+10:00",
-      "category": "australia"
-    },
-    "008172de301c2ba7": {
-      "source": "ScienceDaily",
-      "title": "This 150-million-year-old bird had dinosaur teeth and a strange secret",
-      "published": "2026-10-24T02:42:19+00:00",
-      "first_seen": "2026-12-21T01:33:05.547417+10:00",
-      "category": "archaeology"
-    },
-    "6421a9c00a5acf3f": {
-      "source": "ScienceDaily",
-      "title": "75,000-year-old Neanderthal may have been killed by a spear aimed at the heart",
-      "published": "2026-10-31T11:05:20+00:00",
-      "first_seen": "2026-12-21T01:33:05.547417+10:00",
-      "category": "archaeology"
-    },
-    "84a105b1359bdf1b": {
-      "source": "Kicker",
-      "title": "\"So machen wir das\": M\u00fcller verteilt Bierdusche bei Titelparty",
-      "published": "2026-12-20T13:05:59+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "2f9779078381e1b3": {
-      "source": "Kicker",
-      "title": "Rayo - Malaga: Tor zum 0:1 durch Nino in der 3. Minute",
-      "published": "2026-12-20T13:11:24+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "e6e3b70bee6075c8": {
-      "source": "Kicker",
-      "title": "Fiorentina - Bologna: Tor zum 1:3 durch Odgaard in der 87. Minute",
-      "published": "2026-12-20T13:24:18+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "7ed48a77b4d3e287": {
-      "source": "Kicker",
-      "title": "LIVE! Freiburg vergibt Doppelchance aufs 2:0",
-      "published": "2026-12-20T13:28:26+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "f487fafa85e765da": {
-      "source": "Kicker",
-      "title": "Rayo - Malaga: Eigentor zum 1:1 durch Herrero in der 23. Minute",
-      "published": "2026-12-20T13:29:51+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "98eb4c4630aa3dd2": {
-      "source": "Kicker",
-      "title": "Rayo - Malaga: Tor zum 2:1 durch Pedrosa in der 50. Minute",
-      "published": "2026-12-20T14:16:41+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "fa6a57da03e29b24": {
-      "source": "Kicker",
-      "title": "Rayo - Malaga: Tor zum 3:1 durch de Frutos in der 52. Minute",
-      "published": "2026-12-20T14:17:33+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "ce7e39a65fa984ef": {
-      "source": "Kicker",
-      "title": "Venedig - Monza: Tor zum 1:0 durch Adams in der 21. Minute",
-      "published": "2026-12-20T14:26:55+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "ebc8f28d01dabbd7": {
-      "source": "Kicker",
-      "title": "Venedig - Monza: Tor in der 28. Minute",
-      "published": "2026-12-20T14:33:34+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "7695624023fbc42c": {
-      "source": "Kicker",
-      "title": "LIVE! Proost legt vor und trifft selbst - HSV verpasst Anschlusstreffer",
-      "published": "2026-12-20T14:35:08+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "80e0e6043379371b": {
-      "source": "Kicker",
-      "title": "Torino - Cagliari: Tor zum 1:0 durch Mandragora in der 31. Minute",
-      "published": "2026-12-20T14:38:19+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "5ea31f01954e9a0e": {
-      "source": "Kicker",
-      "title": "LIVE! Kellerduell in Verl: Schlusslicht Havelse ist zu Gast",
-      "published": "2026-12-20T14:41:31+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "3ddc46f64e57cbf1": {
-      "source": "Kicker",
-      "title": "Rayo - Malaga: Tor zum 3:2 durch Nino in der 82. Minute",
-      "published": "2026-12-20T14:48:30+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "93a5015da0bacd54": {
-      "source": "Kicker",
-      "title": "VAR-Blackout, Elfer-Fehlsch\u00fcsse und mehr: Hannover siegt zum Jahresende gegen Lautern",
-      "published": "2026-12-20T14:49:02+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "703f62abb37dbbd9": {
-      "source": "Kicker",
-      "title": "Nach langer Unterbrechung: Lee-Doppelpack f\u00fchrt Saarbr\u00fccken zum Sieg",
-      "published": "2026-12-20T14:51:41+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "01bdd4889020c7e7": {
-      "source": "Kicker",
-      "title": "Sundowns-Profi Arthur Sales nach Trainingsunfall in Lebensgefahr",
-      "published": "2026-12-20T15:05:17+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "9d57d664f36c8716": {
-      "source": "Kicker",
-      "title": "VAR-Panne in Hannover: 96 wartet minutenlang auf sein Premieren-Tor",
-      "published": "2026-12-20T15:11:21+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "cc5ccea556876ffe": {
-      "source": "Kicker",
-      "title": "Freiburg schlie\u00dft Winterwechsel von Matanovic aus - Erneutes S04-Interesse an Grodowski?",
-      "published": "2026-12-20T15:20:34+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "633de04725e40969": {
-      "source": "Kicker",
-      "title": "Torino - Cagliari: Tor in der 57. Minute",
-      "published": "2026-12-20T15:22:59+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
-    "586b4d78cf4324e5": {
-      "source": "Kicker",
-      "title": "Venedig - Monza: Tor in der 63. Minute",
-      "published": "2026-12-20T15:25:01+00:00",
-      "first_seen": "2026-12-21T01:33:09.277966+10:00",
-      "category": "football"
-    },
     "a0976539a76d3d21": {
       "source": "Al Jazeera",
       "title": "Trump\u2019s Iran dilemma: Is \u2018no war, no peace\u2019 working?",
@@ -19480,6 +19090,125 @@
       "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
       "published": "2026-12-27T13:34:38+00:00",
       "first_seen": "2026-12-28T00:07:30.849782+10:00",
+      "category": "breaking"
+    },
+    "3d96e4132455f9a8": {
+      "source": "BBC News",
+      "title": "Darts ace, 13, 'buzzing' after skills land him share of \u00a310k prize",
+      "published": "2026-12-27T07:25:00+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "1526f3b9271da586": {
+      "source": "Al Jazeera",
+      "title": "Tracking the US warship spotted off Cuba",
+      "published": "2026-12-27T14:02:39+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "018ca38b18d55459": {
+      "source": "Al Jazeera",
+      "title": "Stampede kills concertgoers at french rapper Tiakola\u2019s Cameroon show",
+      "published": "2026-12-27T14:50:32+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "90750ec1cf52287c": {
+      "source": "Al Jazeera",
+      "title": "\u2018The first wish is to feel safe\u2019: Gaza\u2019s youth write their hopes for 2027",
+      "published": "2026-12-27T14:54:31+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "f4172c7dd7148ea8": {
+      "source": "Al Jazeera",
+      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+      "published": "2026-12-27T15:00:43+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "e5798831dd55214d": {
+      "source": "Al Jazeera",
+      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "published": "2026-12-27T15:06:02+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "c5d924cbec7c60c9": {
+      "source": "BBC News",
+      "title": "Man charged with murder of teen stabbed in Eltham",
+      "published": "2026-12-27T15:14:10+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "f9074119401bb48f": {
+      "source": "Al Jazeera",
+      "title": "Crowd crush kills at least 21 before rapper Tiakola\u2019s concert in Cameroon",
+      "published": "2026-12-27T15:21:37+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "180e510c2fd2579c": {
+      "source": "Al Jazeera",
+      "title": "\u2018US pressure on Cuba is causing enormous mental health crisis\u2019",
+      "published": "2026-12-27T15:23:16+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "f598d13c002d21f1": {
+      "source": "Al Jazeera",
+      "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+      "published": "2026-12-27T15:23:21+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "6f57e47a00045517": {
+      "source": "BBC News",
+      "title": "Ruth Jones vows Gavin and Stacey will not return to screens",
+      "published": "2026-12-27T15:45:04+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "375cfbb9baf941fc": {
+      "source": "BBC News",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "published": "2026-12-27T16:00:48+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "a941cff7f1b4b233": {
+      "source": "Al Jazeera",
+      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+      "published": "2026-12-27T16:17:30+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "e93c488c45f49b02": {
+      "source": "Al Jazeera",
+      "title": "Russian attacks kill at least 12 across Ukraine",
+      "published": "2026-12-27T16:30:35+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "3b6b750a24e98542": {
+      "source": "Al Jazeera",
+      "title": "Gaza\u2019s displaced children share their wishes for 2027",
+      "published": "2026-12-27T16:31:03+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "187e095281b5315d": {
+      "source": "Al Jazeera",
+      "title": "Anti-drone netting installed on Kharkiv\u2019s outdoor ice rink",
+      "published": "2026-12-27T16:36:01+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
+      "category": "breaking"
+    },
+    "80acbd9f41ca3613": {
+      "source": "BBC News",
+      "title": "Two police motorcyclists seriously injured in M40 crash",
+      "published": "2026-12-27T16:41:18+00:00",
+      "first_seen": "2026-12-28T03:03:12.676474+10:00",
       "category": "breaking"
     }
   }

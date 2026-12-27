@@ -2089,85 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-27T06:45:11.916444+00:00",
+  "last_gdelt_attempt": "2026-12-27T09:11:25.095983+00:00",
   "article_store": {
-    "2b0d66a4f1d225fa": {
-      "source": "BBC News",
-      "title": "Donkey twins born on farm in 'one in 10,000' Christmas miracle",
-      "published": "2026-12-15T06:11:27+00:00",
-      "first_seen": "2026-12-20T18:54:33.283453+10:00",
-      "category": "breaking"
-    },
-    "6bfc90fe73fa26be": {
-      "source": "BBC News",
-      "title": "New press-up world record goes to 98-year-old man",
-      "published": "2026-12-15T06:57:18+00:00",
-      "first_seen": "2026-12-20T18:54:33.283453+10:00",
-      "category": "breaking"
-    },
-    "7c41108e67dffae9": {
-      "source": "BBC News",
-      "title": "'Exceptional' stained-glass windows found in storage to go on display",
-      "published": "2026-12-18T05:59:45+00:00",
-      "first_seen": "2026-12-20T18:54:33.283453+10:00",
-      "category": "breaking"
-    },
-    "79827c71d6b766c7": {
-      "source": "BBC News",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "published": "2026-12-20T05:26:43+00:00",
-      "first_seen": "2026-12-20T18:54:33.283453+10:00",
-      "category": "breaking"
-    },
-    "2f43ebc94550ad9a": {
-      "source": "Al Jazeera",
-      "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
-      "published": "2026-12-20T05:44:55+00:00",
-      "first_seen": "2026-12-20T18:54:33.283453+10:00",
-      "category": "breaking"
-    },
-    "619ad74faa02ed7d": {
-      "source": "Al Jazeera",
-      "title": "Heavy rain triggers powerful mudslide in Ecuador",
-      "published": "2026-12-20T06:26:42+00:00",
-      "first_seen": "2026-12-20T18:54:33.283453+10:00",
-      "category": "breaking"
-    },
-    "66c59e8bf2702c55": {
-      "source": "Al Jazeera",
-      "title": "Mexico\u2019s Zapatistas join march for the country\u2019s disappeared",
-      "published": "2026-12-20T06:57:25+00:00",
-      "first_seen": "2026-12-20T18:54:33.283453+10:00",
-      "category": "breaking"
-    },
-    "8b779890f1807692": {
-      "source": "Al Jazeera",
-      "title": "Africa is not poor, but much of its wealth goes uncounted",
-      "published": "2026-12-20T06:58:01+00:00",
-      "first_seen": "2026-12-20T18:54:33.283453+10:00",
-      "category": "breaking"
-    },
-    "d219e10df4da7966": {
-      "source": "Al Jazeera",
-      "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
-      "published": "2026-12-20T06:59:54+00:00",
-      "first_seen": "2026-12-20T18:54:33.283453+10:00",
-      "category": "breaking"
-    },
-    "f4ed246b138c2f20": {
-      "source": "Al Jazeera",
-      "title": "Travis Head offered record $15m deal by PSL\u2019s Multan Sultans \u2013 reports",
-      "published": "2026-12-20T07:43:34+00:00",
-      "first_seen": "2026-12-20T18:54:33.283453+10:00",
-      "category": "breaking"
-    },
-    "6794bace89b79f60": {
-      "source": "Al Jazeera",
-      "title": "British universities can no longer take international students for granted",
-      "published": "2026-12-20T07:47:06+00:00",
-      "first_seen": "2026-12-20T18:54:33.283453+10:00",
-      "category": "breaking"
-    },
     "53b5c71a7199803e": {
       "source": "BBC News",
       "title": "Doctors could have saved my husband's life - but they let him die",
@@ -19472,6 +19395,97 @@
       "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
       "published": "2026-12-27T06:03:04+00:00",
       "first_seen": "2026-12-27T16:45:32.895023+10:00",
+      "category": "breaking"
+    },
+    "6f7b8055fc33792b": {
+      "source": "BBC News",
+      "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
+      "published": "2026-12-27T06:23:46+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "cee9effa1da4274a": {
+      "source": "Al Jazeera",
+      "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+      "published": "2026-12-27T06:58:06+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "3da508d13af36cbf": {
+      "source": "Al Jazeera",
+      "title": "One killed as two trains collide in northern Egypt",
+      "published": "2026-12-27T06:59:13+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "a3b21f4669ce48ad": {
+      "source": "Al Jazeera",
+      "title": "Trump has not lost his power to shape US politics",
+      "published": "2026-12-27T07:04:44+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "48581822a79d2ed0": {
+      "source": "Al Jazeera",
+      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+      "published": "2026-12-27T07:17:03+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "6a69998ab2d50d5c": {
+      "source": "BBC News",
+      "title": "Rare The Hobbit book found in charity shop sells for \u00a35,200",
+      "published": "2026-12-27T07:25:52+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "a523bdba306f615e": {
+      "source": "BBC News",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "published": "2026-12-27T07:26:19+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "12182dd51082e4bc": {
+      "source": "BBC News",
+      "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+      "published": "2026-12-27T07:58:57+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "14c9525dcab7f66e": {
+      "source": "Al Jazeera",
+      "title": "Thousands flee Sudan\u2019s Gallabat as army, RSF battle near Ethiopia border",
+      "published": "2026-12-27T08:23:42+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "2113cc380ed59882": {
+      "source": "BBC News",
+      "title": "Man charged with murdering woman on Christmas Day",
+      "published": "2026-12-27T08:36:39+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "914ef37e2812981c": {
+      "source": "Al Jazeera",
+      "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+      "published": "2026-12-27T08:36:45+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "7f6eff09ff4ffa3e": {
+      "source": "Al Jazeera",
+      "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+      "published": "2026-12-27T08:54:58+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
+      "category": "breaking"
+    },
+    "e42f86dd5550dcca": {
+      "source": "Al Jazeera",
+      "title": "City boss Maresca concedes error-prone keeper Donnarumma may need \u2018rest\u2019",
+      "published": "2026-12-27T08:56:23+00:00",
+      "first_seen": "2026-12-27T19:11:48.998905+10:00",
       "category": "breaking"
     }
   }

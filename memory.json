@@ -2089,579 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-27T00:15:14.674217+00:00",
+  "last_gdelt_attempt": "2026-12-27T04:25:14.198340+00:00",
   "article_store": {
-    "d41ee0f096d53a94": {
-      "source": "Al Jazeera",
-      "title": "Why are US servicemen leaving the military?",
-      "published": "2026-12-20T01:12:41+00:00",
-      "first_seen": "2026-12-20T13:43:48.972719+10:00",
-      "category": "breaking"
-    },
-    "c52315d51fbfcc85": {
-      "source": "BBC News",
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "published": "2026-12-20T01:15:27+00:00",
-      "first_seen": "2026-12-20T13:43:48.972719+10:00",
-      "category": "breaking"
-    },
-    "0b29c9963ab1ee08": {
-      "source": "Al Jazeera",
-      "title": "13 year old Iranian girl invades pitch to hug favourite player",
-      "published": "2026-12-20T01:41:09+00:00",
-      "first_seen": "2026-12-20T13:43:48.972719+10:00",
-      "category": "breaking"
-    },
-    "15308f248eb3d69c": {
-      "source": "BBC News",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "published": "2026-12-20T02:00:53+00:00",
-      "first_seen": "2026-12-20T13:43:48.972719+10:00",
-      "category": "breaking"
-    },
-    "e6472cbced23e111": {
-      "source": "Al Jazeera",
-      "title": "Thousands join Israel\u2019s biggest protest yet against new government",
-      "published": "2026-12-20T02:13:56+00:00",
-      "first_seen": "2026-12-20T13:43:48.972719+10:00",
-      "category": "breaking"
-    },
-    "b0d7006e516c0af8": {
-      "source": "Al Jazeera",
-      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-      "published": "2026-12-20T02:47:23+00:00",
-      "first_seen": "2026-12-20T13:43:48.972719+10:00",
-      "category": "breaking"
-    },
-    "933bddc5c6185d1e": {
-      "source": "BBC News",
-      "title": "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
-      "published": "2026-12-20T03:11:07+00:00",
-      "first_seen": "2026-12-20T13:43:48.972719+10:00",
-      "category": "breaking"
-    },
-    "6cbd28f07d0666d3": {
-      "source": "Al Jazeera",
-      "title": "Brazilian justice reduces sentences for dozens of Bolsonaro\u2019s supporters",
-      "published": "2026-12-20T03:14:20+00:00",
-      "first_seen": "2026-12-20T13:43:48.972719+10:00",
-      "category": "breaking"
-    },
-    "42eefd0389205c61": {
-      "source": "BBC News",
-      "title": "When is the 2026 winter solstice, and what does it mean?",
-      "published": "2026-12-20T03:20:28+00:00",
-      "first_seen": "2026-12-20T13:43:48.972719+10:00",
-      "category": "breaking"
-    },
-    "7f6e262880dd7199": {
-      "source": "ABC News",
-      "title": "Bishop urges compassion after fence installed around historic NT cathedral",
-      "published": "2026-12-19T22:41:43+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "3d0d562d8df6207c": {
-      "source": "ABC News",
-      "title": "An 11yo boy's quick thinking saved his dad's life",
-      "published": "2026-12-19T22:56:49+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "ed6ab39fb2cf68cc": {
-      "source": "ABC News",
-      "title": "When Christmas means spreading love and joy to those who need it most",
-      "published": "2026-12-19T23:00:00+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "2a698d2e1662577d": {
-      "source": "ABC News",
-      "title": "Restaurant removes images after backlash over AI-altering of woman's ethnicity",
-      "published": "2026-12-19T23:05:35+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "c2ba42ea5769d256": {
-      "source": "ABC News",
-      "title": "NSW rolls out vape recycling plan as battery fires plague rubbish trucks",
-      "published": "2026-12-19T23:12:39+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "94a9167184d11cab": {
-      "source": "ABC News",
-      "title": "Last-ball drama as Thunder upsets Sixers in BBL derby",
-      "published": "2026-12-19T23:28:10+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "00c623bc17003b8d": {
-      "source": "ABC News",
-      "title": "Aged care homes warn of more hospital trips as rural GP service closes",
-      "published": "2026-12-19T23:44:57+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "a9a4a32544859968": {
-      "source": "ABC News",
-      "title": "Netanyahu urges toppling of new Israeli government amid violent protests",
-      "published": "2026-12-19T23:51:49+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "5fff1dd25f4a28f4": {
-      "source": "ABC News",
-      "title": "'Incredible' yield for WA farmers, despite fuel and fertiliser shortages",
-      "published": "2026-12-20T00:02:34+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "3cfced9db40e212e": {
-      "source": "ABC News",
-      "title": "Live: Boland strikes first ball after lunch as Aussies lose Carey and Starc",
-      "published": "2026-12-20T00:08:01+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "0c61c717025a21b2": {
-      "source": "ABC News",
-      "title": "Roger Cook eyes rare fourth Labor term despite 'toughest' year in office",
-      "published": "2026-12-20T00:15:20+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "84cb450e67689885": {
-      "source": "ABC News",
-      "title": "The 89-year-old knitter defying gender roles",
-      "published": "2026-12-20T00:33:08+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "3298783a58af2678": {
-      "source": "The Age",
-      "title": "Outdoor Christmas plans up in the air, with wet weather on the way",
-      "published": "2026-12-20T00:55:56+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "7238ef0e90348ffd": {
-      "source": "SMH",
-      "title": "Defects force growing list of Sydney ferry wharves to close for months",
-      "published": "2026-12-20T00:59:00+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "413e020b3d623787": {
-      "source": "The Age",
-      "title": "Defects force growing list of Sydney ferry wharves to close for months",
-      "published": "2026-12-20T00:59:00+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "7238ef0e90348ffd"
-    },
-    "09477d011cf89db3": {
-      "source": "ABC News",
-      "title": "Aussie Molly Picklum wins back-to-back surfing world titles",
-      "published": "2026-12-20T01:04:41+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "501b1ba81507c968": {
-      "source": "SMH",
-      "title": "Romanian F-16 shoots down Russian drone over Black Sea",
-      "published": "2026-12-20T01:11:36+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "ae175d6d3afe80e5": {
-      "source": "The Age",
-      "title": "Romanian F-16 shoots down Russian drone over Black Sea",
-      "published": "2026-12-20T01:11:36+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "501b1ba81507c968"
-    },
-    "5ad6504a8b56774b": {
-      "source": "SMH",
-      "title": "Victoria to swelter through pre-Christmas heatwave",
-      "published": "2026-12-20T01:21:36+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "3e85458d3cf8e8fd": {
-      "source": "The Age",
-      "title": "Victoria to swelter through pre-Christmas heatwave",
-      "published": "2026-12-20T01:21:36+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "5ad6504a8b56774b"
-    },
-    "656712b089e8f7a0": {
-      "source": "ABC News",
-      "title": "Two people charged over shooting in Victoria's Gippsland region",
-      "published": "2026-12-20T01:22:05+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "12e16c9ff2a6ff63": {
-      "source": "ABC News",
-      "title": "Jetski exclusion zones may be expanded to more Adelaide beaches",
-      "published": "2026-12-20T01:29:29+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "7443a319be78ec22": {
-      "source": "SMH",
-      "title": "Neser strikes first ball",
-      "published": "2026-12-20T01:34:46+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "d1df69848c5af122": {
-      "source": "The Age",
-      "title": "Neser strikes first ball",
-      "published": "2026-12-20T01:34:46+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "7443a319be78ec22"
-    },
-    "88f63c85330c4b0a": {
-      "source": "SMH",
-      "title": "Perele\u2019s brother was killed at his Chanukah event. A year on, she\u2019s changed her life",
-      "published": "2026-12-20T02:00:00+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "c73d5aeb9a19ac49": {
-      "source": "The Age",
-      "title": "Perele\u2019s brother was killed at his Chanukah event. A year on, she\u2019s changed her life",
-      "published": "2026-12-20T02:00:00+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "88f63c85330c4b0a"
-    },
-    "510be22d217fe9fd": {
-      "source": "ABC News",
-      "title": "Cemetery volunteer named Graves discovers war veterans in unmarked plots",
-      "published": "2026-12-20T02:02:07+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "438802969067ee7c": {
-      "source": "ABC News",
-      "title": "JD Vance faces hostile reception at Turning Point USA gathering",
-      "published": "2026-12-20T02:04:39+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "254b7b0b154f03d9": {
-      "source": "ABC News",
-      "title": "Flights cancelled as QantasLink pilots begin week of industrial action",
-      "published": "2026-12-20T02:09:19+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "ba2cef36c1d69d96": {
-      "source": "SMH",
-      "title": "Eight hours a day for five years: The most unique, painstaking Christmas display you\u2019ll see this summer",
-      "published": "2026-12-20T02:10:07+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "e9b9c3de0033cdfb": {
-      "source": "The Age",
-      "title": "Eight hours a day for five years: The most unique, painstaking Christmas display you\u2019ll see this summer",
-      "published": "2026-12-20T02:10:07+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "ba2cef36c1d69d96"
-    },
-    "6128fa2f5190e25f": {
-      "source": "SMH",
-      "title": "Reece Walsh allegedly involved in service station altercation",
-      "published": "2026-12-20T02:10:27+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "e08733ff97c6a443": {
-      "source": "The Age",
-      "title": "Reece Walsh allegedly involved in service station altercation",
-      "published": "2026-12-20T02:10:27+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "6128fa2f5190e25f"
-    },
-    "06442e6088ec063d": {
-      "source": "SMH",
-      "title": "Carey comes off after painful finger blow",
-      "published": "2026-12-20T02:13:08+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "5af2d0a32533d358": {
-      "source": "The Age",
-      "title": "Carey comes off after painful finger blow",
-      "published": "2026-12-20T02:13:08+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "06442e6088ec063d"
-    },
-    "82e71c9ed4579978": {
-      "source": "SMH",
-      "title": "\u2018Get your a-- on up here\u2019: JD Vance in a verbal dust-up with a heckler",
-      "published": "2026-12-20T02:14:22+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "6e3e285134472ab9": {
-      "source": "The Age",
-      "title": "\u2018Get your a-- on up here\u2019: JD Vance in a verbal dust-up with a heckler",
-      "published": "2026-12-20T02:14:22+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "82e71c9ed4579978"
-    },
-    "5e7fce8aac461c3a": {
-      "source": "SMH",
-      "title": "A genetics firm said it brought Game of Thrones\u2019 dire wolves back from extinction. Here\u2019s what really happened",
-      "published": "2026-12-20T02:30:00+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "568c749bdf0d215f": {
-      "source": "The Age",
-      "title": "A genetics firm said it brought Game of Thrones\u2019 dire wolves back from extinction. Here\u2019s what really happened",
-      "published": "2026-12-20T02:30:00+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "5e7fce8aac461c3a"
-    },
-    "6665e22ffb745d83": {
-      "source": "SMH",
-      "title": "WA Opposition pushes for Perth Stadium name following Optus exit",
-      "published": "2026-12-20T02:32:48+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "3d239b4ea1182d2f": {
-      "source": "The Age",
-      "title": "WA Opposition pushes for Perth Stadium name following Optus exit",
-      "published": "2026-12-20T02:32:48+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "6665e22ffb745d83"
-    },
-    "19ee6f46497dfc69": {
-      "source": "SMH",
-      "title": "Sydney\u2019s ferry wharf fiasco represents a broader lack of vision for the city",
-      "published": "2026-12-20T02:36:39+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "825330877ee814ba": {
-      "source": "SMH",
-      "title": "Trump and the Republicans have no clue what\u2019s coming",
-      "published": "2026-12-20T02:51:48+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "e514efce1b316696": {
-      "source": "The Age",
-      "title": "Trump and the Republicans have no clue what\u2019s coming",
-      "published": "2026-12-20T02:51:48+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "825330877ee814ba"
-    },
-    "21a493d734add1db": {
-      "source": "SMH",
-      "title": "Head to consider historic $23 million offer to join Pakistan Super League",
-      "published": "2026-12-20T02:57:47+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "1d66362731137d00": {
-      "source": "The Age",
-      "title": "Head to consider historic $23 million offer to join Pakistan Super League",
-      "published": "2026-12-20T02:57:47+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "21a493d734add1db"
-    },
-    "7ab9093ed2c80406": {
-      "source": "SMH",
-      "title": "The trouble with writing Australia\u2019s favourite book",
-      "published": "2026-12-20T03:00:00+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "04ed43f0c98e42e3": {
-      "source": "The Age",
-      "title": "The trouble with writing Australia\u2019s favourite book",
-      "published": "2026-12-20T03:00:00+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "7ab9093ed2c80406"
-    },
-    "729cfc51b9511e88": {
-      "source": "SMH",
-      "title": "\u2018Superb own goal\u2019: Backpacker uncertainty hits businesses ahead of Christmas",
-      "published": "2026-12-20T03:11:46+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "d7dd2968fec16e75": {
-      "source": "The Age",
-      "title": "\u2018Superb own goal\u2019: Backpacker uncertainty hits businesses ahead of Christmas",
-      "published": "2026-12-20T03:11:46+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "729cfc51b9511e88"
-    },
-    "2fd78276deb7c42a": {
-      "source": "SMH",
-      "title": "Adelaide Test day four LIVE updates: Boland strikes first ball after lunch as pitch shows worrying signs; Aussies sweat on star injured duo",
-      "published": "2026-12-20T03:22:57+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "3b214183753b9c05": {
-      "source": "The Age",
-      "title": "Adelaide Test day four LIVE updates: Boland strikes first ball after lunch as pitch shows worrying signs; Aussies sweat on star injured duo",
-      "published": "2026-12-20T03:22:57+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "2fd78276deb7c42a"
-    },
-    "dbaae32b06a8861d": {
-      "source": "SMH",
-      "title": "JD Vance heckled and booed as young Republicans vent fury",
-      "published": "2026-12-20T03:32:23+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia"
-    },
-    "888a7e172583a64f": {
-      "source": "The Age",
-      "title": "JD Vance heckled and booed as young Republicans vent fury",
-      "published": "2026-12-20T03:32:23+00:00",
-      "first_seen": "2026-12-20T13:43:50.083781+10:00",
-      "category": "australia",
-      "duplicate_of": "dbaae32b06a8861d"
-    },
-    "52250b93bbec613a": {
-      "source": "ScienceDaily",
-      "title": "Scientists say the human family tree may need a radical rewrite",
-      "published": "2026-11-21T13:44:55+00:00",
-      "first_seen": "2026-12-20T13:43:52.721872+10:00",
-      "category": "archaeology"
-    },
-    "867c7b4988b20466": {
-      "source": "Marca",
-      "title": "Iglesias: \"El equipo ha hecho todos los m\u00e9ritos para llevarse la victoria\"",
-      "published": "2026-11-06T23:16:37+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "62495bfaefb171d3": {
-      "source": "Marca",
-      "title": "Quique: \"Hay que dar valor al esfuerzo de los jugadores\"",
-      "published": "2026-11-06T23:16:46+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "124b0d1f09a6bbfd": {
-      "source": "Marca",
-      "title": "Sivera: \"Cada punto cuenta y queda uno menos para el objetivo\"",
-      "published": "2026-11-06T23:22:12+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "4de28296ed33328a": {
-      "source": "Marca",
-      "title": "Luis Garc\u00eda Plaza: \"Sivera estuvo tres a\u00f1os conmigo y no par\u00f3 ni un penalti\"",
-      "published": "2026-11-06T23:30:20+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "b4f028696871a5b9": {
-      "source": "Marca",
-      "title": "Gim\u00e9nez: \"Al Cholo le debo la vida, desde los 19 a\u00f1os he estado con \u00e9l\"",
-      "published": "2026-11-07T06:10:52+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "a9c3dba2200f2322": {
-      "source": "Marca",
-      "title": "La paradoja de Hugo Duro ante el Real Madrid",
-      "published": "2026-11-07T06:40:21+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "07faaed6973d803f": {
-      "source": "Marca",
-      "title": "M\u00e1laga - Racing de Santander: horario, d\u00f3nde ver en TV y canal del partido de LaLiga EA Sports",
-      "published": "2026-11-07T07:14:42+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "861055a4beb0a4bb": {
-      "source": "Marca",
-      "title": "\"Un multihomenaje para la eternidad\"",
-      "published": "2026-11-07T07:16:47+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "824618a3b0739f1d": {
-      "source": "Marca",
-      "title": "A qu\u00e9 hora es el Espanyol - Deportivo: horario y d\u00f3nde ver hoy en TV y online el partido de LaLiga EA Sports",
-      "published": "2026-11-07T07:34:55+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football",
-      "duplicate_of": "a913f33258f452b1"
-    },
-    "e648ba1b88eb1bbc": {
-      "source": "Kicker",
-      "title": "Blitz-Doppelpack und UFC-Rot: Barca l\u00e4sst Real Sociedad keine Chance",
-      "published": "2026-12-19T22:32:35+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "e369b9e619efd4e4": {
-      "source": "Kicker",
-      "title": "6:0 gegen F\u00fcnftligist Milizac: PSG zaubert im Pokal",
-      "published": "2026-12-19T22:57:54+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "b7009a79fb0805a7": {
-      "source": "Kicker",
-      "title": "Wagners Entschuldigung an M\u00fcnster: \"Sorry, ich habe es selbst gemerkt\"",
-      "published": "2026-12-19T23:04:39+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "fb6cd4520d6667a3": {
-      "source": "Kicker",
-      "title": "\"Wollte nicht, dass es rauskommt\": Tietz begr\u00fcndet Polen-Absage",
-      "published": "2026-12-19T23:14:38+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "132fee0dfe0ce228": {
-      "source": "Kicker",
-      "title": "Sander: \"Ich kann die Tr\u00e4ume der Fans nicht verbieten\"",
-      "published": "2026-12-19T23:14:44+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
-    "4a3bdccde3726828": {
-      "source": "Kicker",
-      "title": "Kovac aufgebracht: \"Mir kann keiner sagen, es scheint\"",
-      "published": "2026-12-19T23:15:25+00:00",
-      "first_seen": "2026-12-20T13:43:58.417279+10:00",
-      "category": "football"
-    },
     "913aab8dd6c79fea": {
       "source": "Al Jazeera",
       "title": "5.7 magnitude earthquake hits eastern Turkiye",
@@ -19697,6 +19126,381 @@
       "published": "2026-12-27T00:30:37+00:00",
       "first_seen": "2026-12-27T11:45:55.207789+10:00",
       "category": "breaking"
+    },
+    "b1a2fdaeca615527": {
+      "source": "BBC News",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "published": "2026-12-27T00:40:13+00:00",
+      "first_seen": "2026-12-27T14:25:40.839600+10:00",
+      "category": "breaking"
+    },
+    "0d4c43c985cde976": {
+      "source": "Al Jazeera",
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "published": "2026-12-27T01:37:04+00:00",
+      "first_seen": "2026-12-27T14:25:40.839600+10:00",
+      "category": "breaking"
+    },
+    "68d1ca777de96931": {
+      "source": "Al Jazeera",
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "published": "2026-12-27T01:53:44+00:00",
+      "first_seen": "2026-12-27T14:25:40.839600+10:00",
+      "category": "breaking"
+    },
+    "8c5f9fda364beb59": {
+      "source": "Al Jazeera",
+      "title": "Could Sudan\u2019s eastern front trigger a wider regional conflict?",
+      "published": "2026-12-27T02:30:37+00:00",
+      "first_seen": "2026-12-27T14:25:40.839600+10:00",
+      "category": "breaking"
+    },
+    "a5e28363def03b00": {
+      "source": "Al Jazeera",
+      "title": "Israel says Hezbollah\u2019s chief of staff targeted in strike near Beirut",
+      "published": "2026-12-27T03:11:59+00:00",
+      "first_seen": "2026-12-27T14:25:40.839600+10:00",
+      "category": "breaking"
+    },
+    "559c6e4cad5ec8ee": {
+      "source": "Al Jazeera",
+      "title": "Israeli strike targeting Hezbollah commander threatens \u201cfragile\u201d truce",
+      "published": "2026-12-27T03:21:40+00:00",
+      "first_seen": "2026-12-27T14:25:40.839600+10:00",
+      "category": "breaking"
+    },
+    "85b34facbdb89b72": {
+      "source": "Al Jazeera",
+      "title": "Protesters tear down posters of Shah Rukh Khan\u2019s latest film",
+      "published": "2026-12-27T03:44:05+00:00",
+      "first_seen": "2026-12-27T14:25:40.839600+10:00",
+      "category": "breaking"
+    },
+    "7347d872b2e95310": {
+      "source": "Al Jazeera",
+      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "published": "2026-12-27T03:55:34+00:00",
+      "first_seen": "2026-12-27T14:25:40.839600+10:00",
+      "category": "breaking"
+    },
+    "1eaf496266b923dd": {
+      "source": "Al Jazeera",
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "published": "2026-12-27T04:11:01+00:00",
+      "first_seen": "2026-12-27T14:25:40.839600+10:00",
+      "category": "breaking"
+    },
+    "e10c35e701b16303": {
+      "source": "SMH",
+      "title": "Zelensky condemns those \u2018standing on sidelines\u2019 during Russian strikes",
+      "published": "2026-12-26T23:25:16+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "d8b9a00e390026ac": {
+      "source": "The Age",
+      "title": "Zelensky condemns those \u2018standing on sidelines\u2019 during Russian strikes",
+      "published": "2026-12-26T23:25:16+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia",
+      "duplicate_of": "e10c35e701b16303"
+    },
+    "1540072c0943b200": {
+      "source": "ABC News",
+      "title": "The niche publications taking back control of video game journalism",
+      "published": "2026-12-26T23:35:09+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "ebc9a0dbcd961a8f": {
+      "source": "ABC News",
+      "title": "Cobb & Co restorer finds connection, mateship and something to do in retirement",
+      "published": "2026-12-26T23:48:17+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "2bd3e35b1d498df8": {
+      "source": "SMH",
+      "title": "Smith 'livid' after ridiculous catch sends him off",
+      "published": "2026-12-26T23:52:32+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "cf2acaa829eeb835": {
+      "source": "The Age",
+      "title": "Smith 'livid' after ridiculous catch sends him off",
+      "published": "2026-12-26T23:52:32+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia",
+      "duplicate_of": "2bd3e35b1d498df8"
+    },
+    "eb78657d962ef4eb": {
+      "source": "ABC News",
+      "title": "Female rangers' unrivalled knowledge playing key role in feral pig fight",
+      "published": "2026-12-27T00:00:27+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "e99344ddff4a5694": {
+      "source": "SMH",
+      "title": "'Nasty collision' for Sydney Sixers fielder",
+      "published": "2026-12-27T00:05:58+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "4ec83ff236f471fa": {
+      "source": "The Age",
+      "title": "'Nasty collision' for Sydney Sixers fielder",
+      "published": "2026-12-27T00:05:58+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia",
+      "duplicate_of": "e99344ddff4a5694"
+    },
+    "88974587039bf2e4": {
+      "source": "ABC News",
+      "title": "US military repositions key aircraft near Cuba",
+      "published": "2026-12-27T00:07:02+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "33d23faf99ffa22d": {
+      "source": "SMH",
+      "title": "Sixers import to undergo surgery after brutal SCG collision",
+      "published": "2026-12-27T00:27:37+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "1e587dd76f3c6074": {
+      "source": "The Age",
+      "title": "Sixers import to undergo surgery after brutal SCG collision",
+      "published": "2026-12-27T00:27:37+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia",
+      "duplicate_of": "33d23faf99ffa22d"
+    },
+    "2b5cf048fc6debe0": {
+      "source": "ABC News",
+      "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+      "published": "2026-12-27T00:38:00+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "e1ef7b6b4409759f": {
+      "source": "ABC News",
+      "title": "Nature's air-con and a spiritual guide: Inside the secret life of banyan trees",
+      "published": "2026-12-27T01:00:35+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "82cd0241a3d06779": {
+      "source": "ABC News",
+      "title": "Electrolux says 18,000 customers' credit card details may be stolen",
+      "published": "2026-12-27T01:41:29+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "2c6a5d6bb700e24f": {
+      "source": "SMH",
+      "title": "From the CBD to Carlton: Melbourne\u2019s worst suburbs for bike theft",
+      "published": "2026-12-27T02:00:00+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "bdde60eaf8f925e9": {
+      "source": "SMH",
+      "title": "Robert Eggers makes Hollywood\u2019s darkest films. But one question left him reeling",
+      "published": "2026-12-27T02:00:00+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "dd58e493e1ba3dc4": {
+      "source": "The Age",
+      "title": "From the CBD to Carlton: Melbourne\u2019s worst suburbs for bike theft",
+      "published": "2026-12-27T02:00:00+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia",
+      "duplicate_of": "2c6a5d6bb700e24f"
+    },
+    "f1843e4f821d95c2": {
+      "source": "The Age",
+      "title": "Robert Eggers makes Hollywood\u2019s darkest films. But one question left him reeling",
+      "published": "2026-12-27T02:00:00+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia",
+      "duplicate_of": "bdde60eaf8f925e9"
+    },
+    "ba4307599ded530b": {
+      "source": "ABC News",
+      "title": "Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision",
+      "published": "2026-12-27T02:16:06+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "838b34800607cbff": {
+      "source": "ABC News",
+      "title": "Woman dead and man fighting for life following house fire south of Brisbane",
+      "published": "2026-12-27T02:31:34+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "0c9d10355bd182bb": {
+      "source": "ABC News",
+      "title": "Bunnings email raises possibility data breach is larger than first thought",
+      "published": "2026-12-27T02:36:05+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "f6f20f2b2c22b842": {
+      "source": "SMH",
+      "title": "Healthscope landlords win from its breakup, but some hospitals still in limbo",
+      "published": "2026-12-27T02:42:15+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "02f54f739476d8d1": {
+      "source": "The Age",
+      "title": "Healthscope landlords win from its breakup, but some hospitals still in limbo",
+      "published": "2026-12-27T02:42:15+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia",
+      "duplicate_of": "f6f20f2b2c22b842"
+    },
+    "1062af479492dcb9": {
+      "source": "SMH",
+      "title": "States just one crisis away from fiscal disaster",
+      "published": "2026-12-27T02:44:08+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "080a3d4b9e94a415": {
+      "source": "The Age",
+      "title": "States just one crisis away from fiscal disaster",
+      "published": "2026-12-27T02:44:08+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia",
+      "duplicate_of": "1062af479492dcb9"
+    },
+    "b3302504e3b3fcb4": {
+      "source": "SMH",
+      "title": "The uncomfortable question we now need to ask of Cameron Green",
+      "published": "2026-12-27T03:16:19+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "fadeffb5721fb1fe": {
+      "source": "The Age",
+      "title": "The uncomfortable question we now need to ask of Cameron Green",
+      "published": "2026-12-27T03:16:19+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia",
+      "duplicate_of": "b3302504e3b3fcb4"
+    },
+    "bfa95954882d05b7": {
+      "source": "ABC News",
+      "title": "'Grave fears' for kayaker who went missing on Boxing Day",
+      "published": "2026-12-27T03:37:02+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "182466f063f03b9e": {
+      "source": "ABC News",
+      "title": "Newcombe says de Minaur can crack world's top four",
+      "published": "2026-12-27T03:50:03+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "bcfd6455d4914772": {
+      "source": "SMH",
+      "title": "Woman dead and son fighting for life after late-night house fire",
+      "published": "2026-12-27T03:51:55+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia"
+    },
+    "cef88edb55a27ee3": {
+      "source": "The Age",
+      "title": "Woman dead and son fighting for life after late-night house fire",
+      "published": "2026-12-27T03:51:55+00:00",
+      "first_seen": "2026-12-27T14:25:41.687395+10:00",
+      "category": "australia",
+      "duplicate_of": "bcfd6455d4914772"
+    },
+    "52250b93bbec613a": {
+      "source": "ScienceDaily",
+      "title": "Scientists say the human family tree may need a radical rewrite",
+      "published": "2026-11-21T13:44:55+00:00",
+      "first_seen": "2026-12-27T14:25:44.232728+10:00",
+      "category": "archaeology"
+    },
+    "867c7b4988b20466": {
+      "source": "Marca",
+      "title": "Iglesias: \"El equipo ha hecho todos los m\u00e9ritos para llevarse la victoria\"",
+      "published": "2026-11-06T23:16:37+00:00",
+      "first_seen": "2026-12-27T14:25:49.605223+10:00",
+      "category": "football"
+    },
+    "62495bfaefb171d3": {
+      "source": "Marca",
+      "title": "Quique: \"Hay que dar valor al esfuerzo de los jugadores\"",
+      "published": "2026-11-06T23:16:46+00:00",
+      "first_seen": "2026-12-27T14:25:49.605223+10:00",
+      "category": "football"
+    },
+    "124b0d1f09a6bbfd": {
+      "source": "Marca",
+      "title": "Sivera: \"Cada punto cuenta y queda uno menos para el objetivo\"",
+      "published": "2026-11-06T23:22:12+00:00",
+      "first_seen": "2026-12-27T14:25:49.605223+10:00",
+      "category": "football"
+    },
+    "4de28296ed33328a": {
+      "source": "Marca",
+      "title": "Luis Garc\u00eda Plaza: \"Sivera estuvo tres a\u00f1os conmigo y no par\u00f3 ni un penalti\"",
+      "published": "2026-11-06T23:30:20+00:00",
+      "first_seen": "2026-12-27T14:25:49.605223+10:00",
+      "category": "football"
+    },
+    "b4f028696871a5b9": {
+      "source": "Marca",
+      "title": "Gim\u00e9nez: \"Al Cholo le debo la vida, desde los 19 a\u00f1os he estado con \u00e9l\"",
+      "published": "2026-11-07T06:10:52+00:00",
+      "first_seen": "2026-12-27T14:25:49.605223+10:00",
+      "category": "football"
+    },
+    "a9c3dba2200f2322": {
+      "source": "Marca",
+      "title": "La paradoja de Hugo Duro ante el Real Madrid",
+      "published": "2026-11-07T06:40:21+00:00",
+      "first_seen": "2026-12-27T14:25:49.605223+10:00",
+      "category": "football"
+    },
+    "07faaed6973d803f": {
+      "source": "Marca",
+      "title": "M\u00e1laga - Racing de Santander: horario, d\u00f3nde ver en TV y canal del partido de LaLiga EA Sports",
+      "published": "2026-11-07T07:14:42+00:00",
+      "first_seen": "2026-12-27T14:25:49.605223+10:00",
+      "category": "football"
+    },
+    "861055a4beb0a4bb": {
+      "source": "Marca",
+      "title": "\"Un multihomenaje para la eternidad\"",
+      "published": "2026-11-07T07:16:47+00:00",
+      "first_seen": "2026-12-27T14:25:49.605223+10:00",
+      "category": "football"
+    },
+    "824618a3b0739f1d": {
+      "source": "Marca",
+      "title": "A qu\u00e9 hora es el Espanyol - Deportivo: horario y d\u00f3nde ver hoy en TV y online el partido de LaLiga EA Sports",
+      "published": "2026-11-07T07:34:55+00:00",
+      "first_seen": "2026-12-27T14:25:49.605223+10:00",
+      "category": "football",
+      "duplicate_of": "a913f33258f452b1"
+    },
+    "7c8576d08a747ec8": {
+      "source": "Kicker",
+      "title": "Torwartwechsel bei ManCity? Maresca z\u00e4hlt Donnarumma an",
+      "published": "2026-12-26T23:19:00+00:00",
+      "first_seen": "2026-12-27T14:25:49.605223+10:00",
+      "category": "football"
     }
   }
 }

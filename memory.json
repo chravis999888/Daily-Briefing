@@ -2089,85 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-29T20:53:44.389692+00:00",
+  "last_gdelt_attempt": "2026-12-29T23:05:44.582174+00:00",
   "article_store": {
-    "fe7bc87ef59fe3a7": {
-      "source": "BBC News",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "published": "2026-12-22T20:13:34+00:00",
-      "first_seen": "2026-12-23T07:37:31.977091+10:00",
-      "category": "breaking"
-    },
-    "21e2ddca2280306d": {
-      "source": "BBC News",
-      "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
-      "published": "2026-12-22T20:27:10+00:00",
-      "first_seen": "2026-12-23T07:37:31.977091+10:00",
-      "category": "breaking"
-    },
-    "c553ed0756bc379b": {
-      "source": "Al Jazeera",
-      "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
-      "published": "2026-12-22T20:27:52+00:00",
-      "first_seen": "2026-12-23T07:37:31.977091+10:00",
-      "category": "breaking"
-    },
-    "b8985a4d698f355f": {
-      "source": "Al Jazeera",
-      "title": "Trump picks energy official Jarrod Agen as new White House comms director",
-      "published": "2026-12-22T20:57:10+00:00",
-      "first_seen": "2026-12-23T07:37:31.977091+10:00",
-      "category": "breaking"
-    },
-    "7341b04527a84760": {
-      "source": "Al Jazeera",
-      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-      "published": "2026-12-22T20:57:23+00:00",
-      "first_seen": "2026-12-23T07:37:31.977091+10:00",
-      "category": "breaking"
-    },
-    "85d287566307678c": {
-      "source": "Al Jazeera",
-      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-      "published": "2026-12-22T21:09:30+00:00",
-      "first_seen": "2026-12-23T07:37:31.977091+10:00",
-      "category": "breaking"
-    },
-    "4c07c62750817fa0": {
-      "source": "Al Jazeera",
-      "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
-      "published": "2026-12-22T21:19:02+00:00",
-      "first_seen": "2026-12-23T07:37:31.977091+10:00",
-      "category": "breaking"
-    },
-    "4a10713854a2cc74": {
-      "source": "Al Jazeera",
-      "title": "Blackouts and high prices dim Christmas in Cuba",
-      "published": "2026-12-22T21:21:46+00:00",
-      "first_seen": "2026-12-23T07:37:31.977091+10:00",
-      "category": "breaking"
-    },
-    "5e26065c19210e18": {
-      "source": "BBC News",
-      "title": "Severe weather threatens busy US holiday travel",
-      "published": "2026-12-22T21:24:46+00:00",
-      "first_seen": "2026-12-23T07:37:31.977091+10:00",
-      "category": "breaking"
-    },
-    "3d2d7a8e0192618b": {
-      "source": "Al Jazeera",
-      "title": "Are Hezbollah protests an existential fight?",
-      "published": "2026-12-22T21:26:19+00:00",
-      "first_seen": "2026-12-23T07:37:31.977091+10:00",
-      "category": "breaking"
-    },
-    "553fa085e7d7a674": {
-      "source": "Al Jazeera",
-      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-      "published": "2026-12-22T21:31:52+00:00",
-      "first_seen": "2026-12-23T07:37:31.977091+10:00",
-      "category": "breaking"
-    },
     "b703cd4e06b869e3": {
       "source": "BBC News",
       "title": "Teenager found with fatal stab wounds after crash",
@@ -17754,6 +17677,544 @@
       "published": "2026-12-29T20:45:22+00:00",
       "first_seen": "2026-12-30T07:26:03.490850+10:00",
       "category": "breaking"
+    },
+    "f2b44bfed3110191": {
+      "source": "Al Jazeera",
+      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+      "published": "2026-12-29T21:06:31+00:00",
+      "first_seen": "2026-12-30T09:06:05.696225+10:00",
+      "category": "breaking"
+    },
+    "6192cec3e02ae8d1": {
+      "source": "Al Jazeera",
+      "title": "Driver rescued alive after four days buried under snow in Kashmir",
+      "published": "2026-12-29T21:17:55+00:00",
+      "first_seen": "2026-12-30T09:06:05.696225+10:00",
+      "category": "breaking"
+    },
+    "c16f360222a70b84": {
+      "source": "Al Jazeera",
+      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+      "published": "2026-12-29T21:39:58+00:00",
+      "first_seen": "2026-12-30T09:06:05.696225+10:00",
+      "category": "breaking"
+    },
+    "0160d98cefe7fc7e": {
+      "source": "Al Jazeera",
+      "title": "Could Havana invoke Cuba\u2019s \u2018War of the Whole People\u2019 doctrine?",
+      "published": "2026-12-29T21:44:57+00:00",
+      "first_seen": "2026-12-30T09:06:05.696225+10:00",
+      "category": "breaking"
+    },
+    "98ecc744c67b6084": {
+      "source": "BBC News",
+      "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+      "published": "2026-12-29T22:12:18+00:00",
+      "first_seen": "2026-12-30T09:06:05.696225+10:00",
+      "category": "breaking"
+    },
+    "1a4380ed3dc201bb": {
+      "source": "BBC News",
+      "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
+      "published": "2026-12-29T22:29:51+00:00",
+      "first_seen": "2026-12-30T09:06:05.696225+10:00",
+      "category": "breaking"
+    },
+    "6a07ae7a300f8f58": {
+      "source": "SMH",
+      "title": "Why travelling hurts your back \u2013 and the simple habits that protect it",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "1717cdabbc186157": {
+      "source": "SMH",
+      "title": "This is ground zero for a globe-spanning disease. Here\u2019s why Australia should be worried",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "d2f649ee90d6d65b"
+    },
+    "fb3dc9df24a20ab0": {
+      "source": "SMH",
+      "title": "Case of mistaken identity as a wild party boy ends my dream job",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "9a1435ebf783f4e1": {
+      "source": "SMH",
+      "title": "Destination Art: The best exhibitions to see around Australia while on holiday",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "80adf87de27d25ea": {
+      "source": "SMH",
+      "title": "\u2018It\u2019s rattled me\u2019: Why the laws don\u2019t do enough to protect people like Joanne from attacks at work",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "baba3977f6d3ac03": {
+      "source": "SMH",
+      "title": "The hurdles lying in wait for WA politics in 2027",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "e5c210fa98cc049b": {
+      "source": "SMH",
+      "title": "The battle for bitcoin\u2019s future is about to begin",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "6c7fbb21d6bf3c7d": {
+      "source": "The Age",
+      "title": "Why travelling hurts your back \u2013 and the simple habits that protect it",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "6a07ae7a300f8f58"
+    },
+    "359fe0258a072421": {
+      "source": "The Age",
+      "title": "This is ground zero for a globe-spanning disease. Here\u2019s why Australia should be worried",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "d2f649ee90d6d65b"
+    },
+    "b02757bb23e3a068": {
+      "source": "The Age",
+      "title": "Case of mistaken identity as a wild party boy ends my dream job",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "fb3dc9df24a20ab0"
+    },
+    "cc7e556e57cebc4a": {
+      "source": "The Age",
+      "title": "Destination Art: The best exhibitions to see around Australia while on holiday",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "9a1435ebf783f4e1"
+    },
+    "ca3bad1221b6672e": {
+      "source": "The Age",
+      "title": "\u2018It\u2019s rattled me\u2019: Why the laws don\u2019t do enough to protect people like Joanne from attacks at work",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "80adf87de27d25ea"
+    },
+    "12ea8bd547d55387": {
+      "source": "The Age",
+      "title": "The hurdles lying in wait for WA politics in 2027",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "baba3977f6d3ac03"
+    },
+    "0a60fc7113f31a13": {
+      "source": "The Age",
+      "title": "The battle for bitcoin\u2019s future is about to begin",
+      "published": "2026-12-29T18:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "e5c210fa98cc049b"
+    },
+    "17e90a7357212d6b": {
+      "source": "SMH",
+      "title": "House hunting international: Five inspiring interior design destinations",
+      "published": "2026-12-29T18:15:29+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "f01a1d83884cfcab": {
+      "source": "The Age",
+      "title": "House hunting international: Five inspiring interior design destinations",
+      "published": "2026-12-29T18:15:29+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "17e90a7357212d6b"
+    },
+    "1e663626607244cc": {
+      "source": "ABC News",
+      "title": "Minutes after Trump gave the order, US planes descended on Cuba",
+      "published": "2026-12-29T18:51:54+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "518698d77e35fc82": {
+      "source": "ABC News",
+      "title": "Mine worker says safety warnings ignored before deadly explosion",
+      "published": "2026-12-29T18:55:54+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "562082a285bcd5df": {
+      "source": "SMH",
+      "title": "Fighting the tide: The multimillion-dollar operation to save this famous Australian beach",
+      "published": "2026-12-29T19:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "0b8a21336531cf6f": {
+      "source": "The Age",
+      "title": "Fighting the tide: The multimillion-dollar operation to save this famous Australian beach",
+      "published": "2026-12-29T19:00:00+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "562082a285bcd5df"
+    },
+    "dbe66ed0279fdc5a": {
+      "source": "ABC News",
+      "title": "Scuttled ship shows signs of life months after sinking as fish return",
+      "published": "2026-12-29T19:11:47+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "81614970f726dbce": {
+      "source": "SMH",
+      "title": "Google says hacker stole code for two of its newest AI models",
+      "published": "2026-12-29T19:24:12+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "c923cd76b5aee77e": {
+      "source": "The Age",
+      "title": "Google says hacker stole code for two of its newest AI models",
+      "published": "2026-12-29T19:24:12+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "81614970f726dbce"
+    },
+    "8543cc30bab2ae43": {
+      "source": "ABC News",
+      "title": "Woman killed by ute towing caravan at Cranbourne home",
+      "published": "2026-12-29T19:26:59+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "ba36c41161ace351": {
+      "source": "SMH",
+      "title": "An 11-year-old boy has just been enthroned as this country\u2019s new spiritual leader",
+      "published": "2026-12-29T19:28:22+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "7682e28a05ba997b": {
+      "source": "The Age",
+      "title": "An 11-year-old boy has just been enthroned as this country\u2019s new spiritual leader",
+      "published": "2026-12-29T19:28:22+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "ba36c41161ace351"
+    },
+    "965404f802f215ae": {
+      "source": "ABC News",
+      "title": "Renter's Sydney home too hot to sleep in her own bedroom",
+      "published": "2026-12-29T19:40:07+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "a3a5e2e73097cf74": {
+      "source": "ABC News",
+      "title": "School graduation marks milestone in Canberra family's fight for inclusion",
+      "published": "2026-12-29T19:40:36+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "d6548e7ba7cb8c31": {
+      "source": "ABC News",
+      "title": "Wildlife hospital treating up to 300 animals a day as demand surges",
+      "published": "2026-12-29T19:47:50+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "51299d20f8a36b08": {
+      "source": "ABC News",
+      "title": "Green hints at reason for failure to convert Test starts",
+      "published": "2026-12-29T19:51:28+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "06bd51f9c10ac513": {
+      "source": "ABC News",
+      "title": "Timber town ponders future as logging ban looms",
+      "published": "2026-12-29T20:01:12+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "3ec7d594f8eab37e": {
+      "source": "ABC News",
+      "title": "Queenslanders end 2026 sweltering through severe heatwave",
+      "published": "2026-12-29T20:19:57+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "4578f3606cd80bcc": {
+      "source": "ABC News",
+      "title": "US allies criticise Cuba strike as America points finger at Iran",
+      "published": "2026-12-29T20:31:36+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "8c920f392c49ea26": {
+      "source": "ABC News",
+      "title": "Google says Gemini AI code stolen by hackers in potential world first",
+      "published": "2026-12-29T20:47:01+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "fd1370af7a6c3973": {
+      "source": "ABC News",
+      "title": "Two major SA fires and a dozen small outbreaks contained by CFS crews",
+      "published": "2026-12-29T20:52:03+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "7258e1eb6ef4ee65": {
+      "source": "ABC News",
+      "title": "Alice Springs patient referred for urgent ultrasound left waiting for months",
+      "published": "2026-12-29T20:53:39+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "9fb4b80b20919b26": {
+      "source": "ABC News",
+      "title": "Sharks make oil rigs home, complicating infrastructure removal plans",
+      "published": "2026-12-29T21:01:40+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "24b90059c55f0bc3": {
+      "source": "ABC News",
+      "title": "Proteas star fined after bat hits spectator during Test win over England",
+      "published": "2026-12-29T21:12:42+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "f0bcc26a4d20ac73": {
+      "source": "ABC News",
+      "title": "Sydney Hobart overall winner expected today",
+      "published": "2026-12-29T21:32:04+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "e5f11c0cfbb692c0": {
+      "source": "SMH",
+      "title": "Smith keeps Australia alive amid retirement talk",
+      "published": "2026-12-29T21:37:11+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "99c3e1d9c14f25aa": {
+      "source": "The Age",
+      "title": "Smith keeps Australia alive amid retirement talk",
+      "published": "2026-12-29T21:37:11+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "e5f11c0cfbb692c0"
+    },
+    "c20c5198a90bbd6c": {
+      "source": "ABC News",
+      "title": "Fatal car fire on Sydney Harbour Bridge, motorists warned of delays",
+      "published": "2026-12-29T21:49:36+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "a03a2e1f4023c132": {
+      "source": "SMH",
+      "title": "Hundreds gather in Sydney to protest US strikes on Cuba",
+      "published": "2026-12-29T21:51:53+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "fd3ee9bdba621a69": {
+      "source": "The Age",
+      "title": "Hundreds gather in Sydney to protest US strikes on Cuba",
+      "published": "2026-12-29T21:51:53+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "a03a2e1f4023c132"
+    },
+    "96c1a2b04ba473f2": {
+      "source": "SMH",
+      "title": "Cool-change relief for Victoria but thousands remain without power",
+      "published": "2026-12-29T21:53:59+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "72d6641684e8faed": {
+      "source": "The Age",
+      "title": "Cool-change relief for Victoria but thousands remain without power",
+      "published": "2026-12-29T21:53:59+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "96c1a2b04ba473f2"
+    },
+    "0ae5bd1dd8d27331": {
+      "source": "SMH",
+      "title": "'Trump did his duty' by striking Cuba, says Mike Waltz",
+      "published": "2026-12-29T22:07:12+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "5fa0585533b63a98": {
+      "source": "The Age",
+      "title": "'Trump did his duty' by striking Cuba, says Mike Waltz",
+      "published": "2026-12-29T22:07:12+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "0ae5bd1dd8d27331"
+    },
+    "7f1da98ac20721cc": {
+      "source": "SMH",
+      "title": "One dead after car bursts into flames on Sydney Harbour Bridge",
+      "published": "2026-12-29T22:11:25+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "7a79fd38d6d77b6a": {
+      "source": "The Age",
+      "title": "One dead after car bursts into flames on Sydney Harbour Bridge",
+      "published": "2026-12-29T22:11:25+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "7f1da98ac20721cc"
+    },
+    "af98c43ccb9e7664": {
+      "source": "SMH",
+      "title": "Well-known figure in English cricket faces sexual assault and spiking charges",
+      "published": "2026-12-29T22:14:24+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "5d7dc8ab15efa2cd": {
+      "source": "The Age",
+      "title": "Well-known figure in English cricket faces sexual assault and spiking charges",
+      "published": "2026-12-29T22:14:24+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "af98c43ccb9e7664"
+    },
+    "f26e62e8a559d170": {
+      "source": "SMH",
+      "title": "Australia vs New Zealand LIVE: Steve Smith leads Aussie bats in desperate day five of the Boxing Day Test",
+      "published": "2026-12-29T22:28:54+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "d55240755397a39c": {
+      "source": "The Age",
+      "title": "Australia vs New Zealand LIVE: Steve Smith leads Aussie bats in desperate day five of the Boxing Day Test",
+      "published": "2026-12-29T22:28:54+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "f26e62e8a559d170"
+    },
+    "a7f6144f8a3b2771": {
+      "source": "ABC News",
+      "title": "Live: Black Caps seeking early wickets to set up MCG chase",
+      "published": "2026-12-29T22:31:36+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "79156fc6aa0568c9": {
+      "source": "ABC News",
+      "title": "Sophisticated hacking tool found on Grazia website",
+      "published": "2026-12-29T22:33:11+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "1fad2958df7aae18": {
+      "source": "SMH",
+      "title": "ASX set to rise; stocks drop on Wall Street as big tech pulls back",
+      "published": "2026-12-29T22:34:43+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia"
+    },
+    "f67920f6e944a8cd": {
+      "source": "The Age",
+      "title": "ASX set to rise; stocks drop on Wall Street as big tech pulls back",
+      "published": "2026-12-29T22:34:43+00:00",
+      "first_seen": "2026-12-30T09:06:06.222274+10:00",
+      "category": "australia",
+      "duplicate_of": "1fad2958df7aae18"
+    },
+    "819d463b2af74e06": {
+      "source": "PhysOrg",
+      "title": "Evolution does not always solve the biggest problem first",
+      "published": "2026-12-22T13:40:01+00:00",
+      "first_seen": "2026-12-30T09:06:09.054310+10:00",
+      "category": "archaeology"
+    },
+    "70e86a037836cb40": {
+      "source": "New Scientist",
+      "title": "Early South Americans camped at an oasis in the desert 12,300 years ago",
+      "published": "2026-12-22T14:31:31+00:00",
+      "first_seen": "2026-12-30T09:06:09.054310+10:00",
+      "category": "archaeology"
+    },
+    "680eff58a586991b": {
+      "source": "PhysOrg",
+      "title": "300,000-year-old DNA expands evolutionary history of four mammal lineages",
+      "published": "2026-12-22T16:00:04+00:00",
+      "first_seen": "2026-12-30T09:06:09.054310+10:00",
+      "category": "archaeology"
+    },
+    "41a9e36a7ccfa715": {
+      "source": "PhysOrg",
+      "title": "Study reveals how synonymous mutations shape thermal adaptation in oysters",
+      "published": "2026-12-22T16:40:01+00:00",
+      "first_seen": "2026-12-30T09:06:09.054310+10:00",
+      "category": "archaeology"
+    },
+    "245dd46f34d7aa24": {
+      "source": "PhysOrg",
+      "title": "Why parasitic space aliens could be the real Grinches",
+      "published": "2026-12-22T17:00:08+00:00",
+      "first_seen": "2026-12-30T09:06:09.054310+10:00",
+      "category": "archaeology"
+    },
+    "cb205add01629d9d": {
+      "source": "PhysOrg",
+      "title": "How did the ancestor of all complex organisms feed? A modern protist sheds light on our cellular 'great-grandfather'",
+      "published": "2026-12-22T18:40:05+00:00",
+      "first_seen": "2026-12-30T09:06:09.054310+10:00",
+      "category": "archaeology"
+    },
+    "0f1b5be72ea7586c": {
+      "source": "PhysOrg",
+      "title": "The magnetic navigation of turtle hatchlings shifts over time, study finds",
+      "published": "2026-12-22T19:00:03+00:00",
+      "first_seen": "2026-12-30T09:06:09.054310+10:00",
+      "category": "archaeology"
+    },
+    "a7fb0c3cc68a05c4": {
+      "source": "PhysOrg",
+      "title": "How sociality shapes genetic structure among hyena clans",
+      "published": "2026-12-22T19:30:01+00:00",
+      "first_seen": "2026-12-30T09:06:09.054310+10:00",
+      "category": "archaeology"
+    },
+    "5d13d369a6ba1307": {
+      "source": "Kicker",
+      "title": "Gala als Joker: Stach trifft bei Leeds-Sch\u00fctzenfest doppelt",
+      "published": "2026-12-29T22:02:19+00:00",
+      "first_seen": "2026-12-30T09:06:12.740348+10:00",
+      "category": "football"
+    },
+    "4be1acb25c8efe70": {
+      "source": "Kicker",
+      "title": "Donnarumma-Vertreter Rulli h\u00e4lt die Null: ManCity nur remis bei Everton",
+      "published": "2026-12-29T22:16:32+00:00",
+      "first_seen": "2026-12-30T09:06:12.740348+10:00",
+      "category": "football"
     }
   }
 }

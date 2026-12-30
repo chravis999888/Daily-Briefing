@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-30T01:44:00.572489+00:00",
+  "last_gdelt_attempt": "2026-12-30T04:59:44.596091+00:00",
   "article_store": {
     "2a2daf625470f91a": {
       "source": "BBC News",
@@ -17607,6 +17607,488 @@
       "published": "2026-12-30T02:22:06+00:00",
       "first_seen": "2026-12-30T12:53:47.127079+10:00",
       "category": "breaking"
+    },
+    "608c2e068ee5f060": {
+      "source": "BBC News",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "published": "2026-12-29T21:34:32+00:00",
+      "first_seen": "2026-12-30T15:00:06.481426+10:00",
+      "category": "breaking"
+    },
+    "bffe3366eb39263c": {
+      "source": "BBC News",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "published": "2026-12-30T01:03:49+00:00",
+      "first_seen": "2026-12-30T15:00:06.481426+10:00",
+      "category": "breaking"
+    },
+    "2c84dd21b9a808ea": {
+      "source": "Al Jazeera",
+      "title": "Yemen\u2019s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "published": "2026-12-30T02:30:36+00:00",
+      "first_seen": "2026-12-30T15:00:06.481426+10:00",
+      "category": "breaking"
+    },
+    "5caa8f604a1e8f98": {
+      "source": "BBC News",
+      "title": "New video games and industry trends to watch in 2027",
+      "published": "2026-12-30T02:56:15+00:00",
+      "first_seen": "2026-12-30T15:00:06.481426+10:00",
+      "category": "breaking"
+    },
+    "6b6f6d22e6add514": {
+      "source": "Al Jazeera",
+      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+      "published": "2026-12-30T02:59:33+00:00",
+      "first_seen": "2026-12-30T15:00:06.481426+10:00",
+      "category": "breaking"
+    },
+    "2c4a7a5a5ab653fc": {
+      "source": "Al Jazeera",
+      "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+      "published": "2026-12-30T04:01:48+00:00",
+      "first_seen": "2026-12-30T15:00:06.481426+10:00",
+      "category": "breaking"
+    },
+    "816edc1d1aa03f51": {
+      "source": "Al Jazeera",
+      "title": "At least 41 killed in truck crash in central Nigeria",
+      "published": "2026-12-30T04:05:12+00:00",
+      "first_seen": "2026-12-30T15:00:06.481426+10:00",
+      "category": "breaking"
+    },
+    "18729a9112b0668a": {
+      "source": "ABC News",
+      "title": "Sydney Hobart overall winner expected today",
+      "published": "2026-12-29T21:32:04+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "f0bcc26a4d20ac73"
+    },
+    "f6caa3d03293f1f2": {
+      "source": "ABC News",
+      "title": "Ancient rock art rediscovered with help of AI-equipped drones",
+      "published": "2026-12-29T23:35:46+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "3cbcdc63e1226ad7": {
+      "source": "ABC News",
+      "title": "Hawks players gather at club HQ following death of Jarman Impey",
+      "published": "2026-12-29T23:47:16+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "03a1007d00513b0a": {
+      "source": "ABC News",
+      "title": "Australian champion heading to US bronc bucking bonanza",
+      "published": "2026-12-30T01:02:41+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "0ea50c148990934c": {
+      "source": "SMH",
+      "title": "Australia\u2019s east coast braces for summer scorcher",
+      "published": "2026-12-30T01:09:12+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "a400b72ad5df774e": {
+      "source": "The Age",
+      "title": "Australia\u2019s east coast braces for summer scorcher",
+      "published": "2026-12-30T01:09:12+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "0ea50c148990934c"
+    },
+    "dc0e1b02c40c785b": {
+      "source": "SMH",
+      "title": "Hawks fans leave heartfelt tributes for Jarman Impey",
+      "published": "2026-12-30T01:10:54+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "11c191add11c077d": {
+      "source": "The Age",
+      "title": "Hawks fans leave heartfelt tributes for Jarman Impey",
+      "published": "2026-12-30T01:10:54+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "dc0e1b02c40c785b"
+    },
+    "7d12ad7956d8d32f": {
+      "source": "SMH",
+      "title": "US claims Cuba had capability to strike US",
+      "published": "2026-12-30T01:11:19+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "120e3af13675c4e1": {
+      "source": "The Age",
+      "title": "US claims Cuba had capability to strike US",
+      "published": "2026-12-30T01:11:19+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "7d12ad7956d8d32f"
+    },
+    "d9f1607088d4fcf6": {
+      "source": "SMH",
+      "title": "Thousands of festival goers return to Beyond the Valley",
+      "published": "2026-12-30T01:13:36+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "ce3625c09f0d7e3a": {
+      "source": "The Age",
+      "title": "Thousands of festival goers return to Beyond the Valley",
+      "published": "2026-12-30T01:13:36+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "d9f1607088d4fcf6"
+    },
+    "5d9b206b4b8b5196": {
+      "source": "ABC News",
+      "title": "Prosecutor casts doubt on Elizabeth Holmes's fraud appeal",
+      "published": "2026-12-30T01:51:16+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "2e0d22e8f40b6009": {
+      "source": "SMH",
+      "title": "The AI float that may determine the sharemarket\u2019s fate in 2027",
+      "published": "2026-12-30T01:56:04+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "f6756b5260e9511a": {
+      "source": "The Age",
+      "title": "The AI float that may determine the sharemarket\u2019s fate in 2027",
+      "published": "2026-12-30T01:56:04+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "2e0d22e8f40b6009"
+    },
+    "5d7fab70b0d3e4da": {
+      "source": "ABC News",
+      "title": "Family of capsized kayakers rescued after drifting from shore",
+      "published": "2026-12-30T01:59:46+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "011a7a5ea2f49068": {
+      "source": "SMH",
+      "title": "Beyond Lululemon and grip socks: Why everyone is obsessed with Pilates",
+      "published": "2026-12-30T02:17:28+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "a61704c2fb7e3346": {
+      "source": "The Age",
+      "title": "Beyond Lululemon and grip socks: Why everyone is obsessed with Pilates",
+      "published": "2026-12-30T02:17:28+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "011a7a5ea2f49068"
+    },
+    "0fe8e5dc3fead001": {
+      "source": "SMH",
+      "title": "Hull cop crushing 5-0 defeat",
+      "published": "2026-12-30T02:23:34+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "b199c44a39bee8e2": {
+      "source": "The Age",
+      "title": "Hull cop crushing 5-0 defeat",
+      "published": "2026-12-30T02:23:34+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "0fe8e5dc3fead001"
+    },
+    "e50b97a46e813384": {
+      "source": "ABC News",
+      "title": "EV company urges customers to ground trucks after charging station fire",
+      "published": "2026-12-30T02:27:31+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "385dee207aa340e5": {
+      "source": "ABC News",
+      "title": "WNBL insists it is not affected by recent refereeing controversies",
+      "published": "2026-12-30T02:37:31+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "91c14044bafb076b": {
+      "source": "SMH",
+      "title": "The sun rises again on a brand-new era of Baywatch",
+      "published": "2026-12-30T02:57:24+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "b0a60e557a5c81c6": {
+      "source": "The Age",
+      "title": "The sun rises again on a brand-new era of Baywatch",
+      "published": "2026-12-30T02:57:24+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "91c14044bafb076b"
+    },
+    "83408d1ac390f026": {
+      "source": "SMH",
+      "title": "Greens and gold: WA\u2019s 10 best plant-based dishes of 2026",
+      "published": "2026-12-30T02:57:56+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "a0222030d46abb70": {
+      "source": "The Age",
+      "title": "Greens and gold: WA\u2019s 10 best plant-based dishes of 2026",
+      "published": "2026-12-30T02:57:56+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "83408d1ac390f026"
+    },
+    "20d108f31e1033a5": {
+      "source": "ABC News",
+      "title": "Where to catch the fireworks in your city this New Year's Eve",
+      "published": "2026-12-30T03:02:07+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "66a6e58fb847aa65": {
+      "source": "SMH",
+      "title": "The big January 1 shake-up: Every new law, fee hike and payment boost explained",
+      "published": "2026-12-30T03:07:50+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "ebd45cc391ce3972": {
+      "source": "The Age",
+      "title": "The big January 1 shake-up: Every new law, fee hike and payment boost explained",
+      "published": "2026-12-30T03:07:50+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "66a6e58fb847aa65"
+    },
+    "6ecac71356290c20": {
+      "source": "SMH",
+      "title": "Sydneysiders raced to beat the heat. Then the temperature fell 10 degrees",
+      "published": "2026-12-30T03:23:22+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "369a7d66bd4599a5": {
+      "source": "The Age",
+      "title": "Sydneysiders raced to beat the heat. Then the temperature fell 10 degrees",
+      "published": "2026-12-30T03:23:22+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "6ecac71356290c20"
+    },
+    "3eac8407c914b3a2": {
+      "source": "SMH",
+      "title": "Garbo strike hits 80,000 homes",
+      "published": "2026-12-30T03:24:01+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "3d7214cfd73e3dd6": {
+      "source": "The Age",
+      "title": "Garbo strike hits 80,000 homes",
+      "published": "2026-12-30T03:24:01+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "3eac8407c914b3a2"
+    },
+    "901418952a1c1aec": {
+      "source": "SMH",
+      "title": "Claude users furious over hidden scanner in AI giant\u2019s app",
+      "published": "2026-12-30T03:40:48+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "8d80ed1fe15bd94a": {
+      "source": "The Age",
+      "title": "Claude users furious over hidden scanner in AI giant\u2019s app",
+      "published": "2026-12-30T03:40:48+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "901418952a1c1aec"
+    },
+    "9ad609cca6184edb": {
+      "source": "ABC News",
+      "title": "Police condemn antisemitic graffiti sprayed in Newcastle's CBD",
+      "published": "2026-12-30T03:53:50+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "bb7e82c63b74aeba": {
+      "source": "SMH",
+      "title": "The 10 best new podcasts of 2026",
+      "published": "2026-12-30T04:00:00+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "70328216ca174dee": {
+      "source": "The Age",
+      "title": "The 10 best new podcasts of 2026",
+      "published": "2026-12-30T04:00:00+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "bb7e82c63b74aeba"
+    },
+    "33a7704db61403d3": {
+      "source": "SMH",
+      "title": "Steve Smith\u2019s eyebrow-raising response to speculation over his Test future",
+      "published": "2026-12-30T04:12:15+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "8fa226193b2065ae": {
+      "source": "The Age",
+      "title": "Steve Smith\u2019s eyebrow-raising response to speculation over his Test future",
+      "published": "2026-12-30T04:12:15+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "33a7704db61403d3"
+    },
+    "9175893a0a061ae9": {
+      "source": "ABC News",
+      "title": "Steve Smith says he is unsure whether this is his last MCG Test",
+      "published": "2026-12-30T04:27:13+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "9dc14bf4ef7cc577": {
+      "source": "SMH",
+      "title": "Trump suggests Iran may be source of \u2018powerful\u2019 Cuban weapons",
+      "published": "2026-12-30T04:35:48+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "5839ad597eadf44b": {
+      "source": "The Age",
+      "title": "Trump suggests Iran may be source of \u2018powerful\u2019 Cuban weapons",
+      "published": "2026-12-30T04:35:48+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "9dc14bf4ef7cc577"
+    },
+    "b36e7719c9aeb480": {
+      "source": "SMH",
+      "title": "\u2018This will never feel real\u2019: Heartbroken teammate\u2019s touching tribute to Jarman Impey",
+      "published": "2026-12-30T04:37:01+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "60cb0d2ca108b3c2": {
+      "source": "The Age",
+      "title": "\u2018This will never feel real\u2019: Heartbroken teammate\u2019s touching tribute to Jarman Impey",
+      "published": "2026-12-30T04:37:01+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "b36e7719c9aeb480"
+    },
+    "119b590f072a3bf4": {
+      "source": "SMH",
+      "title": "Smith walks off in potential MCG farewell",
+      "published": "2026-12-30T04:40:15+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "20c9c798e0fe43ee": {
+      "source": "The Age",
+      "title": "Smith walks off in potential MCG farewell",
+      "published": "2026-12-30T04:40:15+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "119b590f072a3bf4"
+    },
+    "f88e9be2abb37718": {
+      "source": "ABC News",
+      "title": "The honey biscuit's journey from medieval Europe to modern South Australia",
+      "published": "2026-12-30T04:40:33+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "a7b45dbe37513af2": {
+      "source": "ABC News",
+      "title": "Dry lightning starts bushfires in Tasmania's south-west wilderness",
+      "published": "2026-12-30T04:50:17+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "321aac7ec864db3f": {
+      "source": "SMH",
+      "title": "Victoria\u2019s jet-ski laws are among the world\u2019s toughest. Many say we can get tougher",
+      "published": "2026-12-30T04:50:53+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "c2f5ae4d95d0c352": {
+      "source": "The Age",
+      "title": "Victoria\u2019s jet-ski laws are among the world\u2019s toughest. Many say we can get tougher",
+      "published": "2026-12-30T04:50:53+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia",
+      "duplicate_of": "321aac7ec864db3f"
+    },
+    "6968a2fc4816f713": {
+      "source": "ABC News",
+      "title": "How 'driving force' Jarman Impey led for First Nations players",
+      "published": "2026-12-30T04:56:50+00:00",
+      "first_seen": "2026-12-30T15:00:10.199506+10:00",
+      "category": "australia"
+    },
+    "a306dda69147085b": {
+      "source": "ScienceDaily",
+      "title": "30,000-year-old DNA reveals Ice Age Europeans were far more connected than we thought",
+      "published": "2026-11-02T07:30:31+00:00",
+      "first_seen": "2026-12-30T15:00:16.036809+10:00",
+      "category": "archaeology"
+    },
+    "ee8e94e77f159e11": {
+      "source": "ScienceDaily",
+      "title": "DNA on the Shroud of Turin reveals centuries of hidden secrets",
+      "published": "2026-11-09T02:48:24+00:00",
+      "first_seen": "2026-12-30T15:00:16.036809+10:00",
+      "category": "archaeology"
+    },
+    "26a43bf189764936": {
+      "source": "New Scientist",
+      "title": "The most enduring mysteries of human evolution and how we\u2019ll crack them",
+      "published": "2026-11-30T16:00:00+00:00",
+      "first_seen": "2026-12-30T15:00:16.036809+10:00",
+      "category": "archaeology"
+    },
+    "54d47b81ccbeab6c": {
+      "source": "ScienceDaily",
+      "title": "Ancient skulls challenge decades of thinking about human evolution",
+      "published": "2026-12-01T01:32:12+00:00",
+      "first_seen": "2026-12-30T15:00:16.036809+10:00",
+      "category": "archaeology"
+    },
+    "907960e7b8f6264f": {
+      "source": "New Scientist",
+      "title": "When did humans first start collecting souvenirs and mementoes?",
+      "published": "2026-12-07T18:00:00+00:00",
+      "first_seen": "2026-12-30T15:00:16.036809+10:00",
+      "category": "archaeology"
+    },
+    "d994e934fb604d6b": {
+      "source": "New Scientist",
+      "title": "How\u00a0I created\u00a0a winter\u00a0feast using the foraging techniques of ancient humans",
+      "published": "2026-12-15T16:00:00+00:00",
+      "first_seen": "2026-12-30T15:00:16.036809+10:00",
+      "category": "archaeology"
+    },
+    "e6e44090f508cddc": {
+      "source": "Kicker",
+      "title": "Luis Enriques Vorahnung: Was ist nur mit Donnarumma los?",
+      "published": "2026-12-29T23:17:32+00:00",
+      "first_seen": "2026-12-30T15:00:21.190895+10:00",
+      "category": "football"
     }
   }
 }

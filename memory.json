@@ -2089,628 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2026-12-31T19:35:22.324635+00:00",
+  "last_gdelt_attempt": "2026-12-31T22:26:13.259449+00:00",
   "article_store": {
-    "84544f6263de33ea": {
-      "source": "BBC News",
-      "title": "Smithfield Market holds Christmas Eve meat auction",
-      "published": "2026-12-24T15:56:56+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "9fb3abc0173a649f": {
-      "source": "Al Jazeera",
-      "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
-      "published": "2026-12-24T16:57:21+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "ae2dbebc89d8574a": {
-      "source": "Al Jazeera",
-      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-      "published": "2026-12-24T17:00:29+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "befa800908723606": {
-      "source": "Al Jazeera",
-      "title": "Manchester United need \u2018warriors\u2019 in January transfer window: Pochettino",
-      "published": "2026-12-24T17:21:51+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "3df4ce7ed14b571a": {
-      "source": "BBC News",
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "published": "2026-12-24T17:33:06+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "9b2ec513364fd0e2": {
-      "source": "Al Jazeera",
-      "title": "Yemen\u2019s children take on the burden of feeding families as war rages",
-      "published": "2026-12-24T17:38:04+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "11bee92721dce8fd": {
-      "source": "Al Jazeera",
-      "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
-      "published": "2026-12-24T17:56:22+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "89232e17b0f81bbd": {
-      "source": "Al Jazeera",
-      "title": "Ethiopia\u2019s Abiy warns Sudan\u2019s paramilitary RSF to stay away from border",
-      "published": "2026-12-24T18:01:52+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "cb84cfdd28e45384": {
-      "source": "BBC News",
-      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-      "published": "2026-12-24T18:08:52+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "81b3c46525b6bf09": {
-      "source": "Al Jazeera",
-      "title": "Hezbollah pauses protests for Christmas as Lebanon\u2019s PM condemns rioters",
-      "published": "2026-12-24T18:38:02+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "45a5a915f2ab514d": {
-      "source": "Al Jazeera",
-      "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
-      "published": "2026-12-24T18:51:14+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "6f3f7641ba4a2fb2": {
-      "source": "Al Jazeera",
-      "title": "UFO transparency or political distraction? Critics doubt Trump\u2019s disclosure",
-      "published": "2026-12-24T19:17:56+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "308e7476652dae99": {
-      "source": "Al Jazeera",
-      "title": "Three killed, several injured in Damascus taxi explosion",
-      "published": "2026-12-24T19:28:18+00:00",
-      "first_seen": "2026-12-25T05:46:47.875686+10:00",
-      "category": "breaking"
-    },
-    "87d12466bcb3040e": {
-      "source": "SMH",
-      "title": "Lightning strike kills six at soccer tournament in South Africa",
-      "published": "2026-12-24T15:24:12+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "f3476a8b4a8cb2d2": {
-      "source": "The Age",
-      "title": "Lightning strike kills six at soccer tournament in South Africa",
-      "published": "2026-12-24T15:24:12+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "87d12466bcb3040e"
-    },
-    "ebc4fb6e69440dc9": {
-      "source": "SMH",
-      "title": "Suicide bomber kills dozens of mourners at a funeral in Pakistan",
-      "published": "2026-12-24T16:49:14+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "d609285eacd4aa87": {
-      "source": "The Age",
-      "title": "Suicide bomber kills dozens of mourners at a funeral in Pakistan",
-      "published": "2026-12-24T16:49:14+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "ebc4fb6e69440dc9"
-    },
-    "a80bff6a1362f16c": {
-      "source": "SMH",
-      "title": "The European river cruise that goes sideways",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "36db028bc06a6da3": {
-      "source": "SMH",
-      "title": "The best tips from gastroenterologists for avoiding heartburn at Christmas",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "239fce2394cec11d": {
-      "source": "SMH",
-      "title": "The best Boxing Day sales to shop in 2026",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "f4701ef4d18551c7": {
-      "source": "SMH",
-      "title": "Mid-century vibes, The Block and a $50m stunner: Best beach houses of 2026",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "a0032126f37ac51d": {
-      "source": "SMH",
-      "title": "Bureaucratic block: Public servants revealed as the worst stallers of NSW reforms",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "cb2fcda500d6544d": {
-      "source": "SMH",
-      "title": "Heroes of the world in 2026",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "2eb70309456398d8": {
-      "source": "SMH",
-      "title": "Tourists chasing Santa and Northern Lights push Finnish city to its limit",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "feb734ad16a1fd25": {
-      "source": "SMH",
-      "title": "Chris worked at David Jones for 28 years. He says one habit cost the company its edge",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "6bf52c3109404684": {
-      "source": "SMH",
-      "title": "The shocking figure that shows the mental cost of renting",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "403cba02939c61fa": {
-      "source": "SMH",
-      "title": "Think losing to the Kiwis was bad? It\u2019s about to get a whole lot worse for this Australian team",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "dd156b0282b01b50": {
-      "source": "SMH",
-      "title": "The two words staff were told to stop using as costs jumped for NGV\u2019s new Fox gallery",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "96824f4d9a1638c6": {
-      "source": "SMH",
-      "title": "HBO\u2019s \u2018Harry Potter\u2019 TV series is a high-stakes streaming gamble",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "a9b69f505ae7730d": {
-      "source": "SMH",
-      "title": "I took up swimming. Here\u2019s how it could help fix me \u2013 and the economy",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "5f6984a0cc36b768": {
-      "source": "The Age",
-      "title": "The European river cruise that goes sideways",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "a80bff6a1362f16c"
-    },
-    "6352b7ed5f485b08": {
-      "source": "The Age",
-      "title": "The best tips from gastroenterologists for avoiding heartburn at Christmas",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "36db028bc06a6da3"
-    },
-    "8dec829826b4ff51": {
-      "source": "The Age",
-      "title": "The best Boxing Day sales to shop in 2026",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "239fce2394cec11d"
-    },
-    "455d11cfa3083870": {
-      "source": "The Age",
-      "title": "Mid-century vibes, The Block and a $50m stunner: Best beach houses of 2026",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "f4701ef4d18551c7"
-    },
-    "e2ae97baad62e4f6": {
-      "source": "The Age",
-      "title": "Heroes of the world in 2026",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "fd0a7f6c405d0fe5": {
-      "source": "The Age",
-      "title": "Tourists chasing Santa and Northern Lights push Finnish city to its limit",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "2eb70309456398d8"
-    },
-    "9fa8d7db3813db9f": {
-      "source": "The Age",
-      "title": "Chris worked at David Jones for 28 years. He says one habit cost the company its edge",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "feb734ad16a1fd25"
-    },
-    "f3c5df5731e348a5": {
-      "source": "The Age",
-      "title": "The shocking figure that shows the mental cost of renting",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "6bf52c3109404684"
-    },
-    "e39b4659a83f563f": {
-      "source": "The Age",
-      "title": "Think losing to the Kiwis was bad? It\u2019s about to get a whole lot worse for this Australian team",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "403cba02939c61fa"
-    },
-    "69bb2e31d8c5768d": {
-      "source": "The Age",
-      "title": "The two words staff were told to stop using as costs jumped for NGV\u2019s new Fox gallery",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "dd156b0282b01b50"
-    },
-    "f556751e488cc87a": {
-      "source": "The Age",
-      "title": "HBO\u2019s \u2018Harry Potter\u2019 TV series is a high-stakes streaming gamble",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "96824f4d9a1638c6"
-    },
-    "7e86883d3f1336b5": {
-      "source": "The Age",
-      "title": "I took up swimming. Here\u2019s how it could help fix me \u2013 and the economy",
-      "published": "2026-12-24T18:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "a9b69f505ae7730d"
-    },
-    "548fa7962c73e7a7": {
-      "source": "ABC News",
-      "title": "The long and fraught road to rebooting Harry Potter",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "fdd0b5767708e3c1": {
-      "source": "ABC News",
-      "title": "Friendships, fathers and sons \u2013 Caliban's Sydney-Hobart journey",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "65e1921f97e7a8cb": {
-      "source": "ABC News",
-      "title": "Rural communities fear 'flying blind' after mobile failures during fires",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "9fba05161aa8390a": {
-      "source": "ABC News",
-      "title": "Calls to expand use of air traffic control simulator to fix shortages",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "690b511262068d55": {
-      "source": "ABC News",
-      "title": "My friendships in the water spilled into everyday life",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "c5168dd1d5a30c26": {
-      "source": "ABC News",
-      "title": "What keeps It\u2019s a Wonderful Life sparkling, 80 years on?",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "2fa86fc561f3fb11": {
-      "source": "ABC News",
-      "title": "Friday news quiz: A Royal Christmas, truckloads of prawns and festive fruit",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "d24e56a2cc6e8687": {
-      "source": "ABC News",
-      "title": "How to watch and follow Australia and New Zealand in the Boxing Day Test",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "e635b44f086a6d87": {
-      "source": "ABC News",
-      "title": "Collapse of Victorian energy company referred to federal police",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "0b4887c82e0f7492": {
-      "source": "SMH",
-      "title": "Why Lindt cancelled its Christmas party for first time in its 181-year history",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "fbfea19ae37e4b52": {
-      "source": "SMH",
-      "title": "All is bright: How the world lights up for Christmas",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "e53f578484ad4dee": {
-      "source": "SMH",
-      "title": "I\u2019m seeing a mood that goes deeper than politics. It\u2019s on our roads, in our shops and at our schools",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "9e52434cf5523d7b": {
-      "source": "The Age",
-      "title": "Why Lindt cancelled its Christmas party for first time in its 181-year history",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "0b4887c82e0f7492"
-    },
-    "3a1f9d919d0ded6b": {
-      "source": "The Age",
-      "title": "All is bright: How the world lights up for Christmas",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "fbfea19ae37e4b52"
-    },
-    "f9dbf1dd783a1f4f": {
-      "source": "The Age",
-      "title": "I\u2019m seeing a mood that goes deeper than politics. It\u2019s on our roads, in our shops and at our schools",
-      "published": "2026-12-24T18:30:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "e53f578484ad4dee"
-    },
-    "958332bb208b4c22": {
-      "source": "SMH",
-      "title": "700-year-old masterpieces almost sold for $300 expected to fetch millions",
-      "published": "2026-12-24T18:55:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "53b895eb19bfd698": {
-      "source": "The Age",
-      "title": "700-year-old masterpieces almost sold for $300 expected to fetch millions",
-      "published": "2026-12-24T18:55:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "958332bb208b4c22"
-    },
-    "aced2d6abea18cb2": {
-      "source": "ABC News",
-      "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
-      "published": "2026-12-24T18:55:23+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "4af67a9a8d2ab627": {
-      "source": "ABC News",
-      "title": "Experts weigh in on whether US military training off Cuba may lead to an attack",
-      "published": "2026-12-24T18:59:20+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "615f04d46dac41dd": {
-      "source": "ABC News",
-      "title": "Christmas special time to keep Macanese culture alive for Sydney diaspora",
-      "published": "2026-12-24T19:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "e00499eaf8fd5700": {
-      "source": "SMH",
-      "title": "\u2018It\u2019s bloody marvellous\u2019: The families opting out of Christmas chaos and stress",
-      "published": "2026-12-24T19:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "e2d68bcd0d4bbe61": {
-      "source": "The Age",
-      "title": "\u2018It\u2019s bloody marvellous\u2019: The families opting out of Christmas chaos and stress",
-      "published": "2026-12-24T19:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia",
-      "duplicate_of": "e00499eaf8fd5700"
-    },
-    "d4b7f65ea89de912": {
-      "source": "ABC News",
-      "title": "Indonesian church leaders raise three-finger salute before Christmas",
-      "published": "2026-12-24T19:03:22+00:00",
-      "first_seen": "2026-12-25T05:46:48.405744+10:00",
-      "category": "australia"
-    },
-    "4007391fed8c4dbe": {
-      "source": "ScienceDaily",
-      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
-      "published": "2026-12-17T02:04:31+00:00",
-      "first_seen": "2026-12-25T05:46:50.555959+10:00",
-      "category": "archaeology"
-    },
-    "af794cbfc82c1828": {
-      "source": "ScienceDaily",
-      "title": "Ancient \u201cpenis worms\u201d hold genetic secrets from the dawn of animal life",
-      "published": "2026-12-17T11:43:09+00:00",
-      "first_seen": "2026-12-25T05:46:50.555959+10:00",
-      "category": "archaeology"
-    },
-    "7235c2aecec65484": {
-      "source": "PhysOrg",
-      "title": "What makes human brain plasticity and maturation unique?",
-      "published": "2026-12-24T14:40:01+00:00",
-      "first_seen": "2026-12-25T05:46:50.555959+10:00",
-      "category": "archaeology"
-    },
-    "36ce94003d0d47f5": {
-      "source": "PhysOrg",
-      "title": "Bacteria can share defenses against viruses, a potential hurdle for phage therapy",
-      "published": "2026-12-24T16:00:06+00:00",
-      "first_seen": "2026-12-25T05:46:50.555959+10:00",
-      "category": "archaeology"
-    },
-    "386e2af598d997ec": {
-      "source": "Kicker",
-      "title": "Verdorbene Weihnachten f\u00fcr Tuchel und Senft: Wenn Trainer vor den Feiertagen gehen m\u00fcssen",
-      "published": "2026-12-24T14:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:54.303728+10:00",
-      "category": "football"
-    },
-    "2183f88a9051a167": {
-      "source": "Kicker",
-      "title": "\"Breiter und besser aufgestellt\": Toppt Bonn die Vorsaison und einen Vereinsrekord?",
-      "published": "2026-12-24T14:00:00+00:00",
-      "first_seen": "2026-12-25T05:46:54.303728+10:00",
-      "category": "football"
-    },
-    "fbb160cb0533c7d9": {
-      "source": "Kicker",
-      "title": "Fr\u00fcherer HSV-Profi Soler verstorben",
-      "published": "2026-12-24T14:25:22+00:00",
-      "first_seen": "2026-12-25T05:46:54.303728+10:00",
-      "category": "football"
-    },
-    "57391db8972bc85f": {
-      "source": "Kicker",
-      "title": "Raphinha, Mbapp\u00e9 und Co.: Die Top-Torsch\u00fctzen in den europ\u00e4ischen Ligen",
-      "published": "2026-12-24T14:55:00+00:00",
-      "first_seen": "2026-12-25T05:46:54.303728+10:00",
-      "category": "football"
-    },
-    "72ac723b007399d1": {
-      "source": "BBC News",
-      "title": "The snow art Christmas scenes that have taken over part of Glasgow",
-      "published": "2026-12-24T06:04:42+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "bc289f88ca6b4864": {
-      "source": "BBC News",
-      "title": "Take on BBC Sport's Christmas crossword",
-      "published": "2026-12-24T06:27:38+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "264f1bc7ee3d15d5": {
-      "source": "BBC News",
-      "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
-      "published": "2026-12-24T17:40:07+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "fad42259d60e3f1e": {
-      "source": "BBC News",
-      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-      "published": "2026-12-24T19:16:27+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "7e060d402c8349dc": {
-      "source": "Al Jazeera",
-      "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-      "published": "2026-12-24T19:36:19+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "ebbd4b2eac8a5f3c": {
-      "source": "Al Jazeera",
-      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-      "published": "2026-12-24T19:52:23+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "7bb4da8efbe086ea": {
-      "source": "Al Jazeera",
-      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-      "published": "2026-12-24T20:19:29+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "7c44e60729b1ad78": {
-      "source": "Al Jazeera",
-      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-      "published": "2026-12-24T20:24:59+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "86a7d3e3f84789bb": {
-      "source": "Al Jazeera",
-      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "published": "2026-12-24T20:30:39+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "94646b45f2aca900": {
-      "source": "BBC News",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "published": "2026-12-24T20:54:43+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "eaca27952e151f98": {
-      "source": "BBC News",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "published": "2026-12-24T20:56:02+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "243f9e09c556cfc0": {
-      "source": "BBC News",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "published": "2026-12-24T21:22:33+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
-    "6a76146aa1ed0486": {
-      "source": "Al Jazeera",
-      "title": "The UN\u2019s blue helmets: Who risks their lives to keep the peace?",
-      "published": "2026-12-24T21:29:16+00:00",
-      "first_seen": "2026-12-25T07:44:55.931344+10:00",
-      "category": "breaking"
-    },
     "339b0ec4fbb417ec": {
       "source": "Al Jazeera",
       "title": "What\u2019s behind the record $1 trillion US holiday shopping spree?",
@@ -18335,6 +17715,83 @@
       "published": "2026-12-31T17:58:05+00:00",
       "first_seen": "2027-01-01T05:35:52.121330+10:00",
       "category": "football"
+    },
+    "f54813cacea087f8": {
+      "source": "Al Jazeera",
+      "title": "\u2018Nothing changed\u2019 in Israeli violations of Palestinian rights in 2026: UN",
+      "published": "2026-12-31T19:25:01+00:00",
+      "first_seen": "2027-01-01T08:26:37.506175+10:00",
+      "category": "breaking"
+    },
+    "c50d92bbfc8a2b78": {
+      "source": "Al Jazeera",
+      "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+      "published": "2026-12-31T19:42:42+00:00",
+      "first_seen": "2027-01-01T08:26:37.506175+10:00",
+      "category": "breaking"
+    },
+    "2e4593119e3d14d5": {
+      "source": "Al Jazeera",
+      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+      "published": "2026-12-31T19:53:38+00:00",
+      "first_seen": "2027-01-01T08:26:37.506175+10:00",
+      "category": "breaking"
+    },
+    "9227cc76ef088fcf": {
+      "source": "Al Jazeera",
+      "title": "Cities across the world are welcoming 2027",
+      "published": "2026-12-31T20:14:31+00:00",
+      "first_seen": "2027-01-01T08:26:37.506175+10:00",
+      "category": "breaking"
+    },
+    "7c6c90fe68789625": {
+      "source": "Al Jazeera",
+      "title": "Gurez avalanche in Kashmir region reported days after it struck",
+      "published": "2026-12-31T20:28:53+00:00",
+      "first_seen": "2027-01-01T08:26:37.506175+10:00",
+      "category": "breaking"
+    },
+    "fdbd6a6fc17026a5": {
+      "source": "Al Jazeera",
+      "title": "Colombian president warns of \u2018intensified offensive\u2019 after new drone attack",
+      "published": "2026-12-31T20:34:16+00:00",
+      "first_seen": "2027-01-01T08:26:37.506175+10:00",
+      "category": "breaking"
+    },
+    "74c91a97599105c9": {
+      "source": "Al Jazeera",
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "published": "2026-12-31T20:46:16+00:00",
+      "first_seen": "2027-01-01T08:26:37.506175+10:00",
+      "category": "breaking"
+    },
+    "1785000c7b4fa896": {
+      "source": "Al Jazeera",
+      "title": "Lula excludes former environment minister from new cabinet",
+      "published": "2026-12-31T20:56:00+00:00",
+      "first_seen": "2027-01-01T08:26:37.506175+10:00",
+      "category": "breaking"
+    },
+    "cb769f2618bb3836": {
+      "source": "Al Jazeera",
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "published": "2026-12-31T21:17:56+00:00",
+      "first_seen": "2027-01-01T08:26:37.506175+10:00",
+      "category": "breaking"
+    },
+    "1c17f94157ebd522": {
+      "source": "BBC News",
+      "title": "Child killer Mary Bell has died",
+      "published": "2026-12-31T21:54:34+00:00",
+      "first_seen": "2027-01-01T08:26:37.506175+10:00",
+      "category": "breaking"
+    },
+    "e1842ab124905e89": {
+      "source": "BBC News",
+      "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+      "published": "2026-12-31T22:01:34+00:00",
+      "first_seen": "2027-01-01T08:26:37.506175+10:00",
+      "category": "breaking"
     }
   }
 }

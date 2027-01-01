@@ -2091,34 +2091,6 @@
   },
   "last_gdelt_attempt": "2027-01-01T16:51:34.997477+00:00",
   "article_store": {
-    "a74a490f5de4e5a2": {
-      "source": "BBC News",
-      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-      "published": "2026-12-25T15:19:36+00:00",
-      "first_seen": "2026-12-26T03:27:07.719412+10:00",
-      "category": "breaking"
-    },
-    "953a47d455f0b672": {
-      "source": "BBC News",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "published": "2026-12-25T16:09:00+00:00",
-      "first_seen": "2026-12-26T03:27:07.719412+10:00",
-      "category": "breaking"
-    },
-    "835f178ef15e5429": {
-      "source": "Al Jazeera",
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "published": "2026-12-25T16:09:27+00:00",
-      "first_seen": "2026-12-26T03:27:07.719412+10:00",
-      "category": "breaking"
-    },
-    "e7f1c91318f2a867": {
-      "source": "BBC News",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "published": "2026-12-25T17:00:53+00:00",
-      "first_seen": "2026-12-26T03:27:07.719412+10:00",
-      "category": "breaking"
-    },
     "1f7108cd8c9664fe": {
       "source": "BBC News",
       "title": "66 goals in 10 games - the most remarkable day in English football history?",
@@ -17926,6 +17898,346 @@
       "published": "2027-01-01T16:30:47+00:00",
       "first_seen": "2027-01-02T02:52:00.708585+10:00",
       "category": "breaking"
+    },
+    "ffb91757b5f48e44": {
+      "source": "Al Jazeera",
+      "title": "Israeli tanks advance in southern Syria on first day of 2027",
+      "published": "2027-01-01T16:47:45+00:00",
+      "first_seen": "2027-01-02T03:56:05.613651+10:00",
+      "category": "breaking"
+    },
+    "e8ccc699ae1f77e8": {
+      "source": "Al Jazeera",
+      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "published": "2027-01-01T17:06:40+00:00",
+      "first_seen": "2027-01-02T03:56:05.613651+10:00",
+      "category": "breaking"
+    },
+    "e639e2410d01c29a": {
+      "source": "Al Jazeera",
+      "title": "New Year floods and landslides hit Indonesia",
+      "published": "2027-01-01T17:11:11+00:00",
+      "first_seen": "2027-01-02T03:56:05.613651+10:00",
+      "category": "breaking"
+    },
+    "7714b965e21bb8a6": {
+      "source": "BBC News",
+      "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+      "published": "2027-01-01T17:12:38+00:00",
+      "first_seen": "2027-01-02T03:56:05.613651+10:00",
+      "category": "breaking"
+    },
+    "27465ec3d188cc9d": {
+      "source": "BBC News",
+      "title": "Brazilian footballer dies after suffering head injury in training",
+      "published": "2027-01-01T17:25:08+00:00",
+      "first_seen": "2027-01-02T03:56:05.613651+10:00",
+      "category": "breaking"
+    },
+    "308f02e8e58e9c78": {
+      "source": "Al Jazeera",
+      "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+      "published": "2027-01-01T17:33:51+00:00",
+      "first_seen": "2027-01-02T03:56:05.613651+10:00",
+      "category": "breaking"
+    },
+    "14fd35192a9915bd": {
+      "source": "SMH",
+      "title": "Fan favourite ready for United Cup return",
+      "published": "2027-01-01T09:51:19+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "1ed0af1075cf5bb7": {
+      "source": "The Age",
+      "title": "Fan favourite ready for United Cup return",
+      "published": "2027-01-01T09:51:19+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia",
+      "duplicate_of": "14fd35192a9915bd"
+    },
+    "b1c089280531a35a": {
+      "source": "SMH",
+      "title": "NBL coach stood down after 'unacceptable' meltdown",
+      "published": "2027-01-01T09:52:37+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "44b781a2f9eb18e5": {
+      "source": "The Age",
+      "title": "NBL coach stood down after 'unacceptable' meltdown",
+      "published": "2027-01-01T09:52:37+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia",
+      "duplicate_of": "b1c089280531a35a"
+    },
+    "3ff1cbe1253a25f7": {
+      "source": "ABC News",
+      "title": "Woman and child among 18 killed in Gaza strikes, officials say",
+      "published": "2027-01-01T09:58:48+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "475c62b9b9693248": {
+      "source": "SMH",
+      "title": "Major manhunt after woman killed, another injured in WA",
+      "published": "2027-01-01T10:33:17+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "2d6189b7bbe32914": {
+      "source": "The Age",
+      "title": "Major manhunt after woman killed, another injured in WA",
+      "published": "2027-01-01T10:33:17+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia",
+      "duplicate_of": "475c62b9b9693248"
+    },
+    "7ea63028971adaee": {
+      "source": "SMH",
+      "title": "Man wanted over woman\u2019s death in WA\u2019s south caught",
+      "published": "2027-01-01T10:45:29+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "2e2dc071a67361f7": {
+      "source": "The Age",
+      "title": "Man wanted over woman\u2019s death in WA\u2019s south caught",
+      "published": "2027-01-01T10:45:29+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia",
+      "duplicate_of": "7ea63028971adaee"
+    },
+    "7164e87e62e6662d": {
+      "source": "SMH",
+      "title": "Perth\u2019s first baby of 2027 born less than 20 minutes into the new year",
+      "published": "2027-01-01T10:50:07+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "1a296179f04f6b19": {
+      "source": "The Age",
+      "title": "Perth\u2019s first baby of 2027 born less than 20 minutes into the new year",
+      "published": "2027-01-01T10:50:07+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia",
+      "duplicate_of": "7164e87e62e6662d"
+    },
+    "a6397744f9f113ba": {
+      "source": "SMH",
+      "title": "Chemist Warehouse the latest Australian company to be hacked",
+      "published": "2027-01-01T10:52:10+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "942820c9fd1c55ca": {
+      "source": "The Age",
+      "title": "Chemist Warehouse the latest Australian company to be hacked",
+      "published": "2027-01-01T10:52:10+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia",
+      "duplicate_of": "a6397744f9f113ba"
+    },
+    "6808aae2daba6d8b": {
+      "source": "SMH",
+      "title": "Test your general knowledge with the Good Weekend quiz",
+      "published": "2027-01-01T12:59:00+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "998cfa734f7517eb": {
+      "source": "The Age",
+      "title": "Test your general knowledge with the Good Weekend quiz",
+      "published": "2027-01-01T12:59:00+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia",
+      "duplicate_of": "6808aae2daba6d8b"
+    },
+    "b5b0ec9deb9257c5": {
+      "source": "SMH",
+      "title": "It\u2019s a long way, but a Caribbean holiday is worth the journey",
+      "published": "2027-01-01T13:00:00+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "9e028e1dd12fcadd": {
+      "source": "The Age",
+      "title": "It\u2019s a long way, but a Caribbean holiday is worth the journey",
+      "published": "2027-01-01T13:00:00+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia",
+      "duplicate_of": "b5b0ec9deb9257c5"
+    },
+    "6790d0ac8c728ed9": {
+      "source": "SMH",
+      "title": "How a Christmas telegram and an unexpected letter triggered decades of pain \u2013 and hope \u2013 for an Australian family",
+      "published": "2027-01-01T13:01:00+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "b0a436539e4f279f": {
+      "source": "The Age",
+      "title": "How a Christmas telegram and an unexpected letter triggered decades of pain \u2013 and hope \u2013 for an Australian family",
+      "published": "2027-01-01T13:01:00+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia",
+      "duplicate_of": "6790d0ac8c728ed9"
+    },
+    "f5fdac9a80d5d5db": {
+      "source": "SMH",
+      "title": "Kym shocks Polish rivals to push for crucial match",
+      "published": "2027-01-01T14:49:25+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "c53d5bafe458762f": {
+      "source": "The Age",
+      "title": "Kym shocks Polish rivals to push for crucial match",
+      "published": "2027-01-01T14:49:25+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia",
+      "duplicate_of": "f5fdac9a80d5d5db"
+    },
+    "321950da4cc96acc": {
+      "source": "ABC News",
+      "title": "Taiwan urges peace as Xi pushes reunification in New Year address",
+      "published": "2027-01-01T15:48:22+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "f255d1bf225f8f66": {
+      "source": "SMH",
+      "title": "\u2018Overly punitive\u2019: Doctors spur debate over new Medicare penalties",
+      "published": "2027-01-01T17:00:00+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia"
+    },
+    "f007197ede6ad567": {
+      "source": "The Age",
+      "title": "\u2018Overly punitive\u2019: Doctors spur debate over new Medicare penalties",
+      "published": "2027-01-01T17:00:00+00:00",
+      "first_seen": "2027-01-02T03:56:06.327737+10:00",
+      "category": "australia",
+      "duplicate_of": "f255d1bf225f8f66"
+    },
+    "13bb011656a98ae3": {
+      "source": "Kicker",
+      "title": "In Robben-Manier: VAR verwehrt Ilenikhena den Schlenzer",
+      "published": "2027-01-01T08:51:22+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "a33ab82804602289": {
+      "source": "Kicker",
+      "title": "Hoene\u00df verteidigt Aussagen zu Musiala: Ansprechen war \"notwendig\"",
+      "published": "2027-01-01T10:15:58+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "807e0bc2b2816ac1": {
+      "source": "Kicker",
+      "title": "Zur\u00fcck in der 2. Liga: Teuchert wechselt nach Darmstadt",
+      "published": "2027-01-01T11:19:03+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "9061c55b74545eae": {
+      "source": "Kicker",
+      "title": "W\u00fcck mit Blick auf die Frauen-WM: \"Ich z\u00e4hle uns zum Favoritenkreis\"",
+      "published": "2027-01-01T11:34:00+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "39f623491821ea35": {
+      "source": "Kicker",
+      "title": "R\u00e4tselraten bei Hull wegen St\u00fcrmer Vaz: \"Ich wei\u00df nicht, wo er ist\"",
+      "published": "2027-01-01T12:52:52+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "41324e2f1a9fbdb0": {
+      "source": "Kicker",
+      "title": "\"Wird uns noch viel geben\": Maresca st\u00e4rkt unzufriedenen Foden",
+      "published": "2027-01-01T12:57:34+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "c00906d45cde821d": {
+      "source": "Kicker",
+      "title": "Die Winter-Neuzug\u00e4nge der Zweitligisten im \u00dcberblick",
+      "published": "2027-01-01T13:16:02+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "051a8c811fc7e439": {
+      "source": "Kicker",
+      "title": "K\u00f6ln freut sich zum Jahresstart \u00fcber vier R\u00fcckkehrer",
+      "published": "2027-01-01T13:27:15+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "ac090e27d088bab5": {
+      "source": "Kicker",
+      "title": "Barcelona kann wieder auf Lamine Yamal setzen",
+      "published": "2027-01-01T14:15:34+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "7a02703d57a21856": {
+      "source": "Kicker",
+      "title": "\"Werde alles daf\u00fcr tun\": Werder-Leihgabe Mbangula will in Bologna bleiben",
+      "published": "2027-01-01T14:19:05+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "2da59de03b45deea": {
+      "source": "Kicker",
+      "title": "Xabi Alonso: Rogers wird \"mit Sicherheit noch besser werden\"",
+      "published": "2027-01-01T15:03:50+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "02156516eca32ffd": {
+      "source": "Kicker",
+      "title": "\"Bestens bekanntes Gesicht\": Bebou trainiert beim KSC mit",
+      "published": "2027-01-01T15:34:04+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "9e6cf3c1c75c6fb6": {
+      "source": "Kicker",
+      "title": "Die Winter-Zug\u00e4nge der Drittligisten im \u00dcberblick",
+      "published": "2027-01-01T15:43:17+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "80b8b41c2644fae5": {
+      "source": "Kicker",
+      "title": "Besser besetzt als Meister Gro\u00dfaspach? Warum Sandhausen trotzdem kein Titelkandidat ist",
+      "published": "2027-01-01T17:06:34+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "70f33f36d7aef9b3": {
+      "source": "Kicker",
+      "title": "Mamelodi trauert um zweiten Profi binnen weniger Monate: Arthur Sales nach Trainingsunfall gestorben",
+      "published": "2027-01-01T17:26:46+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "fb29bc0c44eb7b57": {
+      "source": "Kicker",
+      "title": "Union in finalen Verhandlungen: Selke vor Deutschland-R\u00fcckkehr",
+      "published": "2027-01-01T17:38:04+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
+    },
+    "e171fe112c6e4782": {
+      "source": "Kicker",
+      "title": "Zum Vorbereitungsstart: FCN stellt vier Profis frei",
+      "published": "2027-01-01T17:44:18+00:00",
+      "first_seen": "2027-01-02T03:56:12.525150+10:00",
+      "category": "football"
     }
   }
 }

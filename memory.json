@@ -2089,7 +2089,7 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2027-01-02T04:54:58.748114+00:00",
+  "last_gdelt_attempt": "2027-01-02T06:55:17.721015+00:00",
   "article_store": {
     "90b90e1258794f44": {
       "source": "Al Jazeera",
@@ -18173,6 +18173,130 @@
       "published": "2026-12-03T19:37:21+00:00",
       "first_seen": "2027-01-02T14:55:25.418331+10:00",
       "category": "archaeology"
+    },
+    "66af31c7c7f46884": {
+      "source": "BBC News",
+      "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+      "published": "2027-01-02T05:27:29+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "789cefb06f93cafb": {
+      "source": "Al Jazeera",
+      "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+      "published": "2027-01-02T05:37:43+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "cc5eaa935488e861": {
+      "source": "Al Jazeera",
+      "title": "Why did Trump attack Iran now?",
+      "published": "2027-01-02T05:47:36+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "01ca76051ceb0a78": {
+      "source": "Al Jazeera",
+      "title": "Mamelodi Sundowns\u2019 Arthur Sales dies aged 24 after training-ground injury",
+      "published": "2027-01-02T05:59:33+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "6eca6849095cd629": {
+      "source": "lasvegassun.com",
+      "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again - Las Vegas Sun News",
+      "published": "2027-01-02T06:00:00+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "40503a8738891af3": {
+      "source": "wgauradio.com",
+      "title": "US and Israel relaunch campaign against Iran and target key leaders",
+      "published": "2027-01-02T06:00:00+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "62bc4023984b4066": {
+      "source": "kxii.com",
+      "title": "Explosions reported in Tehran as US - Iran tensions ratchet up",
+      "published": "2027-01-02T06:00:00+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "744deda4abe62856": {
+      "source": "ghanamma.com",
+      "title": "Iran responds with missiles as US and Israel launch fresh strikes \u2013 Ghanamma . com",
+      "published": "2027-01-02T06:00:00+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "099d26438f0ce602": {
+      "source": "Al Jazeera",
+      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "published": "2027-01-02T06:01:19+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "eab6745713fccff7": {
+      "source": "BBC News",
+      "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+      "published": "2027-01-02T06:01:22+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "a9bcce13818f7df2": {
+      "source": "hawaiinewsnow.com",
+      "title": "Explosions reported in Tehran as US - Iran tensions ratchet up",
+      "published": "2027-01-02T06:15:00+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking",
+      "duplicate_of": "62bc4023984b4066"
+    },
+    "d5431eac56a2174d": {
+      "source": "baltimoresun.com",
+      "title": "US , Israel launch new Iran strikes , Trump says ; Iran fires back",
+      "published": "2027-01-02T06:15:00+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "b76d6b86cd12f2d8": {
+      "source": "thepeterboroughexaminer.com",
+      "title": "US and Israel relaunch campaign against Iran and target key leaders , as unpopular war escalates anew",
+      "published": "2027-01-02T06:15:00+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking"
+    },
+    "5797bb7b1a67def4": {
+      "source": "ghanamma.com",
+      "title": "Iran responds with missiles as US and Israel launch fresh strikes \u2013 Ghanamma . com",
+      "published": "2027-01-02T06:15:00+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking",
+      "duplicate_of": "744deda4abe62856"
+    },
+    "78aa660d2d61b141": {
+      "source": "2news.com",
+      "title": "US and Israel relaunch campaign against Iran and target key leaders , as unpopular war escalates anew",
+      "published": "2027-01-02T06:30:00+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking",
+      "duplicate_of": "b76d6b86cd12f2d8"
+    },
+    "4f0be0cd6a6c8959": {
+      "source": "2news.com",
+      "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+      "published": "2027-01-02T06:30:00+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking",
+      "duplicate_of": "6eca6849095cd629"
+    },
+    "de8958a2ad0173ae": {
+      "source": "ghanamma.com",
+      "title": "Iran responds with missiles as US and Israel launch fresh strikes \u2013 Ghanamma . com",
+      "published": "2027-01-02T06:30:00+00:00",
+      "first_seen": "2027-01-02T16:55:33.540540+10:00",
+      "category": "breaking",
+      "duplicate_of": "744deda4abe62856"
     }
   }
 }

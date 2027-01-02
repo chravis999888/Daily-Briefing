@@ -2091,139 +2091,6 @@
   },
   "last_gdelt_attempt": "2027-01-02T15:37:59.631395+00:00",
   "article_store": {
-    "f31cda1214311e1e": {
-      "source": "Al Jazeera",
-      "title": "As the US threatens Cuba, what are the possible scenarios?",
-      "published": "2026-12-26T12:17:42+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "0fae46de1f2ee402": {
-      "source": "Al Jazeera",
-      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "published": "2026-12-26T12:38:46+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "6b54472b99ca1205": {
-      "source": "Al Jazeera",
-      "title": "What to expect as Serbia heads to key presidential election?",
-      "published": "2026-12-26T13:00:57+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "f4d744cfea8a2ffb": {
-      "source": "Al Jazeera",
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "published": "2026-12-26T13:13:59+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "261ea3161836f4ce": {
-      "source": "BBC News",
-      "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
-      "published": "2026-12-26T13:18:48+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "b14ee0ab4830c8c3": {
-      "source": "BBC News",
-      "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
-      "published": "2026-12-26T13:35:20+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "30be0d2a14e015f9": {
-      "source": "Al Jazeera",
-      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-      "published": "2026-12-26T13:42:22+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "16a2420a9dfeb0c9": {
-      "source": "BBC News",
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "published": "2026-12-26T13:45:48+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "5b8c5e3ec85f077c": {
-      "source": "BBC News",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "published": "2026-12-26T13:50:26+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "ec9cd3ff90ec429b": {
-      "source": "Al Jazeera",
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "published": "2026-12-26T14:30:37+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "1f2bd6be20c21286": {
-      "source": "Al Jazeera",
-      "title": "South Sudanese refugee honoured as \u2018Poet of the Year\u2019 in Kenya",
-      "published": "2026-12-26T15:04:20+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "65849d0ae6405a97": {
-      "source": "Al Jazeera",
-      "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-      "published": "2026-12-26T15:05:29+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "7c0926dd443a62bc": {
-      "source": "Al Jazeera",
-      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-      "published": "2026-12-26T15:13:38+00:00",
-      "first_seen": "2026-12-27T01:48:48.058628+10:00",
-      "category": "breaking"
-    },
-    "0d0bf6f8f3e63655": {
-      "source": "Al Jazeera",
-      "title": "Ukrainian war widow joins border guards after husband\u2019s death",
-      "published": "2026-12-26T15:27:40+00:00",
-      "first_seen": "2026-12-27T02:34:04.681963+10:00",
-      "category": "breaking"
-    },
-    "bc1cf05fe0fbaea1": {
-      "source": "Al Jazeera",
-      "title": "Hezbollah supporters block Beirut airport road as protests resume",
-      "published": "2026-12-26T15:42:01+00:00",
-      "first_seen": "2026-12-27T02:34:04.681963+10:00",
-      "category": "breaking"
-    },
-    "8949ac35ea59580a": {
-      "source": "Al Jazeera",
-      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-      "published": "2026-12-26T15:43:43+00:00",
-      "first_seen": "2026-12-27T02:34:04.681963+10:00",
-      "category": "breaking"
-    },
-    "f2b7dadcfb853a6a": {
-      "source": "Al Jazeera",
-      "title": "Al Jazeera responds to Pakistan\u2019s closure of its Islamabad bureau",
-      "published": "2026-12-26T15:46:05+00:00",
-      "first_seen": "2026-12-27T02:34:04.681963+10:00",
-      "category": "breaking"
-    },
-    "c9db3ca0366cd24c": {
-      "source": "BBC News",
-      "title": "Temba Bavuma battles before England dismiss South Africa for 247",
-      "published": "2026-12-26T16:04:16+00:00",
-      "first_seen": "2026-12-27T02:34:04.681963+10:00",
-      "category": "breaking"
-    },
-    "ce58e82e6d7bff1a": {
-      "source": "BBC News",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "published": "2026-12-26T16:14:23+00:00",
-      "first_seen": "2026-12-27T02:34:04.681963+10:00",
-      "category": "breaking"
-    },
     "21921ebf22e49859": {
       "source": "BBC News",
       "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
@@ -18499,6 +18366,62 @@
       "title": "Brighton beat Manchester United 4-2 to move second in Premier League",
       "published": "2027-01-02T15:29:46+00:00",
       "first_seen": "2027-01-03T01:38:21.168058+10:00",
+      "category": "breaking"
+    },
+    "c4f9712b9bcc52ac": {
+      "source": "BBC News",
+      "title": "Listen: Tehran retaliates after new US-Israeli strikes",
+      "published": "2027-01-02T15:06:00+00:00",
+      "first_seen": "2027-01-03T03:13:21.903101+10:00",
+      "category": "breaking"
+    },
+    "0f4fc671673b9195": {
+      "source": "Al Jazeera",
+      "title": "Manchester City vs Tottenham: Premier League \u2013 teams, prediction, lineups",
+      "published": "2027-01-02T15:31:53+00:00",
+      "first_seen": "2027-01-03T03:13:21.903101+10:00",
+      "category": "breaking"
+    },
+    "c579a08b94f170e8": {
+      "source": "Al Jazeera",
+      "title": "Trump says massive US strikes on Iran aim to \u2018demolish\u2019 its threat",
+      "published": "2027-01-02T15:32:11+00:00",
+      "first_seen": "2027-01-03T03:13:21.903101+10:00",
+      "category": "breaking"
+    },
+    "482b0a62f35dc348": {
+      "source": "Al Jazeera",
+      "title": "Deadly strikes hit Iraq amid renewed US-Israeli attacks on Iran",
+      "published": "2027-01-02T15:40:39+00:00",
+      "first_seen": "2027-01-03T03:13:21.903101+10:00",
+      "category": "breaking"
+    },
+    "a6486ea03a362534": {
+      "source": "Al Jazeera",
+      "title": "Rubio says US resumed strikes after Iran rejected diplomacy",
+      "published": "2027-01-02T15:53:22+00:00",
+      "first_seen": "2027-01-03T03:13:21.903101+10:00",
+      "category": "breaking"
+    },
+    "13d4c9457d76ca33": {
+      "source": "Al Jazeera",
+      "title": "Why has Trump reignited the war on Iran now?",
+      "published": "2027-01-02T16:06:00+00:00",
+      "first_seen": "2027-01-03T03:13:21.903101+10:00",
+      "category": "breaking"
+    },
+    "e3c9a9f438a74c5c": {
+      "source": "Al Jazeera",
+      "title": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+      "published": "2027-01-02T16:28:14+00:00",
+      "first_seen": "2027-01-03T03:13:21.903101+10:00",
+      "category": "breaking"
+    },
+    "88dbb059a690324d": {
+      "source": "Al Jazeera",
+      "title": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+      "published": "2027-01-02T16:47:11+00:00",
+      "first_seen": "2027-01-03T03:13:21.903101+10:00",
       "category": "breaking"
     }
   }

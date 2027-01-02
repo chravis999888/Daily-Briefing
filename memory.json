@@ -2089,387 +2089,8 @@
       }
     ]
   },
-  "last_gdelt_attempt": "2027-01-02T01:46:10.946152+00:00",
+  "last_gdelt_attempt": "2027-01-02T04:54:58.748114+00:00",
   "article_store": {
-    "e2a32eea898e00a5": {
-      "source": "BBC News",
-      "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
-      "published": "2026-12-25T23:50:51+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "9391bfe7edb198a7": {
-      "source": "Al Jazeera",
-      "title": "Pro-unification parties agree to form Northern Cyprus government",
-      "published": "2026-12-25T23:50:58+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "442aa98500a51632": {
-      "source": "Al Jazeera",
-      "title": "Iran war live: Air strike hits vessel at Yemen\u2019s Houthi-run Ras Isa port",
-      "published": "2026-12-26T00:00:00+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "84c7269ade4f9916": {
-      "source": "BBC News",
-      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-      "published": "2026-12-26T00:00:17+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "e16e7f7d2c1e33eb": {
-      "source": "BBC News",
-      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-      "published": "2026-12-26T00:00:29+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "3d3bcd1bc5c8f597": {
-      "source": "BBC News",
-      "title": "Squeezable, stretchable\u2026 and hard to get hold of - the year of the squishy",
-      "published": "2026-12-26T00:00:32+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "dae5c84a3d3fff4b": {
-      "source": "BBC News",
-      "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
-      "published": "2026-12-26T00:00:55+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "b437696b75630b34": {
-      "source": "BBC News",
-      "title": "UK player wins EuroMillions \u00a344.8m Christmas Day jackpot",
-      "published": "2026-12-26T00:07:34+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "1fb99adda7bc9f8b": {
-      "source": "BBC News",
-      "title": "German voice actors fear being dubbed out of existence by AI",
-      "published": "2026-12-26T00:15:05+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "fecac9fa11104564": {
-      "source": "Al Jazeera",
-      "title": "King Charles warns of technology\u2019s potential for harm in Christmas message",
-      "published": "2026-12-26T00:19:26+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "a3dbd58ff247b18e": {
-      "source": "Al Jazeera",
-      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
-      "published": "2026-12-26T00:28:49+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "d6115f05d5671955": {
-      "source": "Al Jazeera",
-      "title": "Iranians mark Christmas amid war and economic hardship",
-      "published": "2026-12-26T01:01:03+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "ddf0d379b1042d92": {
-      "source": "Al Jazeera",
-      "title": "Israeli military officer tells class to shoot four-year-old children",
-      "published": "2026-12-26T01:08:32+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "37f86d80ef462b36": {
-      "source": "Al Jazeera",
-      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-      "published": "2026-12-26T01:27:27+00:00",
-      "first_seen": "2026-12-26T12:30:09.749304+10:00",
-      "category": "breaking"
-    },
-    "a92010d66d709e2b": {
-      "source": "Al Jazeera",
-      "title": "US warship spotted off Cuban coast as fears of strike grow",
-      "published": "2026-12-26T02:38:16+00:00",
-      "first_seen": "2026-12-26T14:40:12.435237+10:00",
-      "category": "breaking"
-    },
-    "9e167931c9b1090c": {
-      "source": "Al Jazeera",
-      "title": "Families in DR Congo grieve over Christmas after deadly floods",
-      "published": "2026-12-26T02:48:15+00:00",
-      "first_seen": "2026-12-26T14:40:12.435237+10:00",
-      "category": "breaking"
-    },
-    "b26a9e16711727c2": {
-      "source": "Al Jazeera",
-      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-      "published": "2026-12-26T03:26:31+00:00",
-      "first_seen": "2026-12-26T14:40:12.435237+10:00",
-      "category": "breaking"
-    },
-    "4bd7a09e339650c9": {
-      "source": "Al Jazeera",
-      "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
-      "published": "2026-12-26T03:30:33+00:00",
-      "first_seen": "2026-12-26T14:40:12.435237+10:00",
-      "category": "breaking"
-    },
-    "c37af60aa7ea05e1": {
-      "source": "Al Jazeera",
-      "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
-      "published": "2026-12-26T03:31:11+00:00",
-      "first_seen": "2026-12-26T14:40:12.435237+10:00",
-      "category": "breaking"
-    },
-    "02c917528b256b31": {
-      "source": "Al Jazeera",
-      "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
-      "published": "2026-12-26T03:39:42+00:00",
-      "first_seen": "2026-12-26T14:40:12.435237+10:00",
-      "category": "breaking"
-    },
-    "083c38e5bedc763a": {
-      "source": "BBC News",
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "published": "2026-12-26T03:50:18+00:00",
-      "first_seen": "2026-12-26T14:40:12.435237+10:00",
-      "category": "breaking"
-    },
-    "82bf890ae8a96110": {
-      "source": "Al Jazeera",
-      "title": "MahamaCares: After US aid cuts, Ghana looks within",
-      "published": "2026-12-26T03:54:11+00:00",
-      "first_seen": "2026-12-26T14:40:12.435237+10:00",
-      "category": "breaking"
-    },
-    "bfb34569f218eea2": {
-      "source": "Al Jazeera",
-      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-      "published": "2026-12-26T04:19:01+00:00",
-      "first_seen": "2026-12-26T14:40:12.435237+10:00",
-      "category": "breaking"
-    },
-    "68514df5dd84c53c": {
-      "source": "ABC News",
-      "title": "Detection dogs sniff out public enemy number one on remote northern island",
-      "published": "2026-12-25T23:35:43+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "bc1d20c8c131fe89": {
-      "source": "ABC News",
-      "title": "NFL player says family receiving death threats after 'dirty' Christmas act",
-      "published": "2026-12-26T00:00:36+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "95ed3a45ec9ed1ee": {
-      "source": "ABC News",
-      "title": "Relatives urge rethink of famous WA shipwreck after 150 years",
-      "published": "2026-12-26T00:03:02+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "f395d204683012f7": {
-      "source": "ABC News",
-      "title": "Runners hit back at proposed trail plan that would 'decimate' their community",
-      "published": "2026-12-26T00:08:49+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "26eb0c64ebdc682b": {
-      "source": "ABC News",
-      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-      "published": "2026-12-26T00:49:11+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "24fce4ab09c92131": {
-      "source": "SMH",
-      "title": "Clayton caught after close no-ball call",
-      "published": "2026-12-26T00:53:48+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "d54d8f4b04a769aa": {
-      "source": "The Age",
-      "title": "Clayton caught after close no-ball call",
-      "published": "2026-12-26T00:53:48+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia",
-      "duplicate_of": "24fce4ab09c92131"
-    },
-    "33b8fba502ebab2d": {
-      "source": "ABC News",
-      "title": "Live: Sydney Hobart begins as supermaxis battle out of the harbour",
-      "published": "2026-12-26T00:58:12+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "c768d7c2209f5e44": {
-      "source": "ABC News",
-      "title": "39yo allegedly struck police officer with car in Alice Springs",
-      "published": "2026-12-26T01:08:26+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "25759efd6fd6f761": {
-      "source": "ABC News",
-      "title": "LeBron James faces son on Christmas Day in NBA first",
-      "published": "2026-12-26T01:55:02+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "e8195abee2b4f589": {
-      "source": "ABC News",
-      "title": "Desire, connection, safety \u2014 what audio porn is offering women",
-      "published": "2026-12-26T02:00:00+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "731b9c9fee709d54": {
-      "source": "SMH",
-      "title": "This obsessive website will help you find the scientifically perfect picnic spot",
-      "published": "2026-12-26T02:05:08+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "2fe61a1ef4c6f29e": {
-      "source": "The Age",
-      "title": "This obsessive website will help you find the scientifically perfect picnic spot",
-      "published": "2026-12-26T02:05:08+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia",
-      "duplicate_of": "731b9c9fee709d54"
-    },
-    "656d097a1d83071c": {
-      "source": "ABC News",
-      "title": "Firefighters praised for saving town on Christmas Day",
-      "published": "2026-12-26T02:23:38+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "c743131278f09d07": {
-      "source": "SMH",
-      "title": "Tribecca LOYAL gets jump at start of Sydney-Hobart",
-      "published": "2026-12-26T02:25:27+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "01ae3c0eb9350b22": {
-      "source": "The Age",
-      "title": "Tribecca LOYAL gets jump at start of Sydney-Hobart",
-      "published": "2026-12-26T02:25:27+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia",
-      "duplicate_of": "c743131278f09d07"
-    },
-    "43251508bc89134a": {
-      "source": "SMH",
-      "title": "Motorists face costly detour during Story Bridge shutdown",
-      "published": "2026-12-26T02:41:53+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "f5cdaf9b6878faab": {
-      "source": "The Age",
-      "title": "Motorists face costly detour during Story Bridge shutdown",
-      "published": "2026-12-26T02:41:53+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia",
-      "duplicate_of": "43251508bc89134a"
-    },
-    "a68862ef40276a8e": {
-      "source": "SMH",
-      "title": "Photo gallery: Boxing Day Test cricket at the MCG",
-      "published": "2026-12-26T03:31:48+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "252ce3afeb332fd4": {
-      "source": "The Age",
-      "title": "Photo gallery: Boxing Day Test cricket at the MCG",
-      "published": "2026-12-26T03:31:48+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia",
-      "duplicate_of": "a68862ef40276a8e"
-    },
-    "fb88be94e04a58bc": {
-      "source": "SMH",
-      "title": "Sydney to Hobart Yacht Race updates: Tribeca leads the fleet on day one of 2026 race",
-      "published": "2026-12-26T03:56:30+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "96575ac481d43058": {
-      "source": "The Age",
-      "title": "Sydney to Hobart Yacht Race updates: Tribeca leads the fleet on day one of 2026 race",
-      "published": "2026-12-26T03:56:30+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia",
-      "duplicate_of": "fb88be94e04a58bc"
-    },
-    "b37541b60e5ef691": {
-      "source": "ABC News",
-      "title": "Pet sitters for dogs with special needs are in demand",
-      "published": "2026-12-26T03:57:37+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "b86f0c513d548496": {
-      "source": "SMH",
-      "title": "Boxing Day shoppers desert embattled David Jones, swap morning lines for a sleep-in",
-      "published": "2026-12-26T04:01:28+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "4215ba33fda52d51": {
-      "source": "The Age",
-      "title": "Boxing Day shoppers desert embattled David Jones, swap morning lines for a sleep-in",
-      "published": "2026-12-26T04:01:28+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia",
-      "duplicate_of": "b86f0c513d548496"
-    },
-    "7fb07c89a9ed7db6": {
-      "source": "ABC News",
-      "title": "Tributes for victims of Tasmania's worst recreational boating tragedy in decades",
-      "published": "2026-12-26T04:13:46+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "abb23975be4c4a16": {
-      "source": "SMH",
-      "title": "\u2018Losing a boat or lives\u2019: Melbourne to Hobart re-routed after severe weather forecast",
-      "published": "2026-12-26T04:25:52+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "38dc564609c5d2e0": {
-      "source": "The Age",
-      "title": "\u2018Losing a boat or lives\u2019: Melbourne to Hobart re-routed after severe weather forecast",
-      "published": "2026-12-26T04:25:52+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia",
-      "duplicate_of": "abb23975be4c4a16"
-    },
-    "b24f6ba806201c73": {
-      "source": "ABC News",
-      "title": "Object shot down likely a Russian cruise missile, Finland says",
-      "published": "2026-12-26T04:35:16+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
-    "1a3c538d334dc4d6": {
-      "source": "ABC News",
-      "title": "Your guide to summer break travel this week",
-      "published": "2026-12-26T04:39:00+00:00",
-      "first_seen": "2026-12-26T14:40:13.089511+10:00",
-      "category": "australia"
-    },
     "90b90e1258794f44": {
       "source": "Al Jazeera",
       "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
@@ -18108,6 +17729,450 @@
       "published": "2027-01-02T01:17:07+00:00",
       "first_seen": "2027-01-02T11:46:32.197110+10:00",
       "category": "breaking"
+    },
+    "9687bfabe543ba21": {
+      "source": "BBC News",
+      "title": "Littler to face Humphries in huge semi-final clash",
+      "published": "2027-01-02T00:03:42+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "df9995dcf9b7c3d0": {
+      "source": "Al Jazeera",
+      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "published": "2027-01-02T01:29:08+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "9ae870ad6ea85fe5": {
+      "source": "Al Jazeera",
+      "title": "US Media reports Israel tried to assassinate Iran\u2019s Supreme Leader",
+      "published": "2027-01-02T01:30:16+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "94171d9c1c022602": {
+      "source": "BBC News",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "published": "2027-01-02T01:47:25+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "54328054c7c4e436": {
+      "source": "Al Jazeera",
+      "title": "France reels as \u2018unprecedented\u2019 Storm Eric leaves 550,000 without power",
+      "published": "2027-01-02T02:06:00+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "36068bb2c9e9db6b": {
+      "source": "BBC News",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "published": "2027-01-02T02:33:52+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "060290f2f0444a7b": {
+      "source": "Al Jazeera",
+      "title": "Brighton vs Manchester United: Premier League \u2013 teams, prediction, lineups",
+      "published": "2027-01-02T02:43:38+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "752897b9530d1b2d": {
+      "source": "Al Jazeera",
+      "title": "Explosions rock Baghdad\u2019s Green Zone after strikes on PMF headquarters",
+      "published": "2027-01-02T02:47:19+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "576a8301faa47eab": {
+      "source": "BBC News",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "published": "2027-01-02T03:28:53+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "587d8c9d9d48a7bd": {
+      "source": "BBC News",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "published": "2027-01-02T03:30:48+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "dfdbe5335b58b11f": {
+      "source": "Al Jazeera",
+      "title": "US-Israel strikes target Iran\u2019s supreme leader and other officials",
+      "published": "2027-01-02T03:52:07+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "fea7eaf831e1bd94": {
+      "source": "Al Jazeera",
+      "title": "Eyewitness captures moment US-Israel strike hits Iran",
+      "published": "2027-01-02T04:03:12+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "da8364a0c6beb6ca": {
+      "source": "Al Jazeera",
+      "title": "US and Israel attack Iran again: What we know so far",
+      "published": "2027-01-02T04:35:53+00:00",
+      "first_seen": "2027-01-02T14:55:22.642397+10:00",
+      "category": "breaking"
+    },
+    "dca7b339e95af627": {
+      "source": "ABC News",
+      "title": "Summer showcases the extremes of life in Western Australia",
+      "published": "2027-01-02T00:03:42+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "2dbc15c912b83075": {
+      "source": "ABC News",
+      "title": "Sport steeped in tradition makes bid to feature at Brisbane Olympics",
+      "published": "2027-01-02T00:17:33+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "cef31cf666666afa": {
+      "source": "ABC News",
+      "title": "Man charged with murdering woman at Adelaide unit",
+      "published": "2027-01-02T00:27:18+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "f22fc20b973bdbee": {
+      "source": "SMH",
+      "title": "US-Israel attacks raise question over fate of Iran\u2019s new supreme leader",
+      "published": "2027-01-02T01:56:22+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "d9a289c1db58db45": {
+      "source": "The Age",
+      "title": "US-Israel attacks raise question over fate of Iran\u2019s new supreme leader",
+      "published": "2027-01-02T01:56:22+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "f22fc20b973bdbee"
+    },
+    "af342ebd08379a4c": {
+      "source": "SMH",
+      "title": "Sky, earth and everything in between: The best exhibitions of 2027",
+      "published": "2027-01-02T02:00:00+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "71a2dd0c6b9ed779": {
+      "source": "SMH",
+      "title": "We asked every bayside council what to do about jet-skis. This is what they said",
+      "published": "2027-01-02T02:00:00+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "5164ea111d756e27": {
+      "source": "The Age",
+      "title": "Sky, earth and everything in between: The best exhibitions of 2027",
+      "published": "2027-01-02T02:00:00+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "af342ebd08379a4c"
+    },
+    "af78fc42ab7ab0c5": {
+      "source": "The Age",
+      "title": "We asked every bayside council what to do about jet-skis. This is what they said",
+      "published": "2027-01-02T02:00:00+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "71a2dd0c6b9ed779"
+    },
+    "cf7d0acd43553b06": {
+      "source": "ABC News",
+      "title": "When was the last time someone filled up your car for you?",
+      "published": "2027-01-02T02:01:38+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "7945c20579eb20b1": {
+      "source": "SMH",
+      "title": "Missiles intercepted over Tel Aviv",
+      "published": "2027-01-02T02:12:37+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "92c09c1dab094f24": {
+      "source": "The Age",
+      "title": "Missiles intercepted over Tel Aviv",
+      "published": "2027-01-02T02:12:37+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "7945c20579eb20b1"
+    },
+    "0631dc26679174f9": {
+      "source": "SMH",
+      "title": "Cuba expanded drone program after Venezuela raid, US Congress told",
+      "published": "2027-01-02T02:30:00+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "5fba51426b298bbf": {
+      "source": "The Age",
+      "title": "Cuba expanded drone program after Venezuela raid, US Congress told",
+      "published": "2027-01-02T02:30:00+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "0631dc26679174f9"
+    },
+    "c7c3a3de25e61971": {
+      "source": "SMH",
+      "title": "'I've missed this': Raducanu wins on tennis return",
+      "published": "2027-01-02T02:30:37+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "82a6c47f5d1dc9dc": {
+      "source": "The Age",
+      "title": "'I've missed this': Raducanu wins on tennis return",
+      "published": "2027-01-02T02:30:37+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "c7c3a3de25e61971"
+    },
+    "55787d1e2a80560e": {
+      "source": "SMH",
+      "title": "United Cup Highlights: Dianne Parry (FRA) v Emma Raducanu (GBR)",
+      "published": "2027-01-02T02:45:20+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "832233c8710a2315": {
+      "source": "The Age",
+      "title": "United Cup Highlights: Dianne Parry (FRA) v Emma Raducanu (GBR)",
+      "published": "2027-01-02T02:45:20+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "55787d1e2a80560e"
+    },
+    "fcbcf139509e45ba": {
+      "source": "ABC News",
+      "title": "What we know about the latest US-Israel strikes against Iran",
+      "published": "2027-01-02T02:50:49+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "1eb48b916bc031af": {
+      "source": "SMH",
+      "title": "It\u2019s the second most powerful job in Australia. But Travis Head doesn\u2019t want the Test captaincy",
+      "published": "2027-01-02T02:54:02+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "3c96f2f9c4fcb9c7": {
+      "source": "The Age",
+      "title": "It\u2019s the second most powerful job in Australia. But Travis Head doesn\u2019t want the Test captaincy",
+      "published": "2027-01-02T02:54:02+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "1eb48b916bc031af"
+    },
+    "7dbcc498dc3f0b25": {
+      "source": "ABC News",
+      "title": "Carlton and AFL pay tribute to legend John Nicholls",
+      "published": "2027-01-02T03:08:19+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "48f1f5bce6694f89": {
+      "source": "SMH",
+      "title": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
+      "published": "2027-01-02T03:16:19+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "a287bb73e011a8d1": {
+      "source": "The Age",
+      "title": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
+      "published": "2027-01-02T03:16:19+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "48f1f5bce6694f89"
+    },
+    "6b3d3ffb2d509bcd": {
+      "source": "SMH",
+      "title": "US attacks Iran LIVE updates: US military confirms use of 10,000kg \u2018mother of \u200ball bombs\u2019 in Iran",
+      "published": "2027-01-02T03:16:53+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "9758fea7b1a0ccd8": {
+      "source": "The Age",
+      "title": "US attacks Iran LIVE updates: US military confirms use of 10,000kg \u2018mother of \u200ball bombs\u2019 in Iran",
+      "published": "2027-01-02T03:16:53+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "6b3d3ffb2d509bcd"
+    },
+    "dc83151ba6db44b5": {
+      "source": "SMH",
+      "title": "Damage to high-rise building in Tehran after reported strikes",
+      "published": "2027-01-02T03:23:36+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "9ffab407f32f81ad": {
+      "source": "The Age",
+      "title": "Damage to high-rise building in Tehran after reported strikes",
+      "published": "2027-01-02T03:23:36+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "dc83151ba6db44b5"
+    },
+    "dd08ce70662d50b1": {
+      "source": "SMH",
+      "title": "AFL great John Nicholls remembered",
+      "published": "2027-01-02T03:28:17+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "60a26531ed25d66a": {
+      "source": "The Age",
+      "title": "AFL great John Nicholls remembered",
+      "published": "2027-01-02T03:28:17+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "dd08ce70662d50b1"
+    },
+    "f206b4d1ac4fdc57": {
+      "source": "SMH",
+      "title": "United Cup Highlights: Geoffrey Blancaneaux (FRA) v Arthur Fery (GBR)",
+      "published": "2027-01-02T03:29:36+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "5befd4ed15e5172e": {
+      "source": "The Age",
+      "title": "United Cup Highlights: Geoffrey Blancaneaux (FRA) v Arthur Fery (GBR)",
+      "published": "2027-01-02T03:29:36+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "f206b4d1ac4fdc57"
+    },
+    "7cb5d82cd92067c7": {
+      "source": "ABC News",
+      "title": "Data centre satellites are shaping up to be the next space race",
+      "published": "2027-01-02T03:40:27+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "d56556d38793e577": {
+      "source": "SMH",
+      "title": "US drops 'mother of all bombs' on Iran",
+      "published": "2027-01-02T03:46:40+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "f6aa229b7404e885": {
+      "source": "The Age",
+      "title": "US drops 'mother of all bombs' on Iran",
+      "published": "2027-01-02T03:46:40+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "d56556d38793e577"
+    },
+    "1c9c67459df4f501": {
+      "source": "SMH",
+      "title": "From his Palm Beach palace, Trump plots his legacy as a fighter, not a lame duck",
+      "published": "2027-01-02T03:54:46+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "197f47e76df26385": {
+      "source": "The Age",
+      "title": "From his Palm Beach palace, Trump plots his legacy as a fighter, not a lame duck",
+      "published": "2027-01-02T03:54:46+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "1c9c67459df4f501"
+    },
+    "364284c1dc1515e2": {
+      "source": "ABC News",
+      "title": "NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve",
+      "published": "2027-01-02T04:01:47+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "e754eb2f54dbbc7a": {
+      "source": "ABC News",
+      "title": "Community in shock after woman killed in random roadside attack",
+      "published": "2027-01-02T04:07:10+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "58b8b9c277b6b134": {
+      "source": "SMH",
+      "title": "\u2018The greatest player in our club\u2019s history\u2019: Carlton mourn the death of John Nicholls at 87",
+      "published": "2027-01-02T04:17:48+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "a42f8def5eea153d": {
+      "source": "The Age",
+      "title": "\u2018The greatest player in our club\u2019s history\u2019: Carlton mourn the death of John Nicholls at 87",
+      "published": "2027-01-02T04:17:48+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "58b8b9c277b6b134"
+    },
+    "475307f872f3bc1d": {
+      "source": "ABC News",
+      "title": "Alleged New Year's assault victim wakes from coma",
+      "published": "2027-01-02T04:30:41+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "686be7442fdbe168": {
+      "source": "SMH",
+      "title": "Prominent Perth DJ fighting for his life after alleged one-punch attack by ex-AFL player",
+      "published": "2027-01-02T04:40:07+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "7209147e43610d05": {
+      "source": "The Age",
+      "title": "Prominent Perth DJ fighting for his life after alleged one-punch attack by ex-AFL player",
+      "published": "2027-01-02T04:40:07+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia",
+      "duplicate_of": "686be7442fdbe168"
+    },
+    "b8c08540b68481e7": {
+      "source": "ABC News",
+      "title": "Hall of fame legend John Nicholls, Carlton's greatest footballer, dies at 87",
+      "published": "2027-01-02T04:50:49+00:00",
+      "first_seen": "2027-01-02T14:55:23.237906+10:00",
+      "category": "australia"
+    },
+    "04fc3e337aec4b4c": {
+      "source": "ScienceDaily",
+      "title": "400,000-year-old teeth reveal a stunning twist in human evolution",
+      "published": "2026-11-05T13:05:12+00:00",
+      "first_seen": "2027-01-02T14:55:25.418331+10:00",
+      "category": "archaeology"
+    },
+    "1ba94cb3817a8f5d": {
+      "source": "New Scientist",
+      "title": "Oldest evidence of humans relocating animals found on remote island",
+      "published": "2026-12-03T19:00:00+00:00",
+      "first_seen": "2027-01-02T14:55:25.418331+10:00",
+      "category": "archaeology"
+    },
+    "ead0aba9bf99968f": {
+      "source": "ScienceDaily",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "published": "2026-12-03T19:37:21+00:00",
+      "first_seen": "2027-01-02T14:55:25.418331+10:00",
+      "category": "archaeology"
     }
   }
 }
